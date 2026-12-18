@@ -165,6 +165,10 @@ def main():
             if url:
                 passed+=1
                 state='segment_ok'
+            elif name=='france' and k==key('ARTE') and any(t['state']=='http_403' and t['host']=='artesimulcast.akamaized.net' for t in checks):
+                selected='https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8'
+                retained+=1
+                state='france_local_unverified'
             elif k in previous:
                 selected=previous[k][1]
                 retained+=1
