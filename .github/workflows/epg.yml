@@ -1,0 +1,27 @@
+name: Guide TV EPG
+on:
+  schedule:
+    - cron: '45 5 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/epg.yml'
+      - 'epg.py'
+permissions:
+  contents: write
+concurrency:
+  group: maintenance-tv
+  cancel-in-progress: false
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 epg.py
+      - run: |
+          git config user.name "DestiTV maintenance"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.xml epg-status.json
+          git diff --cached --quiet || git commit -m "Refresh TV programme guide"
+          git push
