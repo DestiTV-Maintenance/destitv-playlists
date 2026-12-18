@@ -76,7 +76,8 @@
     {
       "name": "TV Monaco",
       "urls": [
-        "https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8"
+        "https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8",
+        "https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/2024/media.m3u8"
       ]
     },
     {
@@ -458,6 +459,30 @@
       "name": "RMC Life",
       "urls": [
         "https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8"
+      ]
+    },
+    {
+      "name": "TV7 Bordeaux",
+      "urls": [
+        "https://live.digiteka.com/1/RVNZMmJtUURmd09I/U0dNU0tk/hls/live/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Wéo Hauts-de-France",
+      "urls": [
+        "https://live.digiteka.com/1/WGQ1NnhEN0lzM0NU/dk1EOHhw/hls/live/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Wéo Picardie",
+      "urls": [
+        "https://live.digiteka.com/1/Zks2L0VsM2V0T242/QTBqcFly/hls/live/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "TV Finance",
+      "urls": [
+        "https://strhlslb01.streamakaci.tv/str_tvfinance_tvfinance/str_tvfinance_multi/playlist.m3u8"
       ]
     }
   ],
