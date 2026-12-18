@@ -563,7 +563,10 @@
       "name": "Rai News 24",
       "urls": [
         "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8",
-        "https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/playlist_mo.m3u8"
+        "https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/playlist_mo.m3u8",
+        "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
+        "https://rainews-live.akamaized.net/hls/live/2007836/rainews_1/master.m3u8",
+        "https://d27wu3gni4gipu.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7i6bsjw4lfg88/ABCD/Rai/RaiNews24_IT/rainews1/playlist.m3u8"
       ]
     },
     {
@@ -1546,6 +1549,36 @@
       "name": "La7",
       "urls": [
         "https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8"
+      ]
+    },
+    {
+      "name": "TGcom24",
+      "urls": [
+        "https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8"
+      ]
+    },
+    {
+      "name": "DMAX",
+      "urls": [
+        "https://d2j2nqgg7bzth.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-02k1gv1j0ufwn/DMAX_IT.m3u8"
+      ]
+    },
+    {
+      "name": "Real Time",
+      "urls": [
+        "https://d3562mgijzx0zq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kizqtzpvvl3i8/Realtime_IT.m3u8"
+      ]
+    },
+    {
+      "name": "Food Network",
+      "urls": [
+        "https://dk3okdd5036kz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-o4pw0nc02sthz/Foodnetwork_IT.m3u8"
+      ]
+    },
+    {
+      "name": "HGTV",
+      "urls": [
+        "https://d1tidto9vz737l.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-joaw4f4kh2en1/HGTV_IT.m3u8"
       ]
     }
   ],
