@@ -268,12 +268,14 @@
     {
       "name": "BFM DICI Alpes du Sud",
       "urls": [
+        "https://live-cdn-bfmtvalp-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8"
       ]
     },
     {
       "name": "BFM DICI Haute-Provence",
       "urls": [
+        "https://live-cdn-bfmtvpro-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8"
       ]
     },
@@ -315,6 +317,7 @@
     {
       "name": "BFM Tech & Co",
       "urls": [
+        "https://live-cdn-technco-euw1.bfmb.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8"
       ]
     },
