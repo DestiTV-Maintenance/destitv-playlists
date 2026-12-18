@@ -327,6 +327,94 @@
         "https://live-cdn-bfmtvvar-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8"
       ]
+    },
+    {
+      "name": "TF1",
+      "urls": []
+    },
+    {
+      "name": "France 2",
+      "urls": []
+    },
+    {
+      "name": "France 3",
+      "urls": []
+    },
+    {
+      "name": "France 4",
+      "urls": []
+    },
+    {
+      "name": "France 5",
+      "urls": []
+    },
+    {
+      "name": "M6",
+      "urls": []
+    },
+    {
+      "name": "LCP / Public Sénat",
+      "urls": []
+    },
+    {
+      "name": "W9",
+      "urls": []
+    },
+    {
+      "name": "TMC",
+      "urls": []
+    },
+    {
+      "name": "TFX",
+      "urls": []
+    },
+    {
+      "name": "Gulli",
+      "urls": []
+    },
+    {
+      "name": "CNEWS",
+      "urls": []
+    },
+    {
+      "name": "LCI",
+      "urls": []
+    },
+    {
+      "name": "CSTAR",
+      "urls": []
+    },
+    {
+      "name": "T18",
+      "urls": []
+    },
+    {
+      "name": "NOVO19",
+      "urls": []
+    },
+    {
+      "name": "TF1 Séries Films",
+      "urls": []
+    },
+    {
+      "name": "L'Équipe",
+      "urls": []
+    },
+    {
+      "name": "6ter",
+      "urls": []
+    },
+    {
+      "name": "RMC Story",
+      "urls": []
+    },
+    {
+      "name": "RMC Découverte",
+      "urls": []
+    },
+    {
+      "name": "RMC Life",
+      "urls": []
     }
   ],
   "italie": [
