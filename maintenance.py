@@ -146,6 +146,33 @@ def refresh_fast(entries,country):
                     e['urls'].append(line)
         except Exception as exc:
             print('FAST index unavailable',file,type(exc).__name__)
+def refresh_extra(entries,country):
+    if country=='cinema':
+        return
+    indexes={'france':['https://raw.githubusercontent.com/ZeroxarZ/iptv-fr/main/playlist_fr.m3u8','https://iptv-org.github.io/iptv/languages/fra.m3u'],'italie':['https://raw.githubusercontent.com/sfiorini/IPTV-Italy/main/iptvitaly.m3u','https://iptv-org.github.io/iptv/languages/ita.m3u']}[country]
+    known={key(e['name']):e for e in entries}
+    for index in indexes:
+        try:
+            data,_,_=read(index,4000000)
+            title=''
+            for line in data.decode('utf-8-sig',errors='replace').splitlines():
+                line=line.strip()
+                if line.startswith('#EXTINF:'):
+                    title=re.sub(r'\s*\[.*?\]|\s*\(\d+[pi]\)','',line.split(',',1)[-1]).strip()
+                    continue
+                if not title or not valid_url(line):
+                    continue
+                p=urllib.parse.urlsplit(line)
+                if p.query or not p.path.endswith('.m3u8') or p.hostname not in APPROVED.get(country,set()):
+                    continue
+                k=key(title)
+                if k not in known:
+                    known[k]={'name':title,'urls':[]}
+                    entries.append(known[k])
+                if line not in known[k]['urls']:
+                    known[k]['urls'].append(line)
+        except Exception as exc:
+            print('Extra index unavailable',index,type(exc).__name__)
 def load_previous(path):
     result={}
     if path.exists():
@@ -169,6 +196,7 @@ def main():
         entries=[{'name':e['name'],'urls':list(e['urls'])} for e in sources.get(name,[])]
         index_ok=refresh_candidates(entries,name)
         refresh_fast(entries,name)
+        refresh_extra(entries,name)
         known={key(e['name']):e for e in entries}
         # Preserve yesterday's approved stream if the external index is temporarily unavailable.
         for k,(title,url) in previous.items():
