@@ -1,83 +1,173 @@
-import json, pathlib, urllib.request, urllib.parse, concurrent.futures, datetime
-ROOT=pathlib.Path(__file__).parent
-def read(url):
-    if urllib.parse.urlsplit(url).scheme != 'https':
-        raise ValueError('HTTPS required')
-    req=urllib.request.Request(url,headers={'User-Agent':'DestiTV-Maintenance/1.0'})
-    with urllib.request.urlopen(req,timeout=12) as res:
-        if urllib.parse.urlsplit(res.geturl()).scheme != 'https':
-            raise ValueError('HTTPS required')
-        return res.read(131072)
-def check(entry):
-    for url in entry['urls']:
-        try:
-            raw=read(url)
-            if raw.lstrip().startswith(b'#EXTM3U') and b'#EXT-X-' in raw:
-                return entry['name'],url
-        except Exception:
-            pass
-    return entry['name'],None
-# Refresh candidates from a maintained public index, restricted to reviewed
-# broadcaster endpoints. Never import arbitrary third-party stream hosts.
+import json, pathlib, urllib.request, urllib.parse, concurrent.futures, datetime, re, unicodedata, hashlib
+ROOT = pathlib.Path(__file__).parent
+GROUPS = {'france':'France','italie':'Italie','cinema':'Cinéma'}
+UA = 'DestiTV-Maintenance/1.0'
 APPROVED = {
     'france': {'tv.airconnectradio.com','live-kto.akamaized.net','figarotv-live.freecaster.com','videas.agglo-lenslievin.fr','evandis.streamakaci.tv','tebeo.streamakaci.tv','tv3v.live-kd.com','tv7.live-kd.com','vosgestv.live-kd.com','live.creacast.com'},
     'italie': {'video-ar.radioradicale.it','wzstreaming.rai.it','radioitaliatv.akamaized.net','rainews1-live.akamaized.net','tgrfriuli-live.akamaized.net','tgrbolzano-live.akamaized.net','tgrtrento-live.akamaized.net','tgrfriulibis-live.akamaized.net','stream.rdstv.radio','hls-live-tv2000.akamaized.net','antennasicilialive.cdn.netrw.it','live.antennasudwebtv.it','stream.paroledivita.org','telejato.liberotratto.com','playerssl.telemia.tv','livetr.teleromagna.it','umbriatv.stream.rubidia.it'},
 }
-def refresh_candidates(entries, country):
-    import re
+
+APPROVED['france'].update({'live.france24.com','artesimulcast.akamaized.net','ott.tv5monde.com','livefrancetv.akamaized.net','streamtv.cdn.dvmr.fr','stream2.mandarine.media','africa24.vedge.infomaniak.com','dbmtv.vedge.infomaniak.com','streamer01.myvideoplace.tv'})
+APPROVED['italie'].update({'iptv.peer.biz','senato-live.morescreens.com','stream6-rai-it.akamaized.net','live.ipstream.it','streaming.softwarecreation.it','live.mariatvcdn.com','stream.mariatvcdn.com','media2021.rtvweb.com','ed05.top-ix.org','sb.top-ix.org','liveac915ha.streamcloud.it'})
+def key(title):
+    title=re.sub(r'\s*\[.*?\]|\s*\(\d+[pi]\)','',title)
+    return ''.join(c for c in unicodedata.normalize('NFKD',title.casefold()) if c.isalnum())
+def valid_url(url):
+    p=urllib.parse.urlsplit(url)
+    return p.scheme=='https' and bool(p.hostname) and not p.username and not p.password
+def read(url, limit=262144, partial=False):
+    if not valid_url(url):
+        raise ValueError('invalid HTTPS URL')
+    headers={'User-Agent':UA}
+    if partial:
+        headers['Range']='bytes=0-4095'
+    req=urllib.request.Request(url,headers=headers)
+    with urllib.request.urlopen(req,timeout=8) as res:
+        if not valid_url(res.geturl()):
+            raise ValueError('invalid redirect')
+        return res.read(limit),res.geturl(),res.headers.get_content_type()
+def manifest(url,depth=0):
+    if depth>2:
+        return False
+    data,base,_=read(url)
+    body=data.decode('utf-8-sig',errors='replace')
+    if not body.lstrip().startswith('#EXTM3U') or '#EXT-X-' not in body:
+        return False
+    lines=[x.strip() for x in body.splitlines() if x.strip()]
+    variants=[]
+    media=[]
+    pending=False
+    for line in lines:
+        if line.startswith('#EXT-X-STREAM-INF:'):
+            pending=True
+        elif not line.startswith('#'):
+            if pending:
+                variants.append(urllib.parse.urljoin(base,line))
+                pending=False
+            else:
+                media.append(urllib.parse.urljoin(base,line))
+    if variants:
+        for v in variants[-2:]:
+            try:
+                if manifest(v,depth+1):
+                    return True
+            except Exception:
+                pass
+        return False
+    if not media or not any(x.startswith('#EXTINF:') for x in lines):
+        return False
+    for segment in media[-2:]:
+        try:
+            try:
+                chunk,_,mime=read(segment,4096,True)
+            except Exception:
+                chunk,_,mime=read(segment,4096)
+            if len(chunk)>=188 and mime not in ('text/html','application/json','text/plain') and not chunk.lstrip().startswith((b'<',b'{',b'#EXTM3U')):
+                return True
+        except Exception:
+            pass
+    return False
+def check(entry):
+    for url in entry['urls'][:4]:
+        try:
+            if manifest(url):
+                return entry['name'],url
+        except Exception:
+            pass
+    return entry['name'],None
+def refresh_candidates(entries,country):
     code={'france':'fr','italie':'it'}[country]
     try:
-        index='https://iptv-org.github.io/iptv/countries/'+code+'.m3u'
-        with urllib.request.urlopen(index,timeout=20) as res:
-            lines=res.read(4000000).decode('utf-8-sig').splitlines()
-        byname={e['name'].casefold():e for e in entries}
+        data,_,_=read('https://iptv-org.github.io/iptv/countries/'+code+'.m3u',4000000)
+        lines=data.decode('utf-8-sig').splitlines()
+        byname={key(e['name']):e for e in entries}
         title=''
         for line in lines:
             if line.startswith('#EXTINF:'):
                 title=re.sub(r'\s*\[.*?\]|\s*\(\d+[pi]\)','',line.split(',',1)[-1]).strip()
                 continue
-            if not title or not line.startswith('https://'):
+            if line.startswith('#') or not title or not valid_url(line):
                 continue
             url=urllib.parse.urlsplit(line)
-            if url.hostname not in APPROVED[country] or url.query or url.username or not url.path.endswith('.m3u8'):
+            if url.hostname not in APPROVED[country] or url.query or not url.path.endswith('.m3u8'):
                 continue
-            entry=byname.get(title.casefold())
+            entry=byname.get(key(title))
             if entry is None:
                 entry={'name':title,'urls':[]}
                 entries.append(entry)
-                byname[title.casefold()]=entry
+                byname[key(title)]=entry
             if line not in entry['urls']:
                 entry['urls'].append(line)
-        return entries
+        return True
     except Exception as exc:
         print('Index unavailable:',country,type(exc).__name__)
-        return entries
-
+        return False
+def load_previous(path):
+    result={}
+    if path.exists():
+        lines=path.read_text().splitlines()
+        for i,line in enumerate(lines[:-1]):
+            if line.startswith('#EXTINF:') and valid_url(lines[i+1]):
+                title=line.split(',',1)[-1]
+                result[key(title)]=(title,lines[i+1])
+    return result
+def row(title,url,group):
+    title=title.replace('\n',' ').replace('\r',' ').replace('"',"'")
+    ident='destitv-'+hashlib.sha256(key(title).encode()).hexdigest()[:14]
+    return ['#EXTINF:-1 tvg-id="'+ident+'" group-title="'+group+'",'+title,url]
 def main():
     sources=json.loads((ROOT/'sources.json').read_text())
     report={}
-    for name in ('france','italie','cinema'):
-        entries=sources.get(name,[])
-        if name in APPROVED:
-            entries=refresh_candidates(entries,name)
+    combined=['#EXTM3U']
+    for name,group in GROUPS.items():
         path=ROOT/(name+'.m3u')
-        old={}
-        if path.exists():
-            lines=path.read_text().splitlines()
-            for i,line in enumerate(lines[:-1]):
-                if line.startswith('#EXTINF:') and lines[i+1].startswith('https://'):
-                    old[line.split(',',1)[-1]]=lines[i+1]
-        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        previous=load_previous(path)
+        entries=[{'name':e['name'],'urls':list(e['urls'])} for e in sources.get(name,[])]
+        index_ok=refresh_candidates(entries,name) if name in APPROVED else None
+        known={key(e['name']):e for e in entries}
+        # Preserve yesterday's approved stream if the external index is temporarily unavailable.
+        for k,(title,url) in previous.items():
+            if k not in known:
+                entry={'name':title,'urls':[url]}
+                entries.append(entry)
+                known[k]=entry
+            elif url not in known[k]['urls']:
+                known[k]['urls'].append(url)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
             results=list(pool.map(check,entries))
         output=['#EXTM3U']
+        passed=0
+        retained=0
+        details=[]
+        seen=set()
         for title,url in results:
-            selected=url or old.get(title)
+            k=key(title)
+            if k in seen:
+                continue
+            seen.add(k)
+            selected=url
+            if url:
+                passed+=1
+                state='segment_ok'
+            elif k in previous:
+                selected=previous[k][1]
+                retained+=1
+                state='last_known'
+            else:
+                state='unavailable'
             if selected:
-                output.extend(['#EXTINF:-1,'+title.replace('\n',' '),selected])
-        if len(output)>1:
+                output.extend(row(title,selected,group))
+            details.append({'name':title,'state':state})
+        # Never overwrite a non-empty playlist with an empty result.
+        if len(output)>1 or not path.exists():
             path.write_text('\n'.join(output)+'\n')
-        report[name]={'configured':len(entries),'manifest_ok':sum(bool(u) for _,u in results),'published':(len(output)-1)//2}
+        if len(output)>1:
+            combined.extend(output[1:])
+        report[name]={'configured':len(seen),'segment_ok':passed,'retained':retained,'published':(len(output)-1)//2,'index_ok':index_ok,'channels':details}
+    if len(combined)>1:
+        (ROOT/'destitv.m3u').write_text('\n'.join(combined)+'\n')
     report['checked_at']=datetime.datetime.now(datetime.timezone.utc).isoformat()
-    (ROOT/'status.json').write_text(json.dumps(report,indent=2)+'\n')
+    (ROOT/'status.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n')
+    print(json.dumps({k:{a:b for a,b in v.items() if a!='channels'} for k,v in report.items() if isinstance(v,dict)},ensure_ascii=False))
 if __name__=='__main__':
     main()
