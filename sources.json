@@ -562,7 +562,8 @@
     {
       "name": "Rai News 24",
       "urls": [
-        "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8"
+        "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8",
+        "https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/playlist_mo.m3u8"
       ]
     },
     {
@@ -1503,6 +1504,48 @@
       "name": "Video Mediterraneo",
       "urls": [
         "https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Rai 1",
+      "urls": [
+        "https://raiuno3-live.akamaized.net/hls/live/2017910/raiuno3/raiuno3/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Rai 2",
+      "urls": [
+        "https://raidue3-live.akamaized.net/hls/live/2017983/raidue3/raidue3/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Rai 3",
+      "urls": [
+        "https://raitre3-live.akamaized.net/hls/live/2018002/raitre3/raitre3/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Rete 4",
+      "urls": [
+        "https://live02-col.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8"
+      ]
+    },
+    {
+      "name": "Canale 5",
+      "urls": [
+        "https://live02-col.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8"
+      ]
+    },
+    {
+      "name": "Italia 1",
+      "urls": [
+        "https://live02-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8"
+      ]
+    },
+    {
+      "name": "La7",
+      "urls": [
+        "https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8"
       ]
     }
   ],
