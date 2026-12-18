@@ -1,5 +1,31 @@
 {
-  "france": [],
-  "italie": [],
+  "france": [
+    {
+      "name": "KTO",
+      "urls": [
+        "https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8"
+      ]
+    },
+    {
+      "name": "TéléGohelle",
+      "urls": [
+        "https://videas.agglo-lenslievin.fr/index.m3u8"
+      ]
+    }
+  ],
+  "italie": [
+    {
+      "name": "Camera dei Deputati",
+      "urls": [
+        "https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Rai Südtirol",
+      "urls": [
+        "https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8"
+      ]
+    }
+  ],
   "cinema": []
 }
