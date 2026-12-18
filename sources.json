@@ -3,6 +3,7 @@
     {
       "name": "KTO",
       "urls": [
+        "https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8",
         "https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8"
       ]
     },
@@ -239,6 +240,7 @@
     {
       "name": "BFM TV",
       "urls": [
+        "https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8"
       ]
     },
@@ -409,6 +411,7 @@
     {
       "name": "Telejato",
       "urls": [
+        "https://648026e87a75e.streamlock.net:443/telejato/telejato/playlist.m3u8",
         "https://telejato.liberotratto.com/hls/0/stream.m3u8"
       ]
     },
