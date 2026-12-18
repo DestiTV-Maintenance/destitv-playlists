@@ -1,12 +1,12 @@
 {
   "france": {
     "configured": 78,
-    "segment_ok": 42,
+    "segment_ok": 45,
     "retained": 2,
-    "published": 44,
+    "published": 47,
     "index_ok": true,
-    "urls_tested": 73,
-    "urls_ok": 43,
+    "urls_tested": 76,
+    "urls_ok": 46,
     "channels": [
       {
         "name": "TF1",
@@ -143,18 +143,33 @@
       },
       {
         "name": "RMC Story",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "d15aro46bnpfm8.cloudfront.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "RMC Découverte",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "d16zzycxcd0m0r.cloudfront.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "RMC Life",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "d3dcdjv6dx07iz.cloudfront.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "KTO",
@@ -750,12 +765,12 @@
   },
   "italie": {
     "configured": 164,
-    "segment_ok": 124,
-    "retained": 2,
+    "segment_ok": 125,
+    "retained": 1,
     "published": 126,
     "index_ok": true,
     "urls_tested": 168,
-    "urls_ok": 124,
+    "urls_ok": 125,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1123,11 +1138,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           },
           {
             "host": "live.ipstream.it",
@@ -2516,5 +2531,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T10:07:46.965882+00:00"
+  "checked_at": "2026-12-18T10:12:29.337598+00:00"
 }
