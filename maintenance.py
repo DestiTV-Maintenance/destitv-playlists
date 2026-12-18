@@ -116,6 +116,36 @@ def refresh_candidates(entries,country):
     except Exception as exc:
         print('Index unavailable:',country,type(exc).__name__)
         return False
+def refresh_fast(entries,country):
+    # Public ad-supported platform indexes; only direct HTTPS delivery URLs.
+    files={'france':['fr_pluto','fr_rakuten','fr_samsung','fr_plex'],'italie':['it_pluto','it_rakuten','it_samsung','it_plex'],'cinema':['fr_pluto','fr_rakuten','fr_samsung','fr_plex']}[country]
+    byname={key(e['name']):e for e in entries}
+    for file in files:
+        try:
+            data,_,_=read('https://raw.githubusercontent.com/iptv-org/iptv/master/streams/'+file+'.m3u',4000000)
+            title=''
+            for line in data.decode('utf-8-sig').splitlines():
+                if line.startswith('#EXTINF:'):
+                    title=re.sub(r'\s*\[.*?\]|\s*\(\d+[pi]\)','',line.split(',',1)[-1]).strip()
+                    continue
+                if not title or not valid_url(line):
+                    continue
+                p=urllib.parse.urlsplit(line)
+                if p.query or not p.path.endswith('.m3u8') or not any(p.hostname.endswith('.'+h) for h in ('amagi.tv','wurl.tv','wurl.com','pluto.tv','rakuten.tv','plex.tv','cloudfront.net','akamaized.net')):
+                    continue
+                film=bool(re.search(r'cin[eé]|film|movie|action|thriller|western|romance|com[eé]die|horreur',title,re.I))
+                if country=='cinema' and not film or country=='france' and film:
+                    continue
+                k=key(title)
+                e=byname.get(k)
+                if e is None:
+                    e={'name':title,'urls':[]}
+                    entries.append(e)
+                    byname[k]=e
+                if line not in e['urls']:
+                    e['urls'].append(line)
+        except Exception as exc:
+            print('FAST index unavailable',file,type(exc).__name__)
 def load_previous(path):
     result={}
     if path.exists():
@@ -138,6 +168,7 @@ def main():
         previous=load_previous(path)
         entries=[{'name':e['name'],'urls':list(e['urls'])} for e in sources.get(name,[])]
         index_ok=refresh_candidates(entries,name)
+        refresh_fast(entries,name)
         known={key(e['name']):e for e in entries}
         # Preserve yesterday's approved stream if the external index is temporarily unavailable.
         for k,(title,url) in previous.items():
