@@ -127,6 +127,78 @@
       "urls": [
         "https://livefrancetv.akamaized.net/hls/live/2038304/Finfo/index.m3u8"
       ]
+    },
+    {
+      "name": "Africa 24",
+      "urls": [
+        "https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8"
+      ]
+    },
+    {
+      "name": "Africa 24 Sport",
+      "urls": [
+        "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8"
+      ]
+    },
+    {
+      "name": "Alpe d'Huez TV",
+      "urls": [
+        "https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8"
+      ]
+    },
+    {
+      "name": "Brionnais TV",
+      "urls": [
+        "https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "DBM TV",
+      "urls": [
+        "https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Générations TV",
+      "urls": [
+        "https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8"
+      ]
+    },
+    {
+      "name": "Puissance TV",
+      "urls": [
+        "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8"
+      ]
+    },
+    {
+      "name": "TV78",
+      "urls": [
+        "https://streamtv.cdn.dvmr.fr/TV78/ngrp:tv78.stream_all/master.m3u8"
+      ]
+    },
+    {
+      "name": "TVR",
+      "urls": [
+        "https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8"
+      ]
+    },
+    {
+      "name": "ViaOccitanie",
+      "urls": [
+        "https://streamer01.myvideoplace.tv/streamer02/hls/MDS_VIA_PAD_301117.m3u8"
+      ]
+    },
+    {
+      "name": "ViaTelePaese",
+      "urls": [
+        "https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8"
+      ]
+    },
+    {
+      "name": "Euronews Français",
+      "urls": [
+        "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8"
+      ]
     }
   ],
   "italie": [
@@ -315,6 +387,162 @@
       "urls": [
         "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8"
       ]
+    },
+    {
+      "name": "50 Canale",
+      "urls": [
+        "https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Azzurra TV",
+      "urls": [
+        "https://ed05.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "CafeTV24",
+      "urls": [
+        "https://srvx1.selftv.video/cafe/live/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Canale Italia",
+      "urls": [
+        "https://liveac915ha.streamcloud.it/channel11/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Donna TV",
+      "urls": [
+        "https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "eTV Marche",
+      "urls": [
+        "https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "eTV Rete 7",
+      "urls": [
+        "https://live.ipstream.it/etv/etv.stream/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Giovanni Paolo TV",
+      "urls": [
+        "https://media2021.rtvweb.com/giovannipaolotv/web/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Gold TV",
+      "urls": [
+        "https://streaming.softwarecreation.it/GoldTv/GoldTv/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Gold TV Sat",
+      "urls": [
+        "https://streaming.softwarecreation.it/GoldTvSat/GoldTvSat/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Italian Fishing TV",
+      "urls": [
+        "https://fms.premio.link/fishingtv/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "MadeinBO TV",
+      "urls": [
+        "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Orler TV",
+      "urls": [
+        "https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Otto Channel",
+      "urls": [
+        "https://ottop-live-meride.akamaized.net/hls/live/2039996/ch1/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Peer TV Alto Adige",
+      "urls": [
+        "https://iptv.peer.biz/live/peertv-it.m3u8"
+      ]
+    },
+    {
+      "name": "Peer TV Südtirol",
+      "urls": [
+        "https://iptv.peer.biz/live/peertv.m3u8"
+      ]
+    },
+    {
+      "name": "Promovideo TV",
+      "urls": [
+        "https://media2021.rtvweb.com/promovideo_web/promovideo/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "QVC Italia",
+      "urls": [
+        "https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8"
+      ]
+    },
+    {
+      "name": "ReggioTV",
+      "urls": [
+        "https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Rete Biella TV",
+      "urls": [
+        "https://sb.top-ix.org/retebiella/streaming/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Senato TV",
+      "urls": [
+        "https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Sophia TV Italia",
+      "urls": [
+        "https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "T9",
+      "urls": [
+        "https://streaming.softwarecreation.it/tnove/tnove/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Teatro TV",
+      "urls": [
+        "https://m.iostream.it/hls/teatrotv/teatrotv.m3u8"
+      ]
+    },
+    {
+      "name": "TV7 Triveneta",
+      "urls": [
+        "https://www.gruppotv7.com:8090/hls/ireporter.m3u8"
+      ]
+    },
+    {
+      "name": "UniNettuno University TV",
+      "urls": [
+        "https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8"
+      ]
     }
   ],
   "cinema": [
@@ -340,6 +568,12 @@
       "name": "Into Crime",
       "urls": [
         "https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Ciné Western",
+      "urls": [
+        "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8"
       ]
     }
   ]
