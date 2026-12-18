@@ -1336,13 +1336,13 @@
     ]
   },
   "italie": {
-    "configured": 206,
-    "segment_ok": 152,
-    "retained": 3,
-    "published": 155,
+    "configured": 212,
+    "segment_ok": 159,
+    "retained": 2,
+    "published": 161,
     "index_ok": true,
-    "urls_tested": 215,
-    "urls_ok": 154,
+    "urls_tested": 223,
+    "urls_ok": 163,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1434,6 +1434,10 @@
         "name": "RDS Social TV",
         "state": "segment_ok",
         "tests": [
+          {
+            "host": "stream.rdstv.radio",
+            "state": "segment_ok"
+          },
           {
             "host": "stream.rdstv.radio",
             "state": "segment_ok"
@@ -1651,6 +1655,10 @@
           {
             "host": "live.mariatvcdn.com",
             "state": "segment_ok"
+          },
+          {
+            "host": "live.mariatvcdn.com",
+            "state": "segment_ok"
           }
         ]
       },
@@ -1726,11 +1734,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           },
           {
             "host": "live.ipstream.it",
@@ -2060,11 +2068,11 @@
       },
       {
         "name": "DellaTV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "183.giatvcdn.com",
-            "state": "TimeoutError"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2750,11 +2758,11 @@
       },
       {
         "name": "Telecyan",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "183.giatvcdn.com",
-            "state": "TimeoutError"
+            "state": "segment_ok"
           }
         ]
       },
@@ -3421,6 +3429,66 @@
         ]
       },
       {
+        "name": "Radio 3M InBlu",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream.mariatvcdn.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Azzurra Tv Vco",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "ed05.top-ix.org",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Tele Bruzzano",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "playerssl.telemia.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Telecolor Sicilia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "antennasicilialive.cdn.netrw.it",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Teleromagna 24",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "livetr.teleromagna.it",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "TSD Tv Arezzo",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream.mariatvcdn.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
         "name": "GM24",
         "state": "unavailable",
         "tests": [
@@ -3583,5 +3651,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T12:29:15.846197+00:00"
+  "checked_at": "2026-12-18T12:33:36.303298+00:00"
 }
