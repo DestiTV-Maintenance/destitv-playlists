@@ -1420,13 +1420,13 @@
     ]
   },
   "italie": {
-    "configured": 218,
-    "segment_ok": 164,
-    "retained": 3,
-    "published": 167,
+    "configured": 220,
+    "segment_ok": 170,
+    "retained": 5,
+    "published": 175,
     "index_ok": true,
-    "urls_tested": 229,
-    "urls_ok": 168,
+    "urls_tested": 236,
+    "urls_ok": 174,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -3070,8 +3070,12 @@
       },
       {
         "name": "Rai 1",
-        "state": "needs_local_validation",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          },
           {
             "host": "raiuno3-live.akamaized.net",
             "state": "http_403"
@@ -3080,8 +3084,12 @@
       },
       {
         "name": "Rai 2",
-        "state": "needs_local_validation",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "d3k8wzt41aflvx.cloudfront.net",
+            "state": "segment_ok"
+          },
           {
             "host": "raidue3-live.akamaized.net",
             "state": "http_403"
@@ -3090,7 +3098,7 @@
       },
       {
         "name": "Rai 3",
-        "state": "needs_local_validation",
+        "state": "last_known",
         "tests": [
           {
             "host": "raitre3-live.akamaized.net",
@@ -3100,8 +3108,12 @@
       },
       {
         "name": "Rete 4",
-        "state": "needs_local_validation",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "n-5-1.eu.cdn-redge.media",
+            "state": "segment_ok"
+          },
           {
             "host": "live02-col.msf.cdn.mediaset.net",
             "state": "http_403"
@@ -3110,8 +3122,12 @@
       },
       {
         "name": "Canale 5",
-        "state": "needs_local_validation",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "n-5-1.eu.cdn-redge.media",
+            "state": "segment_ok"
+          },
           {
             "host": "live02-col.msf.cdn.mediaset.net",
             "state": "http_403"
@@ -3120,8 +3136,12 @@
       },
       {
         "name": "Italia 1",
-        "state": "needs_local_validation",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "n-5-1.eu.cdn-redge.media",
+            "state": "segment_ok"
+          },
           {
             "host": "live02-col.msf.cdn.mediaset.net",
             "state": "http_403"
@@ -3194,6 +3214,26 @@
         "tests": [
           {
             "host": "webstream.multistream.it",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "La7d",
+        "state": "last_known",
+        "tests": [
+          {
+            "host": "d15umi5iaezxgx.cloudfront.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "Nove",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "streaming.aurora.enhanced.live",
             "state": "segment_ok"
           }
         ]
@@ -3795,5 +3835,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T16:14:25.534613+00:00"
+  "checked_at": "2026-12-18T16:20:06.135561+00:00"
 }
