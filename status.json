@@ -1,11 +1,11 @@
 {
   "france": {
-    "configured": 118,
+    "configured": 121,
     "segment_ok": 97,
     "retained": 4,
     "published": 101,
     "index_ok": true,
-    "urls_tested": 138,
+    "urls_tested": 141,
     "urls_ok": 99,
     "channels": [
       {
@@ -1240,6 +1240,36 @@
         ]
       },
       {
+        "name": "Arte Ⓖ",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "artesimulcast.akamaized.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "TV5 Monde Info",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ott.tv5monde.com",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "TV5 Monde FBS",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ott.tv5monde.com",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
         "name": "CNA (Algeria)",
         "state": "last_known",
         "tests": [
@@ -1263,12 +1293,12 @@
   },
   "italie": {
     "configured": 194,
-    "segment_ok": 150,
-    "retained": 2,
+    "segment_ok": 151,
+    "retained": 1,
     "published": 152,
     "index_ok": true,
     "urls_tested": 199,
-    "urls_ok": 151,
+    "urls_ok": 152,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1970,11 +2000,11 @@
       },
       {
         "name": "DellaTV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "183.giatvcdn.com",
-            "state": "TimeoutError"
+            "state": "segment_ok"
           }
         ]
       },
@@ -3373,5 +3403,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T10:34:45.761576+00:00"
+  "checked_at": "2026-12-18T12:03:09.460258+00:00"
 }
