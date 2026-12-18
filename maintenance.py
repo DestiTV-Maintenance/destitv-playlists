@@ -17,11 +17,49 @@ def check(entry):
         except Exception:
             pass
     return entry['name'],None
+# Refresh candidates from a maintained public index, restricted to reviewed
+# broadcaster endpoints. Never import arbitrary third-party stream hosts.
+APPROVED = {
+    'france': {'tv.airconnectradio.com','live-kto.akamaized.net','figarotv-live.freecaster.com','videas.agglo-lenslievin.fr','evandis.streamakaci.tv','tebeo.streamakaci.tv','tv3v.live-kd.com','tv7.live-kd.com','vosgestv.live-kd.com','live.creacast.com'},
+    'italie': {'video-ar.radioradicale.it','wzstreaming.rai.it','radioitaliatv.akamaized.net','rainews1-live.akamaized.net','tgrfriuli-live.akamaized.net','tgrbolzano-live.akamaized.net','tgrtrento-live.akamaized.net','tgrfriulibis-live.akamaized.net','stream.rdstv.radio','hls-live-tv2000.akamaized.net','antennasicilialive.cdn.netrw.it','live.antennasudwebtv.it','stream.paroledivita.org','telejato.liberotratto.com','playerssl.telemia.tv','livetr.teleromagna.it','umbriatv.stream.rubidia.it'},
+}
+def refresh_candidates(entries, country):
+    import re
+    code={'france':'fr','italie':'it'}[country]
+    try:
+        index='https://iptv-org.github.io/iptv/countries/'+code+'.m3u'
+        with urllib.request.urlopen(index,timeout=20) as res:
+            lines=res.read(4000000).decode('utf-8-sig').splitlines()
+        byname={e['name'].casefold():e for e in entries}
+        title=''
+        for line in lines:
+            if line.startswith('#EXTINF:'):
+                title=re.sub(r'\s*\[.*?\]|\s*\(\d+[pi]\)','',line.split(',',1)[-1]).strip()
+                continue
+            if not title or not line.startswith('https://'):
+                continue
+            url=urllib.parse.urlsplit(line)
+            if url.hostname not in APPROVED[country] or url.query or url.username or not url.path.endswith('.m3u8'):
+                continue
+            entry=byname.get(title.casefold())
+            if entry is None:
+                entry={'name':title,'urls':[]}
+                entries.append(entry)
+                byname[title.casefold()]=entry
+            if line not in entry['urls']:
+                entry['urls'].append(line)
+        return entries
+    except Exception as exc:
+        print('Index unavailable:',country,type(exc).__name__)
+        return entries
+
 def main():
     sources=json.loads((ROOT/'sources.json').read_text())
     report={}
     for name in ('france','italie','cinema'):
         entries=sources.get(name,[])
+        if name in APPROVED:
+            entries=refresh_candidates(entries,name)
         path=ROOT/(name+'.m3u')
         old={}
         if path.exists():
