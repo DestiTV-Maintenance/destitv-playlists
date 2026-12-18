@@ -124,7 +124,7 @@
       },
       {
         "name": "Gulli",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": []
       },
       {
@@ -281,7 +281,7 @@
       },
       {
         "name": "TéléGohelle",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "videas.agglo-lenslievin.fr",
@@ -331,7 +331,7 @@
       },
       {
         "name": "Littoral FM TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.creacast.com",
@@ -341,7 +341,7 @@
       },
       {
         "name": "Moselle TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.creacast.com",
@@ -453,7 +453,7 @@
       },
       {
         "name": "TV5MONDE Europe",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "ott.tv5monde.com",
@@ -467,7 +467,7 @@
       },
       {
         "name": "TV5MONDE France Belgique Suisse",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "ott.tv5monde.com",
@@ -547,7 +547,7 @@
       },
       {
         "name": "TV78",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streamtv.cdn.dvmr.fr",
@@ -557,7 +557,7 @@
       },
       {
         "name": "TVR",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streamtv.cdn.dvmr.fr",
@@ -567,7 +567,7 @@
       },
       {
         "name": "ViaOccitanie",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streamer01.myvideoplace.tv",
@@ -825,7 +825,7 @@
       },
       {
         "name": "TV7 Bordeaux",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.digiteka.com",
@@ -835,7 +835,7 @@
       },
       {
         "name": "Wéo Hauts-de-France",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.digiteka.com",
@@ -845,7 +845,7 @@
       },
       {
         "name": "Wéo Picardie",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.digiteka.com",
@@ -855,7 +855,7 @@
       },
       {
         "name": "TV Finance",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "strhlslb01.streamakaci.tv",
@@ -875,7 +875,7 @@
       },
       {
         "name": "Francophonie24",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5421175365ea3.streamlock.net",
@@ -895,7 +895,7 @@
       },
       {
         "name": "TV Tarn",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.creacast.com",
@@ -905,7 +905,7 @@
       },
       {
         "name": "20 Minutes TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "lives.digiteka.com",
@@ -935,7 +935,7 @@
       },
       {
         "name": "TV5MONDE Info",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "ott.tv5monde.com",
@@ -969,7 +969,7 @@
       },
       {
         "name": "TiVi5 Monde",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "ott.tv5monde.com",
@@ -979,7 +979,7 @@
       },
       {
         "name": "TVR (France)",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streamtv.cdn.dvmr.fr",
@@ -1299,7 +1299,7 @@
       },
       {
         "name": "ARTE (Français)",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "artesimulcast.akamaized.net",
@@ -1339,7 +1339,7 @@
       },
       {
         "name": "TV5 Monde",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "ott.tv5monde.com",
@@ -1349,7 +1349,7 @@
       },
       {
         "name": "Arte Ⓖ",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "artesimulcast.akamaized.net",
@@ -1359,7 +1359,7 @@
       },
       {
         "name": "TV5 Monde FBS",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "ott.tv5monde.com",
@@ -1379,7 +1379,7 @@
       },
       {
         "name": "ViaATV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streamer01.myvideoplace.tv",
@@ -1520,7 +1520,7 @@
       },
       {
         "name": "Antenna Sud",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.antennasudwebtv.it",
@@ -1530,7 +1530,7 @@
       },
       {
         "name": "Antenna Sud Extra",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.antennasudwebtv.it",
@@ -1634,11 +1634,11 @@
       },
       {
         "name": "Quarto Canale Flegreo",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "live.mariatvcdn.com",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -1718,7 +1718,7 @@
       },
       {
         "name": "TVL",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.mariatvcdn.com",
@@ -1768,7 +1768,7 @@
       },
       {
         "name": "Canale Italia",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "liveac915ha.streamcloud.it",
@@ -1778,7 +1778,7 @@
       },
       {
         "name": "Donna TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streaming.softwarecreation.it",
@@ -1788,11 +1788,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           },
           {
             "host": "live.ipstream.it",
@@ -1802,7 +1802,7 @@
       },
       {
         "name": "eTV Rete 7",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live.ipstream.it",
@@ -1812,7 +1812,7 @@
       },
       {
         "name": "Giovanni Paolo TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "media2021.rtvweb.com",
@@ -1822,7 +1822,7 @@
       },
       {
         "name": "Gold TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streaming.softwarecreation.it",
@@ -1832,7 +1832,7 @@
       },
       {
         "name": "Gold TV Sat",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streaming.softwarecreation.it",
@@ -1872,7 +1872,7 @@
       },
       {
         "name": "Otto Channel",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "ottop-live-meride.akamaized.net",
@@ -1902,7 +1902,7 @@
       },
       {
         "name": "Promovideo TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "media2021.rtvweb.com",
@@ -1962,7 +1962,7 @@
       },
       {
         "name": "T9",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streaming.softwarecreation.it",
@@ -1972,7 +1972,7 @@
       },
       {
         "name": "Teatro TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "m.iostream.it",
@@ -1982,7 +1982,7 @@
       },
       {
         "name": "TV7 Triveneta",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "www.gruppotv7.com",
@@ -2032,7 +2032,7 @@
       },
       {
         "name": "Adnkronos",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5e73cf528f404.streamlock.net",
@@ -2152,7 +2152,7 @@
       },
       {
         "name": "Entella TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5f22d76e220e1.streamlock.net",
@@ -2172,7 +2172,7 @@
       },
       {
         "name": "Etna Espresso Channel",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2182,7 +2182,7 @@
       },
       {
         "name": "Fano TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5cbd3bc28341f.streamlock.net",
@@ -2342,7 +2342,7 @@
       },
       {
         "name": "MediterraniaTV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "59bb40cf810aa.streamlock.net",
@@ -2362,7 +2362,7 @@
       },
       {
         "name": "Minformo TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2392,7 +2392,7 @@
       },
       {
         "name": "PrimAntenna TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5f22d76e220e1.streamlock.net",
@@ -2562,7 +2562,7 @@
       },
       {
         "name": "Retemia",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2572,7 +2572,7 @@
       },
       {
         "name": "Reteveneta",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "59d7d6f47d7fc.streamlock.net",
@@ -2582,7 +2582,7 @@
       },
       {
         "name": "Rossini TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5cbd3bc28341f.streamlock.net",
@@ -2712,7 +2712,7 @@
       },
       {
         "name": "Super J TV Teramo",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "54627d4fc5996.streamlock.net",
@@ -2752,7 +2752,7 @@
       },
       {
         "name": "Tele Pegaso Catania",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "flash2.xdevel.com",
@@ -2762,7 +2762,7 @@
       },
       {
         "name": "Tele Quattro",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "59d7d6f47d7fc.streamlock.net",
@@ -2772,7 +2772,7 @@
       },
       {
         "name": "Teleacras",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5cbd3bc28341f.streamlock.net",
@@ -2792,11 +2792,11 @@
       },
       {
         "name": "Telecity Lombardia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -2832,7 +2832,7 @@
       },
       {
         "name": "Telegela 647",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2842,7 +2842,7 @@
       },
       {
         "name": "Teleliberta",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "api.new.livestream.com",
@@ -2872,7 +2872,7 @@
       },
       {
         "name": "Telenord (Italy)",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2886,7 +2886,7 @@
       },
       {
         "name": "Telenova",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2894,7 +2894,7 @@
           },
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2920,7 +2920,7 @@
       },
       {
         "name": "Telestense",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5e73cf528f404.streamlock.net",
@@ -2940,7 +2940,7 @@
       },
       {
         "name": "Televallo",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5cbd3bc28341f.streamlock.net",
@@ -2950,7 +2950,7 @@
       },
       {
         "name": "TeleVenezia",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "59d8c0cee6f3d.streamlock.net",
@@ -2970,7 +2970,7 @@
       },
       {
         "name": "Trentino TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "5e73cf528f404.streamlock.net",
@@ -2980,7 +2980,7 @@
       },
       {
         "name": "TSN TeleSondrio News",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "59d8c0cee6f3d.streamlock.net",
@@ -2990,7 +2990,7 @@
       },
       {
         "name": "tv9 Telemaremma",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net",
@@ -3040,7 +3040,7 @@
       },
       {
         "name": "Rai 1",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "raiuno3-live.akamaized.net",
@@ -3050,7 +3050,7 @@
       },
       {
         "name": "Rai 2",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "raidue3-live.akamaized.net",
@@ -3060,7 +3060,7 @@
       },
       {
         "name": "Rai 3",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "raitre3-live.akamaized.net",
@@ -3070,7 +3070,7 @@
       },
       {
         "name": "Rete 4",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live02-col.msf.cdn.mediaset.net",
@@ -3080,7 +3080,7 @@
       },
       {
         "name": "Canale 5",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live02-col.msf.cdn.mediaset.net",
@@ -3090,7 +3090,7 @@
       },
       {
         "name": "Italia 1",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "live02-col.msf.cdn.mediaset.net",
@@ -3120,7 +3120,7 @@
       },
       {
         "name": "DMAX",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "d2j2nqgg7bzth.cloudfront.net",
@@ -3130,7 +3130,7 @@
       },
       {
         "name": "Real Time",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "d3562mgijzx0zq.cloudfront.net",
@@ -3140,7 +3140,7 @@
       },
       {
         "name": "Food Network",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "dk3okdd5036kz.cloudfront.net",
@@ -3150,7 +3150,7 @@
       },
       {
         "name": "HGTV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "d1tidto9vz737l.cloudfront.net",
@@ -3394,7 +3394,7 @@
       },
       {
         "name": "Museum TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "cdn-ue1-prod.tsv2.amagi.tv",
@@ -3404,7 +3404,7 @@
       },
       {
         "name": "Myzen TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "cdn-ue1-prod.tsv2.amagi.tv",
@@ -3484,7 +3484,7 @@
       },
       {
         "name": "Alma TV",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streaming.softwarecreation.it",
@@ -3604,7 +3604,7 @@
       },
       {
         "name": "GM24",
-        "state": "unavailable",
+        "state": "needs_local_validation",
         "tests": [
           {
             "host": "streaming.softwarecreation.it",
@@ -3755,5 +3755,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T12:41:44.402683+00:00"
+  "checked_at": "2026-12-18T15:55:49.519088+00:00"
 }
