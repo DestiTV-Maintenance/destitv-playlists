@@ -550,6 +550,7 @@
     {
       "name": "eTV Marche",
       "urls": [
+        "https://5f11919dca3bd.streamlock.net:443/E-TvMarche/_definst_/myStream/playlist.m3u8",
         "https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8"
       ]
     },
@@ -1198,12 +1199,14 @@
     {
       "name": "Telenord (Italy)",
       "urls": [
+        "https://64b16f23efbee.streamlock.net:443/telenord/telenord/playlist.m3u8",
         "https://5db313b643fd8.streamlock.net/Telenord/Telenord/playlist.m3u8"
       ]
     },
     {
       "name": "Telenova",
       "urls": [
+        "https://64b16f23efbee.streamlock.net:443/telenova/telenova/playlist.m3u8",
         "https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8"
       ]
     },
