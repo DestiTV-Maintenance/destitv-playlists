@@ -1,89 +1,89 @@
 #EXTM3U
-#EXTINF:-1,Camera dei Deputati
+#EXTINF:-1 tvg-id="destitv-cbbbd046ddb0fb" group-title="Italie",Camera dei Deputati
 https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
-#EXTINF:-1,Rai Südtirol
+#EXTINF:-1 tvg-id="destitv-9df08e6d95920c" group-title="Italie",Rai Südtirol
 https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
-#EXTINF:-1,Radio Italia TV
+#EXTINF:-1 tvg-id="destitv-5e4df862ee4e17" group-title="Italie",Radio Italia TV
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
-#EXTINF:-1,Rai 3 Friuli Venezia Giulia
+#EXTINF:-1 tvg-id="destitv-f9c905e2e1e564" group-title="Italie",Rai 3 Friuli Venezia Giulia
 https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
-#EXTINF:-1,Rai 3 Bolzano
+#EXTINF:-1 tvg-id="destitv-a47eb4531cbec6" group-title="Italie",Rai 3 Bolzano
 https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
-#EXTINF:-1,Rai 3 Trento
+#EXTINF:-1 tvg-id="destitv-d99c0a7a10a8d4" group-title="Italie",Rai 3 Trento
 https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
-#EXTINF:-1,RDS Social TV
+#EXTINF:-1 tvg-id="destitv-47cde83751e9ca" group-title="Italie",RDS Social TV
 https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
-#EXTINF:-1,TV2000
+#EXTINF:-1 tvg-id="destitv-a40da31b11a60e" group-title="Italie",TV2000
 https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
-#EXTINF:-1,Antenna Sicilia
+#EXTINF:-1 tvg-id="destitv-7c10bb0bd4031c" group-title="Italie",Antenna Sicilia
 https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8
-#EXTINF:-1,BeJoy Kids
+#EXTINF:-1 tvg-id="destitv-f8c78f631b7f98" group-title="Italie",BeJoy Kids
 https://stream.paroledivita.org/bejoy.m3u8
-#EXTINF:-1,Parole di Vita
+#EXTINF:-1 tvg-id="destitv-2dcea4c9bf59dd" group-title="Italie",Parole di Vita
 https://stream.paroledivita.org/paroledivita.m3u8
-#EXTINF:-1,Rai 3 BIS FJK
+#EXTINF:-1 tvg-id="destitv-7c72f60c05f080" group-title="Italie",Rai 3 BIS FJK
 https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
-#EXTINF:-1,TeleMia
+#EXTINF:-1 tvg-id="destitv-1de050a9a6af33" group-title="Italie",TeleMia
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
-#EXTINF:-1,TeleMia Extra
+#EXTINF:-1 tvg-id="destitv-f5b6fa575190f6" group-title="Italie",TeleMia Extra
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
-#EXTINF:-1,Teleromagna
+#EXTINF:-1 tvg-id="destitv-d87faf0558f604" group-title="Italie",Teleromagna
 https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
-#EXTINF:-1,TR Sport
+#EXTINF:-1 tvg-id="destitv-2c2d25e9d9fc87" group-title="Italie",TR Sport
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
-#EXTINF:-1,Umbria TV
+#EXTINF:-1 tvg-id="destitv-a23e27f88e5f05" group-title="Italie",Umbria TV
 https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8
-#EXTINF:-1,Quarto Canale Flegreo
+#EXTINF:-1 tvg-id="destitv-42665319453609" group-title="Italie",Quarto Canale Flegreo
 https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
-#EXTINF:-1,TeleMistretta
+#EXTINF:-1 tvg-id="destitv-cbbc848604bfc0" group-title="Italie",TeleMistretta
 https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8
-#EXTINF:-1,Telepace 1
+#EXTINF:-1 tvg-id="destitv-12624b5f39b4c3" group-title="Italie",Telepace 1
 https://jk3lz2bwlw79-hls-live.mariatvcdn.it/teleradiopace1/efcc8fc46cab26315ce3f5845d76008f.sdp/playlist.m3u8
-#EXTINF:-1,Telepace 2
+#EXTINF:-1 tvg-id="destitv-71f01192cee181" group-title="Italie",Telepace 2
 https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6169cbd05dc2.sdp/playlist.m3u8
-#EXTINF:-1,Telepace 3
+#EXTINF:-1 tvg-id="destitv-247ff828720c59" group-title="Italie",Telepace 3
 https://932y4273djv8-hls-live.mariatvcdn.it/teleradiopace3/d2274c22e9ee09eb2eda01ed0496f8f5.sdp/playlist.m3u8
-#EXTINF:-1,Telepace 4
+#EXTINF:-1 tvg-id="destitv-112188d98a00de" group-title="Italie",Telepace 4
 https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc262697203d47d8f.sdp/playlist.m3u8
-#EXTINF:-1,TeleSanDomenico
+#EXTINF:-1 tvg-id="destitv-f6ea21ae4a88e2" group-title="Italie",TeleSanDomenico
 https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
-#EXTINF:-1,TV Prato
+#EXTINF:-1 tvg-id="destitv-761f2d6acab485" group-title="Italie",TV Prato
 https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8
-#EXTINF:-1,Mr Bean Animated IT
+#EXTINF:-1 tvg-id="destitv-a6f8e6c971e12f" group-title="Italie",Mr Bean Animated IT
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
-#EXTINF:-1,50 Canale
+#EXTINF:-1 tvg-id="destitv-423c9b70ee3493" group-title="Italie",50 Canale
 https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8
-#EXTINF:-1,Azzurra TV
+#EXTINF:-1 tvg-id="destitv-a30f3b8b9c0377" group-title="Italie",Azzurra TV
 https://ed05.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8
-#EXTINF:-1,CafeTV24
+#EXTINF:-1 tvg-id="destitv-0b69fdbe7789d4" group-title="Italie",CafeTV24
 https://srvx1.selftv.video/cafe/live/playlist.m3u8
-#EXTINF:-1,Italian Fishing TV
+#EXTINF:-1 tvg-id="destitv-ed9f9e021a3a35" group-title="Italie",Italian Fishing TV
 https://fms.premio.link/fishingtv/playlist.m3u8
-#EXTINF:-1,MadeinBO TV
+#EXTINF:-1 tvg-id="destitv-2b293045410c38" group-title="Italie",MadeinBO TV
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
-#EXTINF:-1,Orler TV
+#EXTINF:-1 tvg-id="destitv-f2e042538913fa" group-title="Italie",Orler TV
 https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
-#EXTINF:-1,Peer TV Alto Adige
+#EXTINF:-1 tvg-id="destitv-65fa0adcca6067" group-title="Italie",Peer TV Alto Adige
 https://iptv.peer.biz/live/peertv-it.m3u8
-#EXTINF:-1,Peer TV Südtirol
+#EXTINF:-1 tvg-id="destitv-6e8542917dfa85" group-title="Italie",Peer TV Südtirol
 https://iptv.peer.biz/live/peertv.m3u8
-#EXTINF:-1,QVC Italia
+#EXTINF:-1 tvg-id="destitv-45cfc799c7d3bd" group-title="Italie",QVC Italia
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
-#EXTINF:-1,ReggioTV
+#EXTINF:-1 tvg-id="destitv-2b47673a159e3c" group-title="Italie",ReggioTV
 https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
-#EXTINF:-1,Rete Biella TV
+#EXTINF:-1 tvg-id="destitv-a1908f4aab560b" group-title="Italie",Rete Biella TV
 https://sb.top-ix.org/retebiella/streaming/playlist.m3u8
-#EXTINF:-1,Senato TV
+#EXTINF:-1 tvg-id="destitv-eb35695eaefc69" group-title="Italie",Senato TV
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
-#EXTINF:-1,Sophia TV Italia
+#EXTINF:-1 tvg-id="destitv-93d57e67c014d1" group-title="Italie",Sophia TV Italia
 https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8
-#EXTINF:-1,UniNettuno University TV
+#EXTINF:-1 tvg-id="destitv-f33eb50ef33e11" group-title="Italie",UniNettuno University TV
 https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
-#EXTINF:-1,BeJoy.kids
-https://stream.paroledivita.org/bejoy.m3u8
-#EXTINF:-1,Rai 3 Trentino-Alto Adige Bolzano
+#EXTINF:-1 tvg-id="destitv-d3ed87d11fb0ed" group-title="Italie",Peer TV South Tyrol
+https://iptv.peer.biz/live/peertv-en.m3u8
+#EXTINF:-1 tvg-id="destitv-420105f4570ea1" group-title="Italie",Rai 3 Trentino-Alto Adige Bolzano
 https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
-#EXTINF:-1,Rai 3 Trentino-Alto Adige Trento
+#EXTINF:-1 tvg-id="destitv-f10de7deb9ad73" group-title="Italie",Rai 3 Trentino-Alto Adige Trento
 https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
-#EXTINF:-1,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Rai Sudtirol
+#EXTINF:-1 tvg-id="destitv-7524d68e1bfeb5" group-title="Italie",like Gecko) Chrome/149.0.0.0 Safari/537.36' group-title='Undefined',Rai Sudtirol
 https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8

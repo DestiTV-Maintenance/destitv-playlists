@@ -1,18 +1,442 @@
 {
   "france": {
-    "configured": 36,
-    "manifest_ok": 23,
-    "published": 24
+    "configured": 37,
+    "segment_ok": 22,
+    "retained": 2,
+    "published": 24,
+    "index_ok": true,
+    "channels": [
+      {
+        "name": "KTO",
+        "state": "unavailable"
+      },
+      {
+        "name": "TéléGohelle",
+        "state": "unavailable"
+      },
+      {
+        "name": "Air Connect TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Le Figaro TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Evandis Gospel TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "ILTV",
+        "state": "last_known"
+      },
+      {
+        "name": "Littoral FM TV",
+        "state": "unavailable"
+      },
+      {
+        "name": "Moselle TV",
+        "state": "unavailable"
+      },
+      {
+        "name": "Tébéo",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TV3V",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TV7 Colmar",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Vosges TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TV Monaco",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Kozoom TV",
+        "state": "last_known"
+      },
+      {
+        "name": "NatureTime France",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Mr Bean Animated FR",
+        "state": "segment_ok"
+      },
+      {
+        "name": "France 24 Français",
+        "state": "segment_ok"
+      },
+      {
+        "name": "ARTE",
+        "state": "unavailable"
+      },
+      {
+        "name": "TV5MONDE Europe",
+        "state": "unavailable"
+      },
+      {
+        "name": "TV5MONDE France Belgique Suisse",
+        "state": "unavailable"
+      },
+      {
+        "name": "Franceinfo",
+        "state": "unavailable"
+      },
+      {
+        "name": "Africa 24",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Africa 24 Sport",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Alpe d'Huez TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Brionnais TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "DBM TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Générations TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Puissance TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TV78",
+        "state": "unavailable"
+      },
+      {
+        "name": "TVR",
+        "state": "unavailable"
+      },
+      {
+        "name": "ViaOccitanie",
+        "state": "unavailable"
+      },
+      {
+        "name": "ViaTelePaese",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Euronews Français",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Le Figaro TV Ile-de-France",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Tebeo TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TiVi5 Monde",
+        "state": "unavailable"
+      },
+      {
+        "name": "TVR (France)",
+        "state": "unavailable"
+      }
+    ]
   },
   "italie": {
     "configured": 61,
-    "manifest_ok": 44,
-    "published": 44
+    "segment_ok": 44,
+    "retained": 0,
+    "published": 44,
+    "index_ok": true,
+    "channels": [
+      {
+        "name": "Camera dei Deputati",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Rai Südtirol",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Radio Italia TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Rai News 24",
+        "state": "unavailable"
+      },
+      {
+        "name": "Rai 3 Friuli Venezia Giulia",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Rai 3 Bolzano",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Rai 3 Trento",
+        "state": "segment_ok"
+      },
+      {
+        "name": "RDS Social TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TV2000",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Antenna Sicilia",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Antenna Sud",
+        "state": "unavailable"
+      },
+      {
+        "name": "Antenna Sud Extra",
+        "state": "unavailable"
+      },
+      {
+        "name": "BeJoy Kids",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Parole di Vita",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Rai 3 BIS FJK",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Telejato",
+        "state": "unavailable"
+      },
+      {
+        "name": "TeleMia",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TeleMia Extra",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Teleromagna",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TR Sport",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Umbria TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Quarto Canale Flegreo",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TeleMistretta",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Telepace 1",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Telepace 2",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Telepace 3",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Telepace 4",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TeleSanDomenico",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TV Prato",
+        "state": "segment_ok"
+      },
+      {
+        "name": "TVL",
+        "state": "unavailable"
+      },
+      {
+        "name": "Mr Bean Animated IT",
+        "state": "segment_ok"
+      },
+      {
+        "name": "50 Canale",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Azzurra TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "CafeTV24",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Canale Italia",
+        "state": "unavailable"
+      },
+      {
+        "name": "Donna TV",
+        "state": "unavailable"
+      },
+      {
+        "name": "eTV Marche",
+        "state": "unavailable"
+      },
+      {
+        "name": "eTV Rete 7",
+        "state": "unavailable"
+      },
+      {
+        "name": "Giovanni Paolo TV",
+        "state": "unavailable"
+      },
+      {
+        "name": "Gold TV",
+        "state": "unavailable"
+      },
+      {
+        "name": "Gold TV Sat",
+        "state": "unavailable"
+      },
+      {
+        "name": "Italian Fishing TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "MadeinBO TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Orler TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Otto Channel",
+        "state": "unavailable"
+      },
+      {
+        "name": "Peer TV Alto Adige",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Peer TV Südtirol",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Promovideo TV",
+        "state": "unavailable"
+      },
+      {
+        "name": "QVC Italia",
+        "state": "segment_ok"
+      },
+      {
+        "name": "ReggioTV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Rete Biella TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Senato TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Sophia TV Italia",
+        "state": "segment_ok"
+      },
+      {
+        "name": "T9",
+        "state": "unavailable"
+      },
+      {
+        "name": "Teatro TV",
+        "state": "unavailable"
+      },
+      {
+        "name": "TV7 Triveneta",
+        "state": "unavailable"
+      },
+      {
+        "name": "UniNettuno University TV",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Peer TV South Tyrol",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Rai 3 Trentino-Alto Adige Bolzano",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Rai 3 Trentino-Alto Adige Trento",
+        "state": "segment_ok"
+      },
+      {
+        "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Undefined\",Rai Sudtirol",
+        "state": "segment_ok"
+      }
+    ]
   },
   "cinema": {
     "configured": 5,
-    "manifest_ok": 5,
-    "published": 5
+    "segment_ok": 5,
+    "retained": 0,
+    "published": 5,
+    "index_ok": null,
+    "channels": [
+      {
+        "name": "Ciné Nanar",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Emotion L",
+        "state": "segment_ok"
+      },
+      {
+        "name": "ScreamIN",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Into Crime",
+        "state": "segment_ok"
+      },
+      {
+        "name": "Ciné Western",
+        "state": "segment_ok"
+      }
+    ]
   },
-  "checked_at": "2026-12-18T09:38:42.112722+00:00"
+  "checked_at": "2026-12-18T09:39:39.367821+00:00"
 }

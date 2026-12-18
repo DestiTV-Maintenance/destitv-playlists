@@ -1,49 +1,49 @@
 #EXTM3U
-#EXTINF:-1,Air Connect TV
+#EXTINF:-1 tvg-id="destitv-8cb3c538fb0848" group-title="France",Air Connect TV
 https://tv.airconnectradio.com/live.m3u8
-#EXTINF:-1,Le Figaro TV
+#EXTINF:-1 tvg-id="destitv-2c94d888b5faac" group-title="France",Le Figaro TV
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
-#EXTINF:-1,Evandis Gospel TV
+#EXTINF:-1 tvg-id="destitv-c3164ade227be1" group-title="France",Evandis Gospel TV
 https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8
-#EXTINF:-1,ILTV
+#EXTINF:-1 tvg-id="destitv-e5f51427dbfe7e" group-title="France",ILTV
 https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
-#EXTINF:-1,Tébéo
+#EXTINF:-1 tvg-id="destitv-b00270aa640c48" group-title="France",Tébéo
 https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
-#EXTINF:-1,TV3V
+#EXTINF:-1 tvg-id="destitv-23a6c6050752eb" group-title="France",TV3V
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
-#EXTINF:-1,TV7 Colmar
+#EXTINF:-1 tvg-id="destitv-0cd384e0c9fdd4" group-title="France",TV7 Colmar
 https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
-#EXTINF:-1,Vosges TV
+#EXTINF:-1 tvg-id="destitv-26c604b71e5ab0" group-title="France",Vosges TV
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
-#EXTINF:-1,TV Monaco
+#EXTINF:-1 tvg-id="destitv-e2a5dfd99bd843" group-title="France",TV Monaco
 https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8
-#EXTINF:-1,Kozoom TV
+#EXTINF:-1 tvg-id="destitv-a9b44735a2516b" group-title="France",Kozoom TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
-#EXTINF:-1,NatureTime France
+#EXTINF:-1 tvg-id="destitv-bfbff5288d1059" group-title="France",NatureTime France
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1,Mr Bean Animated FR
+#EXTINF:-1 tvg-id="destitv-ca6360cd0c4e2d" group-title="France",Mr Bean Animated FR
 https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
-#EXTINF:-1,France 24 Français
+#EXTINF:-1 tvg-id="destitv-9bb5450206b34a" group-title="France",France 24 Français
 https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
-#EXTINF:-1,Africa 24
+#EXTINF:-1 tvg-id="destitv-a3bd869cf02653" group-title="France",Africa 24
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
-#EXTINF:-1,Africa 24 Sport
+#EXTINF:-1 tvg-id="destitv-baa8f1501a42e1" group-title="France",Africa 24 Sport
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-#EXTINF:-1,Alpe d'Huez TV
+#EXTINF:-1 tvg-id="destitv-51397254508d8b" group-title="France",Alpe d'Huez TV
 https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
-#EXTINF:-1,Brionnais TV
+#EXTINF:-1 tvg-id="destitv-808c17a9834c77" group-title="France",Brionnais TV
 https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
-#EXTINF:-1,DBM TV
+#EXTINF:-1 tvg-id="destitv-98899dc1eca7f6" group-title="France",DBM TV
 https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
-#EXTINF:-1,Générations TV
+#EXTINF:-1 tvg-id="destitv-a0c467d8d8c96a" group-title="France",Générations TV
 https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
-#EXTINF:-1,Puissance TV
+#EXTINF:-1 tvg-id="destitv-8c4a66bde9082f" group-title="France",Puissance TV
 https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
-#EXTINF:-1,ViaTelePaese
+#EXTINF:-1 tvg-id="destitv-4b4602bc60c0db" group-title="France",ViaTelePaese
 https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
-#EXTINF:-1,Euronews Français
+#EXTINF:-1 tvg-id="destitv-94fd94e5b06d38" group-title="France",Euronews Français
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
-#EXTINF:-1,Le Figaro TV Ile-de-France
+#EXTINF:-1 tvg-id="destitv-d1d88598b90768" group-title="France",Le Figaro TV Ile-de-France
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
-#EXTINF:-1,Tebeo TV
+#EXTINF:-1 tvg-id="destitv-695ba9c0329da7" group-title="France",Tebeo TV
 https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8

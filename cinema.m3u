@@ -1,11 +1,11 @@
 #EXTM3U
-#EXTINF:-1,Ciné Nanar
+#EXTINF:-1 tvg-id="destitv-f5a9a88cdfc721" group-title="Cinéma",Ciné Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1,Emotion L
+#EXTINF:-1 tvg-id="destitv-c174f2544a4a5b" group-title="Cinéma",Emotion L
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
-#EXTINF:-1,ScreamIN
+#EXTINF:-1 tvg-id="destitv-cc5a92ba2195fb" group-title="Cinéma",ScreamIN
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
-#EXTINF:-1,Into Crime
+#EXTINF:-1 tvg-id="destitv-eed28da25bf348" group-title="Cinéma",Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1,Ciné Western
+#EXTINF:-1 tvg-id="destitv-d5958b2135b2e0" group-title="Cinéma",Ciné Western
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
