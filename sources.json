@@ -11,6 +11,18 @@
       "urls": [
         "https://videas.agglo-lenslievin.fr/index.m3u8"
       ]
+    },
+    {
+      "name": "Air Connect TV",
+      "urls": [
+        "https://tv.airconnectradio.com/live.m3u8"
+      ]
+    },
+    {
+      "name": "Le Figaro TV",
+      "urls": [
+        "https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8"
+      ]
     }
   ],
   "italie": [
@@ -24,6 +36,48 @@
       "name": "Rai Südtirol",
       "urls": [
         "https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8"
+      ]
+    },
+    {
+      "name": "Radio Italia TV",
+      "urls": [
+        "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8"
+      ]
+    },
+    {
+      "name": "Rai News 24",
+      "urls": [
+        "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Rai 3 Friuli Venezia Giulia",
+      "urls": [
+        "https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Rai 3 Bolzano",
+      "urls": [
+        "https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Rai 3 Trento",
+      "urls": [
+        "https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "RDS Social TV",
+      "urls": [
+        "https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8"
+      ]
+    },
+    {
+      "name": "TV2000",
+      "urls": [
+        "https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8"
       ]
     }
   ],
