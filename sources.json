@@ -538,6 +538,18 @@
       "urls": [
         "https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8"
       ]
+    },
+    {
+      "name": "BFM2",
+      "urls": [
+        "https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8"
+      ]
+    },
+    {
+      "name": "Africa 24 English",
+      "urls": [
+        "https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8"
+      ]
     }
   ],
   "italie": [
@@ -1579,6 +1591,12 @@
       "name": "HGTV",
       "urls": [
         "https://d1tidto9vz737l.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-joaw4f4kh2en1/HGTV_IT.m3u8"
+      ]
+    },
+    {
+      "name": "ACI Sport TV",
+      "urls": [
+        "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8"
       ]
     }
   ],
