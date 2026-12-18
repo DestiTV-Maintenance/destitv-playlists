@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 124,
-    "segment_ok": 98,
+    "configured": 125,
+    "segment_ok": 99,
     "retained": 4,
-    "published": 102,
+    "published": 103,
     "index_ok": true,
-    "urls_tested": 144,
-    "urls_ok": 100,
+    "urls_tested": 146,
+    "urls_ok": 101,
     "channels": [
       {
         "name": "TF1",
@@ -920,6 +920,30 @@
         ]
       },
       {
+        "name": "TV5MONDE Style",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "ott.tv5monde.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "TV5MONDE Info",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ott.tv5monde.com",
+            "state": "http_403"
+          },
+          {
+            "host": "ott.tv5monde.com",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
         "name": "Le Figaro TV Ile-de-France",
         "state": "segment_ok",
         "tests": [
@@ -1280,16 +1304,6 @@
         ]
       },
       {
-        "name": "TV5 Monde Info",
-        "state": "unavailable",
-        "tests": [
-          {
-            "host": "ott.tv5monde.com",
-            "state": "http_403"
-          }
-        ]
-      },
-      {
         "name": "TV5 Monde FBS",
         "state": "unavailable",
         "tests": [
@@ -1323,12 +1337,12 @@
   },
   "italie": {
     "configured": 194,
-    "segment_ok": 150,
-    "retained": 2,
+    "segment_ok": 151,
+    "retained": 1,
     "published": 152,
     "index_ok": true,
     "urls_tested": 199,
-    "urls_ok": 151,
+    "urls_ok": 152,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1372,11 +1386,11 @@
       },
       {
         "name": "Rai 3 Friuli Venezia Giulia",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "tgrfriuli-live.akamaized.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "segment_ok"
           }
         ]
       },
@@ -3433,5 +3447,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T12:11:54.255794+00:00"
+  "checked_at": "2026-12-18T12:18:58.989310+00:00"
 }
