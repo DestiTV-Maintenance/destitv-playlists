@@ -133,6 +133,8 @@ https://live-cdn-bfmtvvar-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
 #EXTINF:-1 tvg-id="destitv-00248f2864fa7b" group-title="France",Antenne Réunion
 https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01
+#EXTINF:-1 tvg-id="destitv-cb37790a858666" group-title="France",Gong
+https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
 #EXTINF:-1 tvg-id="destitv-d1d88598b90768" group-title="France",Le Figaro TV Ile-de-France
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
 #EXTINF:-1 tvg-id="destitv-695ba9c0329da7" group-title="France",Tebeo TV

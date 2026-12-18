@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 123,
-    "segment_ok": 97,
+    "configured": 124,
+    "segment_ok": 98,
     "retained": 4,
-    "published": 101,
+    "published": 102,
     "index_ok": true,
-    "urls_tested": 143,
-    "urls_ok": 99,
+    "urls_tested": 144,
+    "urls_ok": 100,
     "channels": [
       {
         "name": "TF1",
@@ -910,6 +910,16 @@
         ]
       },
       {
+        "name": "Gong",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
         "name": "Le Figaro TV Ile-de-France",
         "state": "segment_ok",
         "tests": [
@@ -1313,12 +1323,12 @@
   },
   "italie": {
     "configured": 194,
-    "segment_ok": 148,
-    "retained": 4,
+    "segment_ok": 150,
+    "retained": 2,
     "published": 152,
     "index_ok": true,
     "urls_tested": 199,
-    "urls_ok": 149,
+    "urls_ok": 151,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1362,11 +1372,11 @@
       },
       {
         "name": "Rai 3 Friuli Venezia Giulia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "tgrfriuli-live.akamaized.net",
-            "state": "segment_ok"
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -1506,21 +1516,21 @@
       },
       {
         "name": "Teleromagna",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "livetr.teleromagna.it",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
       {
         "name": "TR Sport",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "livetr.teleromagna.it",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -1686,11 +1696,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           },
           {
             "host": "live.ipstream.it",
@@ -3423,5 +3433,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T12:06:59.078956+00:00"
+  "checked_at": "2026-12-18T12:11:54.255794+00:00"
 }
