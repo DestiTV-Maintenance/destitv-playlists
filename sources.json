@@ -127,7 +127,8 @@
     {
       "name": "Franceinfo",
       "urls": [
-        "https://livefrancetv.akamaized.net/hls/live/2038304/Finfo/index.m3u8"
+        "https://livefrancetv.akamaized.net/hls/live/2038304/Finfo/index.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8"
       ]
     },
     {
@@ -331,43 +332,63 @@
     },
     {
       "name": "TF1",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "France 2",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "France 3",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "France 4",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "France 5",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "M6",
-      "urls": []
+      "urls": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "LCP / Public Sénat",
-      "urls": []
+      "urls": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "W9",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "TMC",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "TFX",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "Gulli",
@@ -379,7 +400,9 @@
     },
     {
       "name": "LCI",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "CSTAR",
@@ -391,11 +414,15 @@
     },
     {
       "name": "NOVO19",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "TF1 Séries Films",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "L'Équipe",
@@ -403,7 +430,9 @@
     },
     {
       "name": "6ter",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "RMC Story",
