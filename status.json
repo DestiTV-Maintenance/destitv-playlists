@@ -1,442 +1,2334 @@
 {
   "france": {
-    "configured": 37,
-    "segment_ok": 22,
+    "configured": 56,
+    "segment_ok": 28,
     "retained": 2,
-    "published": 24,
+    "published": 30,
     "index_ok": true,
+    "urls_tested": 58,
+    "urls_ok": 29,
     "channels": [
       {
         "name": "KTO",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live-kto.akamaized.net",
+            "state": "http_400"
+          }
+        ]
       },
       {
         "name": "TéléGohelle",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "videas.agglo-lenslievin.fr",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "Air Connect TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tv.airconnectradio.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Le Figaro TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "figarotv-live.freecaster.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Evandis Gospel TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "evandis.streamakaci.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "ILTV",
-        "state": "last_known"
+        "state": "last_known",
+        "tests": [
+          {
+            "host": "live.creacast.com",
+            "state": "http_403"
+          }
+        ]
       },
       {
         "name": "Littoral FM TV",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.creacast.com",
+            "state": "TimeoutError"
+          }
+        ]
       },
       {
         "name": "Moselle TV",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.creacast.com",
+            "state": "http_403"
+          }
+        ]
       },
       {
         "name": "Tébéo",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tebeo.streamakaci.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TV3V",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tv3v.live-kd.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TV7 Colmar",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tv7.live-kd.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Vosges TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "vosgestv.live-kd.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TV Monaco",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "production-fast-mcrtv.content.okast.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Kozoom TV",
-        "state": "last_known"
+        "state": "last_known",
+        "tests": [
+          {
+            "host": "streams2.sofast.tv",
+            "state": "invalid_manifest_or_segment"
+          }
+        ]
       },
       {
         "name": "NatureTime France",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "bamusa-naturetime-emea-fra-rakuten.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Mr Bean Animated FR",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "France 24 Français",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live.france24.com",
+            "state": "segment_ok"
+          },
+          {
+            "host": "live.france24.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "ARTE",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "artesimulcast.akamaized.net",
+            "state": "http_403"
+          }
+        ]
       },
       {
         "name": "TV5MONDE Europe",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ott.tv5monde.com",
+            "state": "http_403"
+          },
+          {
+            "host": "ott.tv5monde.com",
+            "state": "http_403"
+          }
+        ]
       },
       {
         "name": "TV5MONDE France Belgique Suisse",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ott.tv5monde.com",
+            "state": "http_403"
+          }
+        ]
       },
       {
         "name": "Franceinfo",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "livefrancetv.akamaized.net",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "Africa 24",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "africa24.vedge.infomaniak.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Africa 24 Sport",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "africa24.vedge.infomaniak.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Alpe d'Huez TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "edge13.vedge.infomaniak.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Brionnais TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream2.mandarine.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "DBM TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dbmtv.vedge.infomaniak.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Générations TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "event.vedge.infomaniak.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Puissance TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "event.vedge.infomaniak.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TV78",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streamtv.cdn.dvmr.fr",
+            "state": "http_404"
+          }
+        ]
       },
       {
         "name": "TVR",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streamtv.cdn.dvmr.fr",
+            "state": "http_404"
+          }
+        ]
       },
       {
         "name": "ViaOccitanie",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streamer01.myvideoplace.tv",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "ViaTelePaese",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "srv.webtvmanager.fr",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Euronews Français",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "2f6c5bf4.wurl.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Cannes Lerins TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "vdo2.pro-fhi.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "HANDICAP TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "srv.webtvmanager.fr",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "P2M TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "vdo2.pro-fhi.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Sud1ere",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "edge20.vedge.infomaniak.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "ViaMatele",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5dd226f8f01e8.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "zenith",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live.azenagroup.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "BFM TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Alsace",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Business",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Côte d'Azur",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM DICI Alpes du Sud",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM DICI Haute-Provence",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Grand Lille",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Grand Littoral",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Lyon",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Marseille",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Normandie",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Tech & Co",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "BFM Var",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
       },
       {
         "name": "Le Figaro TV Ile-de-France",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "figarotv-live.freecaster.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Tebeo TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tebeo.streamakaci.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TiVi5 Monde",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ott.tv5monde.com",
+            "state": "http_403"
+          }
+        ]
       },
       {
         "name": "TVR (France)",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streamtv.cdn.dvmr.fr",
+            "state": "http_404"
+          }
+        ]
       }
     ]
   },
   "italie": {
-    "configured": 61,
-    "segment_ok": 44,
-    "retained": 0,
-    "published": 44,
+    "configured": 164,
+    "segment_ok": 121,
+    "retained": 1,
+    "published": 122,
     "index_ok": true,
+    "urls_tested": 164,
+    "urls_ok": 121,
     "channels": [
       {
         "name": "Camera dei Deputati",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "video-ar.radioradicale.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Rai Südtirol",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "wzstreaming.rai.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Radio Italia TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "radioitaliatv.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Rai News 24",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "rainews1-live.akamaized.net",
+            "state": "http_403"
+          }
+        ]
       },
       {
         "name": "Rai 3 Friuli Venezia Giulia",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrfriuli-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Rai 3 Bolzano",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrbolzano-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Rai 3 Trento",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrtrento-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "RDS Social TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream.rdstv.radio",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TV2000",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "hls-live-tv2000.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Antenna Sicilia",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "antennasicilialive.cdn.netrw.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Antenna Sud",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.antennasudwebtv.it",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "Antenna Sud Extra",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.antennasudwebtv.it",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "BeJoy Kids",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream.paroledivita.org",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Parole di Vita",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream.paroledivita.org",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Rai 3 BIS FJK",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrfriulibis-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Telejato",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "telejato.liberotratto.com",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "TeleMia",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "playerssl.telemia.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TeleMia Extra",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "playerssl.telemia.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Teleromagna",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "livetr.teleromagna.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TR Sport",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "livetr.teleromagna.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Umbria TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "umbriatv.stream.rubidia.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Quarto Canale Flegreo",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live.mariatvcdn.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TeleMistretta",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live.mariatvcdn.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Telepace 1",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "jk3lz2bwlw79-hls-live.mariatvcdn.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Telepace 2",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "zkpywrbgdbeg-hls-live.mariatvcdn.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Telepace 3",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "932y4273djv8-hls-live.mariatvcdn.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Telepace 4",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "j78dpr7nyq5r-hls-live.mariatvcdn.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TeleSanDomenico",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream.mariatvcdn.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TV Prato",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live.mariatvcdn.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TVL",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.mariatvcdn.com",
+            "state": "http_404"
+          }
+        ]
       },
       {
         "name": "Mr Bean Animated IT",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "50 Canale",
-        "state": "segment_ok"
+        "state": "last_known",
+        "tests": [
+          {
+            "host": "load-balancer.azotosolutions.com",
+            "state": "TimeoutError"
+          }
+        ]
       },
       {
         "name": "Azzurra TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "ed05.top-ix.org",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "CafeTV24",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "srvx1.selftv.video",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Canale Italia",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "liveac915ha.streamcloud.it",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "Donna TV",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streaming.softwarecreation.it",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "eTV Marche",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.ipstream.it",
+            "state": "http_404"
+          }
+        ]
       },
       {
         "name": "eTV Rete 7",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.ipstream.it",
+            "state": "http_404"
+          }
+        ]
       },
       {
         "name": "Giovanni Paolo TV",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "media2021.rtvweb.com",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "Gold TV",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streaming.softwarecreation.it",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "Gold TV Sat",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streaming.softwarecreation.it",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "Italian Fishing TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "fms.premio.link",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "MadeinBO TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "srvx1.selftv.video",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Orler TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "w1.mediastreaming.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Otto Channel",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ottop-live-meride.akamaized.net",
+            "state": "http_403"
+          }
+        ]
       },
       {
         "name": "Peer TV Alto Adige",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "iptv.peer.biz",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Peer TV Südtirol",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "iptv.peer.biz",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Promovideo TV",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "media2021.rtvweb.com",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "QVC Italia",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "qrg.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "ReggioTV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "cdn10.streamshow.it",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Rete Biella TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "sb.top-ix.org",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Senato TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "senato-live.morescreens.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Sophia TV Italia",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "bild-und-ton.stream",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "T9",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streaming.softwarecreation.it",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "Teatro TV",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "m.iostream.it",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "TV7 Triveneta",
-        "state": "unavailable"
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "www.gruppotv7.com",
+            "state": "URLError"
+          }
+        ]
       },
       {
         "name": "UniNettuno University TV",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream6-rai-it.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "7 RadioVisione",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream10.xdevel.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "12 TV Parma",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5929b138b139d.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "70-80 TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "585b674743bbb.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Adnkronos",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5e73cf528f404.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "AltoAdige TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5f204aff97bee.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Antenna 2 TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "58f12ffd2447a.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Bergamo TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "db142859fd5541b09de25d6507f1f2d3.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Calabria TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "64b16f23efbee.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Canale 2 Altamura",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "59d7d6f47d7fc.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Company TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5929b138b139d.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Cusano Italia TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "router.xdevel.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Deejay TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "4c4b867c89244861ac216426883d1ad0.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "DellaTV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "183.giatvcdn.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "DI.TV 80",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5f22d76e220e1.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Elive TV Brescia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "59d7d6f47d7fc.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Entella TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5f22d76e220e1.streamlock.net",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Espansione TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "b53136fc0d724da78cac7754d601393d.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Etna Espresso Channel",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5db313b643fd8.streamlock.net",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Fano TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5cbd3bc28341f.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "FM ITALIA",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream2.xdevel.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Giornale Radio TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5f204aff97bee.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "GRP VERATV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "webstream.multistream.it",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Icaro TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "59d7d6f47d7fc.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Kiss Kiss Napoli TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "58f12ffd2447a.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Kiss Kiss TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "58f12ffd2447a.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "L'altro Corriere TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "52ee6512fee4427889eba89957975fa0.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "La C TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "f5842579ff984c1c98d63b8d789673eb.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "La Nuova TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "play.video.serverroom.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "La TR3 Marsala",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tsw.streamingwebtv24.it",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "LaC News 24",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "f5842579ff984c1c98d63b8d789673eb.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Lira TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "a928c0678d284da5b383f29ecc5dfeec.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Lombardia TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5db313b643fd8.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "m2o TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "4c4b867c89244861ac216426883d1ad0.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Maria Vision Italia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "1601580044.rsc.cdn77.org",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "MediterraniaTV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "59bb40cf810aa.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "Medjugorje Italia TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5f22d76e220e1.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Minformo TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5db313b643fd8.streamlock.net",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Onda Novara TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "585b674743bbb.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Padre Pio TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "600f07e114306.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "PrimAntenna TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5f22d76e220e1.streamlock.net",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Primocanale",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "msh0203.stream.seeweb.it",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Birikina TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "56b50ada2d659.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Capital TiVu",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "4c4b867c89244861ac216426883d1ad0.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Ibiza TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5929b138b139d.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Norba TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream12.xdevel.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Number One",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "56b50ada2d659.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Piter Pan TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "58d921499d3d3.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Radio TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "200912.global.ssl.fastly.net",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Radio Studio Delta TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5ce9406b73c33.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Taormina Sicilia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream2.xdevel.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Zeta",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dd782ed59e2a4e86aabf6fc508674b59.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radiofreccia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dd782ed59e2a4e86aabf6fc508674b59.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Rei TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "64b16f23efbee.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Rete 8",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "64b16f23efbee.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Rete Oro",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5926fc9c7c5b2.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Rete TV Italia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "57068da1deb21.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Retemia",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5db313b643fd8.streamlock.net",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Reteveneta",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "59d7d6f47d7fc.streamlock.net",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Rossini TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5cbd3bc28341f.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "RTL 102.5 Best",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dd782ed59e2a4e86aabf6fc508674b59.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTL 102.5 Bro&Sis",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dd782ed59e2a4e86aabf6fc508674b59.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTL 102.5 Caliente",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dd782ed59e2a4e86aabf6fc508674b59.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTL 102.5 Disco",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dd782ed59e2a4e86aabf6fc508674b59.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTL 102.5 Napule",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dd782ed59e2a4e86aabf6fc508674b59.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTL 102.5 Traffic",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dd782ed59e2a4e86aabf6fc508674b59.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTL 102.5 TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dd782ed59e2a4e86aabf6fc508674b59.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTM TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5f22d76e220e1.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTP (Italy)",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "flash2.xdevel.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTTR Trento",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5f204aff97bee.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "RTV38",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Stereo 5 TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream1.aswifi.it",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Super J TV Teramo",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "54627d4fc5996.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "Taurianova TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5f22d76e220e1.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Tele Liguria Sud",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5f22d76e220e1.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Tele One 16",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "648026e87a75e.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Tele Pegaso Catania",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "flash2.xdevel.com",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Tele Quattro",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "59d7d6f47d7fc.streamlock.net",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Teleacras",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5cbd3bc28341f.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "TeleArena",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5ce9406b73c33.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Telecity Lombardia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "64b16f23efbee.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Telecolor Lombardia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "1aadf145546f475282c5b4e658c0ac4b.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Telecyan",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "183.giatvcdn.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Telefriuli",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5757bf2aa08e42248fb9b9d620f5d900.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Telegela 647",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "64b16f23efbee.streamlock.net",
+            "state": "invalid_manifest_or_segment"
+          }
+        ]
+      },
+      {
+        "name": "Teleliberta",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "api.new.livestream.com",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "TeleMajg",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "59d7d6f47d7fc.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Telemantova",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5ce9406b73c33.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Telenord (Italy)",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5db313b643fd8.streamlock.net",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Telenova",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "64b16f23efbee.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "Telepace Trento",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5a1178b42cc03.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "TeleRama",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "58d921499d3d3.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Telestense",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5e73cf528f404.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "Teletricolore",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "59d7d6f47d7fc.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Televallo",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5cbd3bc28341f.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "TeleVenezia",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "59d8c0cee6f3d.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "TLT Molise",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5f22d76e220e1.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Trentino TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5e73cf528f404.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "TSN TeleSondrio News",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "59d8c0cee6f3d.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "tv9 Telemaremma",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net",
+            "state": "invalid_manifest_or_segment"
+          }
+        ]
+      },
+      {
+        "name": "TV Campane 1",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "eu1.servers10.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "TV Qui Modena",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "59d7d6f47d7fc.streamlock.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "TV Yes Italia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "stream1.aswifi.it",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Video Mediterraneo",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Peer TV South Tyrol",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "iptv.peer.biz",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Rai 3 Trentino-Alto Adige Bolzano",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrbolzano-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Rai 3 Trentino-Alto Adige Trento",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrtrento-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Undefined\",Rai Sudtirol",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "wzstreaming.rai.it",
+            "state": "segment_ok"
+          }
+        ]
       }
     ]
   },
   "cinema": {
-    "configured": 5,
-    "segment_ok": 5,
+    "configured": 9,
+    "segment_ok": 9,
     "retained": 0,
-    "published": 5,
-    "index_ok": null,
+    "published": 9,
+    "index_ok": true,
+    "urls_tested": 9,
+    "urls_ok": 9,
     "channels": [
       {
         "name": "Ciné Nanar",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "zylo-cinenanar-rakuten.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Emotion L",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "ScreamIN",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Into Crime",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Ciné Western",
-        "state": "segment_ok"
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Sony One Blacklist",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Sony One Favoris",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Sony One Hits Action",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Sony One Hits Comédie",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com",
+            "state": "segment_ok"
+          }
+        ]
       }
     ]
   },
-  "checked_at": "2026-12-18T09:39:39.367821+00:00"
+  "checked_at": "2026-12-18T09:53:11.487291+00:00"
 }
