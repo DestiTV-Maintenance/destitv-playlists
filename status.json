@@ -1,6 +1,6 @@
 {
   "france": {
-    "configured": 56,
+    "configured": 78,
     "segment_ok": 42,
     "retained": 2,
     "published": 44,
@@ -8,6 +8,150 @@
     "urls_tested": 72,
     "urls_ok": 43,
     "channels": [
+      {
+        "name": "TF1",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "France 2",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "France 3",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "France 4",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "France 5",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "M6",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "ARTE",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "artesimulcast.akamaized.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "LCP / Public Sénat",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "W9",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "TMC",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "TFX",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "Gulli",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "BFM TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
+          {
+            "host": "ncdn-live-bfm.pfd.sfr.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "CNEWS",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "LCI",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "Franceinfo",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "livefrancetv.akamaized.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "CSTAR",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "T18",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "NOVO19",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "TF1 Séries Films",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "L'Équipe",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "6ter",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "RMC Story",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "RMC Découverte",
+        "state": "unavailable",
+        "tests": []
+      },
+      {
+        "name": "RMC Life",
+        "state": "unavailable",
+        "tests": []
+      },
       {
         "name": "KTO",
         "state": "segment_ok",
@@ -187,16 +331,6 @@
         ]
       },
       {
-        "name": "ARTE",
-        "state": "unavailable",
-        "tests": [
-          {
-            "host": "artesimulcast.akamaized.net",
-            "state": "http_403"
-          }
-        ]
-      },
-      {
         "name": "TV5MONDE Europe",
         "state": "unavailable",
         "tests": [
@@ -217,16 +351,6 @@
           {
             "host": "ott.tv5monde.com",
             "state": "http_403"
-          }
-        ]
-      },
-      {
-        "name": "Franceinfo",
-        "state": "unavailable",
-        "tests": [
-          {
-            "host": "livefrancetv.akamaized.net",
-            "state": "URLError"
           }
         ]
       },
@@ -407,20 +531,6 @@
           {
             "host": "live.azenagroup.com",
             "state": "segment_ok"
-          }
-        ]
-      },
-      {
-        "name": "BFM TV",
-        "state": "segment_ok",
-        "tests": [
-          {
-            "host": "live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com",
-            "state": "segment_ok"
-          },
-          {
-            "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
           }
         ]
       },
@@ -637,8 +747,8 @@
   "italie": {
     "configured": 164,
     "segment_ok": 124,
-    "retained": 0,
-    "published": 124,
+    "retained": 2,
+    "published": 126,
     "index_ok": true,
     "urls_tested": 168,
     "urls_ok": 124,
@@ -1009,11 +1119,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           },
           {
             "host": "live.ipstream.it",
@@ -1693,11 +1803,11 @@
       },
       {
         "name": "Radio Radio TV",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "200912.global.ssl.fastly.net",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2013,11 +2123,11 @@
       },
       {
         "name": "Telecity Lombardia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -2097,7 +2207,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "URLError"
+            "state": "invalid_manifest_or_segment"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2107,7 +2217,7 @@
       },
       {
         "name": "Telenova",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2115,7 +2225,7 @@
           },
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2402,5 +2512,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T09:59:39.272859+00:00"
+  "checked_at": "2026-12-18T10:04:10.668044+00:00"
 }

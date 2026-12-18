@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="destitv-bb7d5c78079686" group-title="TNT française",BFM TV
+https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 #EXTINF:-1 tvg-id="destitv-10c3752bc5b7e6" group-title="France",KTO
 https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8
 #EXTINF:-1 tvg-id="destitv-8cb3c538fb0848" group-title="France",Air Connect TV
@@ -57,8 +59,6 @@ https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-0d517047196cd1" group-title="France",zenith
 https://live.azenagroup.com/zenith/index.ll.m3u8
-#EXTINF:-1 tvg-id="destitv-bb7d5c78079686" group-title="France",BFM TV
-https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 #EXTINF:-1 tvg-id="destitv-a6e38ec731d640" group-title="France",BFM Alsace
 https://live-cdn-bfmtvals-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 #EXTINF:-1 tvg-id="destitv-5570e9a7dc26c7" group-title="France",BFM Business
