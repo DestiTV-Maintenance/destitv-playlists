@@ -1,11 +1,11 @@
 {
   "france": {
-    "configured": 121,
+    "configured": 123,
     "segment_ok": 97,
     "retained": 4,
     "published": 101,
     "index_ok": true,
-    "urls_tested": 141,
+    "urls_tested": 143,
     "urls_ok": 99,
     "channels": [
       {
@@ -890,6 +890,26 @@
         ]
       },
       {
+        "name": "TV Tarn",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.creacast.com",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "20 Minutes TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "lives.digiteka.com",
+            "state": "invalid_manifest_or_segment"
+          }
+        ]
+      },
+      {
         "name": "Le Figaro TV Ile-de-France",
         "state": "segment_ok",
         "tests": [
@@ -1293,12 +1313,12 @@
   },
   "italie": {
     "configured": 194,
-    "segment_ok": 151,
-    "retained": 1,
+    "segment_ok": 148,
+    "retained": 4,
     "published": 152,
     "index_ok": true,
     "urls_tested": 199,
-    "urls_ok": 152,
+    "urls_ok": 149,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1486,21 +1506,21 @@
       },
       {
         "name": "Teleromagna",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "livetr.teleromagna.it",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
       {
         "name": "TR Sport",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "livetr.teleromagna.it",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -1666,11 +1686,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           },
           {
             "host": "live.ipstream.it",
@@ -3403,5 +3423,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T12:03:09.460258+00:00"
+  "checked_at": "2026-12-18T12:06:59.078956+00:00"
 }
