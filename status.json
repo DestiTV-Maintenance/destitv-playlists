@@ -5,7 +5,7 @@
     "retained": 2,
     "published": 44,
     "index_ok": true,
-    "urls_tested": 72,
+    "urls_tested": 73,
     "urls_ok": 43,
     "channels": [
       {
@@ -45,6 +45,10 @@
           {
             "host": "artesimulcast.akamaized.net",
             "state": "http_403"
+          },
+          {
+            "host": "artefr-live.akamaized.net",
+            "state": "URLError"
           }
         ]
       },
@@ -2123,11 +2127,11 @@
       },
       {
         "name": "Telecity Lombardia",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2207,7 +2211,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "URLError"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2217,7 +2221,7 @@
       },
       {
         "name": "Telenova",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2225,7 +2229,7 @@
           },
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           }
         ]
       },
@@ -2512,5 +2516,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T10:04:10.668044+00:00"
+  "checked_at": "2026-12-18T10:07:46.965882+00:00"
 }
