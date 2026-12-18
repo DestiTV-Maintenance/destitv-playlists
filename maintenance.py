@@ -1,6 +1,7 @@
 import json, pathlib, urllib.request, urllib.parse, urllib.error, concurrent.futures, datetime, re, unicodedata, hashlib
 ROOT = pathlib.Path(__file__).parent
 GROUPS = {'france':'France','italie':'Italie','cinema':'Cinéma'}
+TNT = ["TF1","France 2","France 3","France 4","France 5","M6","ARTE","LCP / Public Sénat","W9","TMC","TFX","Gulli","BFM TV","CNEWS","LCI","Franceinfo","CSTAR","T18","NOVO19","TF1 Séries Films","L'Équipe","6ter","RMC Story","RMC Découverte","RMC Life"]
 UA = 'DestiTV-Maintenance/1.0'
 APPROVED = {
     'france': {'tv.airconnectradio.com','live-kto.akamaized.net','figarotv-live.freecaster.com','videas.agglo-lenslievin.fr','evandis.streamakaci.tv','tebeo.streamakaci.tv','tv3v.live-kd.com','tv7.live-kd.com','vosgestv.live-kd.com','live.creacast.com'},
@@ -153,6 +154,8 @@ def main():
         retained=0
         details=[]
         seen=set()
+        if name=='france':
+            results.sort(key=lambda r: next((i for i,n in enumerate(TNT) if key(n)==key(r[0])),999))
         for title,url,checks in results:
             k=key(title)
             if k in seen:
@@ -169,7 +172,7 @@ def main():
             else:
                 state='unavailable'
             if selected:
-                output.extend(row(title,selected,group))
+                output.extend(row(title,selected,'TNT française' if name=='france' and any(key(n)==k for n in TNT) else group))
             details.append({'name':title,'state':state,'tests':checks})
         # Never overwrite a non-empty playlist with an empty result.
         if len(output)>1 or not path.exists():
