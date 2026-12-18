@@ -23,6 +23,54 @@
       "urls": [
         "https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8"
       ]
+    },
+    {
+      "name": "Evandis Gospel TV",
+      "urls": [
+        "https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "ILTV",
+      "urls": [
+        "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Littoral FM TV",
+      "urls": [
+        "https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Moselle TV",
+      "urls": [
+        "https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Tébéo",
+      "urls": [
+        "https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "TV3V",
+      "urls": [
+        "https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8"
+      ]
+    },
+    {
+      "name": "TV7 Colmar",
+      "urls": [
+        "https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Vosges TV",
+      "urls": [
+        "https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8"
+      ]
     }
   ],
   "italie": [
@@ -78,6 +126,78 @@
       "name": "TV2000",
       "urls": [
         "https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8"
+      ]
+    },
+    {
+      "name": "Antenna Sicilia",
+      "urls": [
+        "https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8"
+      ]
+    },
+    {
+      "name": "Antenna Sud",
+      "urls": [
+        "https://live.antennasudwebtv.it:9443/hls/vod.m3u8"
+      ]
+    },
+    {
+      "name": "Antenna Sud Extra",
+      "urls": [
+        "https://live.antennasudwebtv.it:9443/hls/vod92.m3u8"
+      ]
+    },
+    {
+      "name": "BeJoy Kids",
+      "urls": [
+        "https://stream.paroledivita.org/bejoy.m3u8"
+      ]
+    },
+    {
+      "name": "Parole di Vita",
+      "urls": [
+        "https://stream.paroledivita.org/paroledivita.m3u8"
+      ]
+    },
+    {
+      "name": "Rai 3 BIS FJK",
+      "urls": [
+        "https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Telejato",
+      "urls": [
+        "https://telejato.liberotratto.com/hls/0/stream.m3u8"
+      ]
+    },
+    {
+      "name": "TeleMia",
+      "urls": [
+        "https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8"
+      ]
+    },
+    {
+      "name": "TeleMia Extra",
+      "urls": [
+        "https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8"
+      ]
+    },
+    {
+      "name": "Teleromagna",
+      "urls": [
+        "https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "TR Sport",
+      "urls": [
+        "https://livetr.teleromagna.it/mia/live/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Umbria TV",
+      "urls": [
+        "https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8"
       ]
     }
   ],
