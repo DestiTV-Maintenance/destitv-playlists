@@ -247,18 +247,21 @@
     {
       "name": "BFM Alsace",
       "urls": [
+        "https://live-cdn-bfmtvals-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8"
       ]
     },
     {
       "name": "BFM Business",
       "urls": [
+        "https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8"
       ]
     },
     {
       "name": "BFM Côte d'Azur",
       "urls": [
+        "https://live-cdn-bfmtvcda-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8"
       ]
     },
@@ -277,30 +280,35 @@
     {
       "name": "BFM Grand Lille",
       "urls": [
+        "https://live-cdn-bfmtvlil-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8"
       ]
     },
     {
       "name": "BFM Grand Littoral",
       "urls": [
+        "https://live-cdn-bfmtvgdl-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8"
       ]
     },
     {
       "name": "BFM Lyon",
       "urls": [
+        "https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8"
       ]
     },
     {
       "name": "BFM Marseille",
       "urls": [
+        "https://live-cdn-bfmtvmar-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8"
       ]
     },
     {
       "name": "BFM Normandie",
       "urls": [
+        "https://live-cdn-bfmtvnor-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8"
       ]
     },
@@ -313,6 +321,7 @@
     {
       "name": "BFM Var",
       "urls": [
+        "https://live-cdn-bfmtvvar-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8"
       ]
     }
