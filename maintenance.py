@@ -86,7 +86,7 @@ def check(entry):
         checks.append({'host':urllib.parse.urlsplit(url).hostname,'state':state})
     return entry['name'],selected,checks
 def refresh_candidates(entries,country):
-    code={'france':'fr','italie':'it'}[country]
+    code={'france':'fr','italie':'it','cinema':'fr'}[country]
     try:
         data,_,_=read('https://iptv-org.github.io/iptv/countries/'+code+'.m3u',4000000)
         lines=data.decode('utf-8-sig').splitlines()
@@ -99,9 +99,12 @@ def refresh_candidates(entries,country):
             if line.startswith('#') or not title or not valid_url(line):
                 continue
             url=urllib.parse.urlsplit(line)
-            if url.hostname not in APPROVED[country] or url.query or not url.path.endswith('.m3u8'):
-                continue
             entry=byname.get(key(title))
+            known_hosts={urllib.parse.urlsplit(u).hostname for u in entry['urls']} if entry else set()
+            if url.query or not url.path.endswith('.m3u8'):
+                continue
+            if url.hostname not in APPROVED.get(country,set()) and url.hostname not in known_hosts:
+                continue
             if entry is None:
                 entry={'name':title,'urls':[]}
                 entries.append(entry)
@@ -133,7 +136,7 @@ def main():
         path=ROOT/(name+'.m3u')
         previous=load_previous(path)
         entries=[{'name':e['name'],'urls':list(e['urls'])} for e in sources.get(name,[])]
-        index_ok=refresh_candidates(entries,name) if name in APPROVED else None
+        index_ok=refresh_candidates(entries,name)
         known={key(e['name']):e for e in entries}
         # Preserve yesterday's approved stream if the external index is temporarily unavailable.
         for k,(title,url) in previous.items():
