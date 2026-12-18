@@ -396,7 +396,9 @@
     },
     {
       "name": "CNEWS",
-      "urls": []
+      "urls": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "LCI",
@@ -406,11 +408,15 @@
     },
     {
       "name": "CSTAR",
-      "urls": []
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8"
+      ]
     },
     {
       "name": "T18",
-      "urls": []
+      "urls": [
+        "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8"
+      ]
     },
     {
       "name": "NOVO19",
@@ -426,7 +432,9 @@
     },
     {
       "name": "L'Équipe",
-      "urls": []
+      "urls": [
+        "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8"
+      ]
     },
     {
       "name": "6ter",
