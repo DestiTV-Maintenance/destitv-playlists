@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 130,
-    "segment_ok": 102,
+    "configured": 132,
+    "segment_ok": 104,
     "retained": 4,
-    "published": 106,
+    "published": 108,
     "index_ok": true,
-    "urls_tested": 152,
-    "urls_ok": 105,
+    "urls_tested": 154,
+    "urls_ok": 107,
     "channels": [
       {
         "name": "TF1",
@@ -948,6 +948,26 @@
         ]
       },
       {
+        "name": "BFM2",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "d1ib1gsg71oarf.cloudfront.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Africa 24 English",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "edge20.vedge.infomaniak.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
         "name": "Le Figaro TV Ile-de-France",
         "state": "segment_ok",
         "tests": [
@@ -1390,12 +1410,12 @@
     ]
   },
   "italie": {
-    "configured": 217,
+    "configured": 218,
     "segment_ok": 164,
-    "retained": 2,
-    "published": 166,
+    "retained": 3,
+    "published": 167,
     "index_ok": true,
-    "urls_tested": 228,
+    "urls_tested": 229,
     "urls_ok": 168,
     "channels": [
       {
@@ -2886,7 +2906,7 @@
       },
       {
         "name": "Telenova",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2894,7 +2914,7 @@
           },
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           }
         ]
       },
@@ -3155,6 +3175,16 @@
           {
             "host": "d1tidto9vz737l.cloudfront.net",
             "state": "invalid_manifest_or_segment"
+          }
+        ]
+      },
+      {
+        "name": "ACI Sport TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "webstream.multistream.it",
+            "state": "segment_ok"
           }
         ]
       },
@@ -3755,5 +3785,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T15:55:49.519088+00:00"
+  "checked_at": "2026-12-18T16:09:28.774978+00:00"
 }
