@@ -1,11 +1,11 @@
 {
   "france": {
-    "configured": 109,
+    "configured": 111,
     "segment_ok": 95,
     "retained": 3,
     "published": 98,
     "index_ok": true,
-    "urls_tested": 126,
+    "urls_tested": 128,
     "urls_ok": 96,
     "channels": [
       {
@@ -1164,16 +1164,36 @@
             "state": "segment_ok"
           }
         ]
+      },
+      {
+        "name": "CNA (Algeria)",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.creacast.com",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "ViaATV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streamer01.myvideoplace.tv",
+            "state": "URLError"
+          }
+        ]
       }
     ]
   },
   "italie": {
-    "configured": 192,
+    "configured": 194,
     "segment_ok": 151,
     "retained": 1,
     "published": 152,
     "index_ok": true,
-    "urls_tested": 197,
+    "urls_tested": 199,
     "urls_ok": 152,
     "channels": [
       {
@@ -2546,11 +2566,11 @@
       },
       {
         "name": "Telecity Lombardia",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2630,7 +2650,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "URLError"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2640,7 +2660,7 @@
       },
       {
         "name": "Telenova",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2648,7 +2668,7 @@
           },
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           }
         ]
       },
@@ -3115,6 +3135,26 @@
             "state": "segment_ok"
           }
         ]
+      },
+      {
+        "name": "GM24",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streaming.softwarecreation.it",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "ALMA TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streaming.softwarecreation.it",
+            "state": "URLError"
+          }
+        ]
       }
     ]
   },
@@ -3259,5 +3299,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T10:22:00.682070+00:00"
+  "checked_at": "2026-12-18T10:26:54.710013+00:00"
 }
