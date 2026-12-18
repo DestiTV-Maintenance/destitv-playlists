@@ -1336,13 +1336,13 @@
     ]
   },
   "italie": {
-    "configured": 194,
-    "segment_ok": 151,
+    "configured": 201,
+    "segment_ok": 152,
     "retained": 1,
-    "published": 152,
+    "published": 153,
     "index_ok": true,
-    "urls_tested": 199,
-    "urls_ok": 152,
+    "urls_tested": 207,
+    "urls_ok": 153,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1381,6 +1381,10 @@
           {
             "host": "rainews1-live.akamaized.net",
             "state": "http_403"
+          },
+          {
+            "host": "8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net",
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -2961,6 +2965,76 @@
         ]
       },
       {
+        "name": "Rai 1",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "raiuno3-live.akamaized.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "Rai 2",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "raidue3-live.akamaized.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "Rai 3",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "raitre3-live.akamaized.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "Rete 4",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live02-col.msf.cdn.mediaset.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "Canale 5",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live02-col.msf.cdn.mediaset.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "Italia 1",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live02-col.msf.cdn.mediaset.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "La7",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "d1chghleocc9sm.cloudfront.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
         "name": "Peer TV South Tyrol",
         "state": "segment_ok",
         "tests": [
@@ -3447,5 +3521,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T12:18:58.989310+00:00"
+  "checked_at": "2026-12-18T12:24:11.256982+00:00"
 }
