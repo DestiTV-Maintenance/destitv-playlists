@@ -520,6 +520,12 @@
       "urls": [
         "https://lives.digiteka.com/stream/86d3e867-a272-496b-8412-f59aa0104771/index.m3u8"
       ]
+    },
+    {
+      "name": "Gong",
+      "urls": [
+        "https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8"
+      ]
     }
   ],
   "italie": [
