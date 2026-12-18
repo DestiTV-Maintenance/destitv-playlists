@@ -1,8 +1,8 @@
 {
   "france": {
-    "configured": 19,
-    "manifest_ok": 13,
-    "published": 14
+    "configured": 24,
+    "manifest_ok": 14,
+    "published": 15
   },
   "italie": {
     "configured": 35,
@@ -14,5 +14,5 @@
     "manifest_ok": 4,
     "published": 4
   },
-  "checked_at": "2026-12-18T09:34:55.886611+00:00"
+  "checked_at": "2026-12-18T09:37:13.226489+00:00"
 }
