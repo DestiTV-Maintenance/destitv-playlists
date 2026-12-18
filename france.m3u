@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="destitv-10c3752bc5b7e6" group-title="France",KTO
+https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8
 #EXTINF:-1 tvg-id="destitv-8cb3c538fb0848" group-title="France",Air Connect TV
 https://tv.airconnectradio.com/live.m3u8
 #EXTINF:-1 tvg-id="destitv-2c94d888b5faac" group-title="France",Le Figaro TV
@@ -55,6 +57,32 @@ https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-0d517047196cd1" group-title="France",zenith
 https://live.azenagroup.com/zenith/index.ll.m3u8
+#EXTINF:-1 tvg-id="destitv-bb7d5c78079686" group-title="France",BFM TV
+https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-a6e38ec731d640" group-title="France",BFM Alsace
+https://live-cdn-bfmtvals-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-5570e9a7dc26c7" group-title="France",BFM Business
+https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-14a99a627a5a30" group-title="France",BFM Côte d'Azur
+https://live-cdn-bfmtvcda-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-bf8a22bf8c8905" group-title="France",BFM DICI Alpes du Sud
+https://live-cdn-bfmtvalp-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-c941aad351ac5c" group-title="France",BFM DICI Haute-Provence
+https://live-cdn-bfmtvpro-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-f7dc78029da445" group-title="France",BFM Grand Lille
+https://live-cdn-bfmtvlil-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-52e88f288ad29b" group-title="France",BFM Grand Littoral
+https://live-cdn-bfmtvgdl-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-e8bb0f5e7a3d96" group-title="France",BFM Lyon
+https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-5993947d593368" group-title="France",BFM Marseille
+https://live-cdn-bfmtvmar-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-6435cdc3c6af36" group-title="France",BFM Normandie
+https://live-cdn-bfmtvnor-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-59e000d3f46ea3" group-title="France",BFM Tech & Co
+https://live-cdn-technco-euw1.bfmb.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="destitv-0f5737c1b40550" group-title="France",BFM Var
+https://live-cdn-bfmtvvar-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 #EXTINF:-1 tvg-id="destitv-d1d88598b90768" group-title="France",Le Figaro TV Ile-de-France
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
 #EXTINF:-1 tvg-id="destitv-695ba9c0329da7" group-title="France",Tebeo TV

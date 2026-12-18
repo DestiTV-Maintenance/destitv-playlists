@@ -1,17 +1,21 @@
 {
   "france": {
     "configured": 56,
-    "segment_ok": 28,
+    "segment_ok": 42,
     "retained": 2,
-    "published": 30,
+    "published": 44,
     "index_ok": true,
-    "urls_tested": 58,
-    "urls_ok": 29,
+    "urls_tested": 72,
+    "urls_ok": 43,
     "channels": [
       {
         "name": "KTO",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "livekto.akamaized.net",
+            "state": "segment_ok"
+          },
           {
             "host": "live-kto.akamaized.net",
             "state": "http_400"
@@ -408,8 +412,12 @@
       },
       {
         "name": "BFM TV",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -418,8 +426,12 @@
       },
       {
         "name": "BFM Alsace",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvals-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -428,8 +440,12 @@
       },
       {
         "name": "BFM Business",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-stream-euw1.bfmb.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -438,8 +454,12 @@
       },
       {
         "name": "BFM Côte d'Azur",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvcda-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -448,8 +468,12 @@
       },
       {
         "name": "BFM DICI Alpes du Sud",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvalp-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -458,8 +482,12 @@
       },
       {
         "name": "BFM DICI Haute-Provence",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvpro-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -468,8 +496,12 @@
       },
       {
         "name": "BFM Grand Lille",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvlil-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -478,8 +510,12 @@
       },
       {
         "name": "BFM Grand Littoral",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvgdl-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -488,8 +524,12 @@
       },
       {
         "name": "BFM Lyon",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -498,8 +538,12 @@
       },
       {
         "name": "BFM Marseille",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvmar-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -508,8 +552,12 @@
       },
       {
         "name": "BFM Normandie",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvnor-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -518,8 +566,12 @@
       },
       {
         "name": "BFM Tech & Co",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-technco-euw1.bfmb.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -528,8 +580,12 @@
       },
       {
         "name": "BFM Var",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "live-cdn-bfmtvvar-euw1.bfmtv.bct.nextradiotv.com",
+            "state": "segment_ok"
+          },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
             "state": "http_403"
@@ -580,12 +636,12 @@
   },
   "italie": {
     "configured": 164,
-    "segment_ok": 121,
-    "retained": 1,
-    "published": 122,
+    "segment_ok": 123,
+    "retained": 0,
+    "published": 123,
     "index_ok": true,
-    "urls_tested": 164,
-    "urls_ok": 121,
+    "urls_tested": 165,
+    "urls_ok": 123,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -739,8 +795,12 @@
       },
       {
         "name": "Telejato",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "648026e87a75e.streamlock.net",
+            "state": "segment_ok"
+          },
           {
             "host": "telejato.liberotratto.com",
             "state": "URLError"
@@ -899,11 +959,11 @@
       },
       {
         "name": "50 Canale",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "load-balancer.azotosolutions.com",
-            "state": "TimeoutError"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2330,5 +2390,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T09:53:11.487291+00:00"
+  "checked_at": "2026-12-18T09:58:09.623126+00:00"
 }

@@ -23,6 +23,8 @@ https://stream.paroledivita.org/bejoy.m3u8
 https://stream.paroledivita.org/paroledivita.m3u8
 #EXTINF:-1 tvg-id="destitv-7c72f60c05f080" group-title="Italie",Rai 3 BIS FJK
 https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
+#EXTINF:-1 tvg-id="destitv-cc766af8c8effc" group-title="Italie",Telejato
+https://648026e87a75e.streamlock.net:443/telejato/telejato/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-1de050a9a6af33" group-title="Italie",TeleMia
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
 #EXTINF:-1 tvg-id="destitv-f5b6fa575190f6" group-title="Italie",TeleMia Extra
