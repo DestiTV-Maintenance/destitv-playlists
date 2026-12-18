@@ -203,6 +203,12 @@ https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-9d437c6120767f" group-title="France",Zee One Français
 https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="destitv-eeec6580236a41" group-title="France",France 24 Arabic
+https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="destitv-0b0c6fe7f0bc31" group-title="France",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="destitv-3190615878aa66" group-title="France",France 24 Español
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="destitv-bac3bf91ae1ce5" group-title="France",CNA (Algeria)
 https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-cbbbd046ddb0fb" group-title="Italie",Camera dei Deputati
@@ -515,6 +521,16 @@ https://the-pet-collective-international-it.samsung.wurl.tv/playlist.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinait-samsungit/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-d7ef2a3f296d06" group-title="Italie",Trace Urban
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-traceurbanit-samsungit/playlist.m3u8
+#EXTINF:-1 tvg-id="destitv-c57dc53d093c3e" group-title="Italie",Rai 3 TGR Bolzano
+https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
+#EXTINF:-1 tvg-id="destitv-10f3c676c7df44" group-title="Italie",Rai 3 TGR Trento
+https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
+#EXTINF:-1 tvg-id="destitv-2d611f4c1bab7f" group-title="Italie",Rai 3 TGR Südtirol HD
+https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="destitv-cb32d24038b5d2" group-title="Italie",Rai 3 TGR Friuli Venezia Giulia
+https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
+#EXTINF:-1 tvg-id="destitv-8f433ef5c68a71" group-title="Italie",Rai 3 TGR Furlanija Krajina
+https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-01b5ac197b8839" group-title="Italie",Radio 3M InBlu
 https://stream.mariatvcdn.com/telemistrettaradio/900bfcc0f9012ea272584fd5ff5281b8.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-332d8b460df3d4" group-title="Italie",Azzurra Tv Vco

@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 125,
-    "segment_ok": 99,
+    "configured": 130,
+    "segment_ok": 102,
     "retained": 4,
-    "published": 103,
+    "published": 106,
     "index_ok": true,
-    "urls_tested": 146,
-    "urls_ok": 101,
+    "urls_tested": 152,
+    "urls_ok": 105,
     "channels": [
       {
         "name": "TF1",
@@ -437,6 +437,10 @@
         "name": "France 24 Français",
         "state": "segment_ok",
         "tests": [
+          {
+            "host": "live.france24.com",
+            "state": "segment_ok"
+          },
           {
             "host": "live.france24.com",
             "state": "segment_ok"
@@ -1294,6 +1298,56 @@
         ]
       },
       {
+        "name": "ARTE (Français)",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "artesimulcast.akamaized.net",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
+        "name": "France 24 Arabic",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live.france24.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "France 24 English",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live.france24.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "France 24 Español",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live.france24.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "TV5 Monde",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "ott.tv5monde.com",
+            "state": "http_403"
+          }
+        ]
+      },
+      {
         "name": "Arte Ⓖ",
         "state": "unavailable",
         "tests": [
@@ -1336,13 +1390,13 @@
     ]
   },
   "italie": {
-    "configured": 212,
-    "segment_ok": 159,
+    "configured": 217,
+    "segment_ok": 164,
     "retained": 2,
-    "published": 161,
+    "published": 166,
     "index_ok": true,
-    "urls_tested": 223,
-    "urls_ok": 163,
+    "urls_tested": 228,
+    "urls_ok": 168,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -3429,6 +3483,66 @@
         ]
       },
       {
+        "name": "Alma TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "streaming.softwarecreation.it",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "Rai 3 TGR Bolzano",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrbolzano-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Rai 3 TGR Trento",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrtrento-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Rai 3 TGR Südtirol HD",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "wzstreaming.rai.it",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Rai 3 TGR Friuli Venezia Giulia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrfriuli-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Rai 3 TGR Furlanija Krajina",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "tgrfriulibis-live.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
         "name": "Radio 3M InBlu",
         "state": "segment_ok",
         "tests": [
@@ -3490,16 +3604,6 @@
       },
       {
         "name": "GM24",
-        "state": "unavailable",
-        "tests": [
-          {
-            "host": "streaming.softwarecreation.it",
-            "state": "URLError"
-          }
-        ]
-      },
-      {
-        "name": "ALMA TV",
         "state": "unavailable",
         "tests": [
           {
@@ -3651,5 +3755,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T12:33:36.303298+00:00"
+  "checked_at": "2026-12-18T12:41:44.402683+00:00"
 }
