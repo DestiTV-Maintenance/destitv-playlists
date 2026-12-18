@@ -636,12 +636,12 @@
   },
   "italie": {
     "configured": 164,
-    "segment_ok": 123,
+    "segment_ok": 124,
     "retained": 0,
-    "published": 123,
+    "published": 124,
     "index_ok": true,
-    "urls_tested": 165,
-    "urls_ok": 123,
+    "urls_tested": 168,
+    "urls_ok": 124,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1009,8 +1009,12 @@
       },
       {
         "name": "eTV Marche",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
+          {
+            "host": "5f11919dca3bd.streamlock.net",
+            "state": "segment_ok"
+          },
           {
             "host": "live.ipstream.it",
             "state": "http_404"
@@ -2092,6 +2096,10 @@
         "state": "unavailable",
         "tests": [
           {
+            "host": "64b16f23efbee.streamlock.net",
+            "state": "URLError"
+          },
+          {
             "host": "5db313b643fd8.streamlock.net",
             "state": "http_404"
           }
@@ -2101,6 +2109,10 @@
         "name": "Telenova",
         "state": "unavailable",
         "tests": [
+          {
+            "host": "64b16f23efbee.streamlock.net",
+            "state": "URLError"
+          },
           {
             "host": "64b16f23efbee.streamlock.net",
             "state": "URLError"
@@ -2390,5 +2402,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T09:58:09.623126+00:00"
+  "checked_at": "2026-12-18T09:59:39.272859+00:00"
 }
