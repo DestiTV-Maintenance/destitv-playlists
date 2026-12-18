@@ -1,46 +1,76 @@
 {
   "france": {
     "configured": 78,
-    "segment_ok": 45,
+    "segment_ok": 65,
     "retained": 2,
-    "published": 47,
+    "published": 67,
     "index_ok": true,
-    "urls_tested": 76,
-    "urls_ok": 46,
+    "urls_tested": 95,
+    "urls_ok": 79,
     "channels": [
       {
         "name": "TF1",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "France 2",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "France 3",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "France 4",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "France 5",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "M6",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "n-5-2.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "ARTE",
-        "state": "unavailable",
+        "state": "france_local_unverified",
         "tests": [
           {
             "host": "artesimulcast.akamaized.net",
@@ -54,23 +84,43 @@
       },
       {
         "name": "LCP / Public Sénat",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "n-5-2.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "W9",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TMC",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TFX",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Gulli",
@@ -87,59 +137,103 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
       {
         "name": "CNEWS",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "n-5-2.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "LCI",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "Franceinfo",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "livefrancetv.akamaized.net",
             "state": "URLError"
+          },
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
           }
         ]
       },
       {
         "name": "CSTAR",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "T18",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "raw.githubusercontent.com",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "NOVO19",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "TF1 Séries Films",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "L'Équipe",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "dq37unyetkpcz.cloudfront.net",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "6ter",
-        "state": "unavailable",
-        "tests": []
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "r.eu.cdn-redge.media",
+            "state": "segment_ok"
+          }
+        ]
       },
       {
         "name": "RMC Story",
@@ -227,11 +321,11 @@
       },
       {
         "name": "ILTV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -251,7 +345,7 @@
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "http_404"
           }
         ]
       },
@@ -563,7 +657,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -577,7 +671,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -591,7 +685,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -605,7 +699,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -619,7 +713,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -633,7 +727,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -647,7 +741,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -661,7 +755,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -675,7 +769,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -689,7 +783,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -703,7 +797,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -717,7 +811,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2142,11 +2236,11 @@
       },
       {
         "name": "Telecity Lombardia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -2226,7 +2320,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "URLError"
+            "state": "invalid_manifest_or_segment"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2236,7 +2330,7 @@
       },
       {
         "name": "Telenova",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2244,7 +2338,7 @@
           },
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2531,5 +2625,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T10:12:29.337598+00:00"
+  "checked_at": "2026-12-18T10:16:40.901494+00:00"
 }
