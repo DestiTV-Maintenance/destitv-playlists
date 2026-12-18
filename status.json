@@ -1336,13 +1336,13 @@
     ]
   },
   "italie": {
-    "configured": 201,
+    "configured": 206,
     "segment_ok": 152,
-    "retained": 1,
-    "published": 153,
+    "retained": 3,
+    "published": 155,
     "index_ok": true,
-    "urls_tested": 207,
-    "urls_ok": 153,
+    "urls_tested": 215,
+    "urls_ok": 154,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1376,7 +1376,7 @@
       },
       {
         "name": "Rai News 24",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "rainews1-live.akamaized.net",
@@ -1385,6 +1385,18 @@
           {
             "host": "8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net",
             "state": "invalid_manifest_or_segment"
+          },
+          {
+            "host": "d3k8wzt41aflvx.cloudfront.net",
+            "state": "segment_ok"
+          },
+          {
+            "host": "rainews-live.akamaized.net",
+            "state": "URLError"
+          },
+          {
+            "host": "d27wu3gni4gipu.cloudfront.net",
+            "state": "segment_ok"
           }
         ]
       },
@@ -2048,11 +2060,11 @@
       },
       {
         "name": "DellaTV",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "183.giatvcdn.com",
-            "state": "segment_ok"
+            "state": "TimeoutError"
           }
         ]
       },
@@ -2738,11 +2750,11 @@
       },
       {
         "name": "Telecyan",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "183.giatvcdn.com",
-            "state": "segment_ok"
+            "state": "TimeoutError"
           }
         ]
       },
@@ -3031,6 +3043,56 @@
           {
             "host": "d1chghleocc9sm.cloudfront.net",
             "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "TGcom24",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "d3k8wzt41aflvx.cloudfront.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "DMAX",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "d2j2nqgg7bzth.cloudfront.net",
+            "state": "invalid_manifest_or_segment"
+          }
+        ]
+      },
+      {
+        "name": "Real Time",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "d3562mgijzx0zq.cloudfront.net",
+            "state": "invalid_manifest_or_segment"
+          }
+        ]
+      },
+      {
+        "name": "Food Network",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "dk3okdd5036kz.cloudfront.net",
+            "state": "invalid_manifest_or_segment"
+          }
+        ]
+      },
+      {
+        "name": "HGTV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "d1tidto9vz737l.cloudfront.net",
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -3521,5 +3583,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T12:24:11.256982+00:00"
+  "checked_at": "2026-12-18T12:29:15.846197+00:00"
 }

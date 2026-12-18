@@ -5,6 +5,8 @@ https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
 https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
 #EXTINF:-1 tvg-id="destitv-5e4df862ee4e17" group-title="Italie",Radio Italia TV
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
+#EXTINF:-1 tvg-id="destitv-28ae3e8933948e" group-title="Italie",Rai News 24
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 #EXTINF:-1 tvg-id="destitv-f9c905e2e1e564" group-title="Italie",Rai 3 Friuli Venezia Giulia
 https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-a47eb4531cbec6" group-title="Italie",Rai 3 Bolzano
@@ -245,6 +247,8 @@ https://stream1.aswifi.it/radioyes/live/index.m3u8
 https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8
 #EXTINF:-1 tvg-id="destitv-83657698b8bf31" group-title="Italie",La7
 https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
+#EXTINF:-1 tvg-id="destitv-51a7e54c31c1ba" group-title="Italie",TGcom24
+https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
 #EXTINF:-1 tvg-id="destitv-d3ed87d11fb0ed" group-title="Italie",Peer TV South Tyrol
 https://iptv.peer.biz/live/peertv-en.m3u8
 #EXTINF:-1 tvg-id="destitv-420105f4570ea1" group-title="Italie",Rai 3 Trentino-Alto Adige Bolzano
