@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 111,
-    "segment_ok": 95,
-    "retained": 3,
-    "published": 98,
+    "configured": 115,
+    "segment_ok": 97,
+    "retained": 2,
+    "published": 99,
     "index_ok": true,
-    "urls_tested": 128,
-    "urls_ok": 96,
+    "urls_tested": 133,
+    "urls_ok": 98,
     "channels": [
       {
         "name": "TF1",
@@ -321,11 +321,11 @@
       },
       {
         "name": "ILTV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -345,7 +345,7 @@
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "http_404"
           }
         ]
       },
@@ -396,6 +396,10 @@
           {
             "host": "production-fast-mcrtv.content.okast.tv",
             "state": "segment_ok"
+          },
+          {
+            "host": "production-fast-mcrtv.content.okast.tv",
+            "state": "http_403"
           }
         ]
       },
@@ -816,6 +820,46 @@
         ]
       },
       {
+        "name": "TV7 Bordeaux",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.digiteka.com",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Wéo Hauts-de-France",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.digiteka.com",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "Wéo Picardie",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "live.digiteka.com",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
+        "name": "TV Finance",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "strhlslb01.streamakaci.tv",
+            "state": "http_404"
+          }
+        ]
+      },
+      {
         "name": "Le Figaro TV Ile-de-France",
         "state": "segment_ok",
         "tests": [
@@ -1167,11 +1211,11 @@
       },
       {
         "name": "CNA (Algeria)",
-        "state": "unavailable",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2566,11 +2610,11 @@
       },
       {
         "name": "Telecity Lombardia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -2650,7 +2694,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "URLError"
+            "state": "invalid_manifest_or_segment"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2660,7 +2704,7 @@
       },
       {
         "name": "Telenova",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2668,7 +2712,7 @@
           },
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           }
         ]
       },
@@ -3299,5 +3343,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T10:28:46.319970+00:00"
+  "checked_at": "2026-12-18T10:31:36.760449+00:00"
 }
