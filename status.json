@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 78,
-    "segment_ok": 65,
-    "retained": 2,
-    "published": 67,
+    "configured": 109,
+    "segment_ok": 95,
+    "retained": 3,
+    "published": 98,
     "index_ok": true,
-    "urls_tested": 95,
-    "urls_ok": 79,
+    "urls_tested": 126,
+    "urls_ok": 96,
     "channels": [
       {
         "name": "TF1",
@@ -137,7 +137,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -321,11 +321,11 @@
       },
       {
         "name": "ILTV",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -345,7 +345,7 @@
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_404"
+            "state": "http_403"
           }
         ]
       },
@@ -657,7 +657,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -671,7 +671,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -685,7 +685,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -699,7 +699,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -713,7 +713,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -727,7 +727,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -741,7 +741,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -755,7 +755,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -769,7 +769,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -783,7 +783,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -797,7 +797,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -811,7 +811,7 @@
           },
           {
             "host": "ncdn-live-bfm.pfd.sfr.net",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -854,17 +854,327 @@
             "state": "http_404"
           }
         ]
+      },
+      {
+        "name": "Banijay Mr Bean Animé",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "BBC Top Gear France",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Beyblade",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "CGTN Français",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Drive TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Enquetes de Choc",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "fastmedia-enquetesdechoc-rakuten.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "France 24 FAST English",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Homicide la chaîne du fait divers",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "ITV Un Village Français",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Le Meilleur d'Arthur",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Le Meilleur de la TV Realite",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg02393-awpg-amg02393c4-rakuten-uk-3886.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Les Anges",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Les Secrets de Nos Régions",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg02393-awpg-amg02393c6-rakuten-uk-2460.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Motus La Chaîne",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "rakutenaa-fastmedia-motuslachaine-rakuten-547u3.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "NewsWorld",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Qui Veut Gagner Des Millions La Chaîne",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg02393-awpg-amg02393c1-rakuten-uk-2461.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Qwest TV",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "qwestjazz-rakuten.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Rakuten TV Viki Europe",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "newidco-rakutenviki-2-eu.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Reuters",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Televisa Telenovela Channel",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "televisa-telenovelas-3-eu.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Trace Urban",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Travelxp France",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "travelxp-travelxp-4-fr.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Vevo Hip-Hop et RnB",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Vevo Pop",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Wasabi la chaîne anime",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Y'a Que La Vérité Qui Compte La Chaîne",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Zylo Emotion' L",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Zylo Fréquence Novelas",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "d20oth1416y9a1.cloudfront.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Zylo Into Crime",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Zylo ScreamIN",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Zee One Français",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "7689426c.wurl.com",
+            "state": "segment_ok"
+          }
+        ]
       }
     ]
   },
   "italie": {
-    "configured": 164,
-    "segment_ok": 125,
+    "configured": 192,
+    "segment_ok": 151,
     "retained": 1,
-    "published": 126,
+    "published": 152,
     "index_ok": true,
-    "urls_tested": 168,
-    "urls_ok": 125,
+    "urls_tested": 197,
+    "urls_ok": 152,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -2521,17 +2831,301 @@
             "state": "segment_ok"
           }
         ]
+      },
+      {
+        "name": "BBC Drama Italy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "BBC Top Gear Italy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00793-amg00793c43-rakuten-it-5537.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Brividy Cinema",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "ixmediasrl-serially-1-it.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "CG Grandi Film",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "cgentertainment-cgtv-1-it.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Grjngo Italy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amogonetworx-grjngo-6-it.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Hell's Kitchen Italy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00654-itv-amg00654c20-rakuten-it-3615.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Inazuma Eleven Go Italy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "minerva-pictures-inazumaelevengo-1-it.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Mr. Bean Anime Italy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Radio Italia Trend",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv",
+            "state": "segment_ok"
+          },
+          {
+            "host": "radioitalia-samsungitaly.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Risate Dal Sud",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "ixmedia-srl-risatealsud-1-it.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Serially Crime",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "ixmediasrl-seriallycrime-1-it.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Soap Latino",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "fast-channels-network-soaplatino-1-it.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Soap Turco",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "fast-channels-network-soapturco-1-it.rakuten.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Sport Italia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Vevo '90s & '00s Italy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00056-amg00056c12-rakuten-it-3240.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Vevo Pop Italy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Yu-Gi-Oh! Italy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg01796-amg01796c17-rakuten-it-7492.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "CG Entertainment",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "cgentertainment-cgtv-1-it.samsung.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Failarmy",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "failarmy-international-it.samsung.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Museum TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "cdn-ue1-prod.tsv2.amagi.tv",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "Myzen TV",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "cdn-ue1-prod.tsv2.amagi.tv",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "People are Awesome",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "jukin-peopleareawesome-2-it.samsung.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Sportoutdoor.tv",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "gto2000-sportoutdoortv-1-it.samsung.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Sports Italia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "sportsitalia-samsungitaly.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Televisa Telenovelas",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "televisa-televisa-1-it.samsung.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "The Pet Collective",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "the-pet-collective-international-it.samsung.wurl.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Trace Latina",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "cdn-ue1-prod.tsv2.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Trace Urban",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "cdn-ue1-prod.tsv2.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
       }
     ]
   },
   "cinema": {
-    "configured": 9,
-    "segment_ok": 9,
+    "configured": 13,
+    "segment_ok": 13,
     "retained": 0,
-    "published": 9,
+    "published": 13,
     "index_ok": true,
-    "urls_tested": 9,
-    "urls_ok": 9,
+    "urls_tested": 13,
+    "urls_ok": 13,
     "channels": [
       {
         "name": "Ciné Nanar",
@@ -2622,8 +3216,48 @@
             "state": "segment_ok"
           }
         ]
+      },
+      {
+        "name": "MyTime Movie Network France",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "mytimemoviefrance-rakuten.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Zylo Ciné Nanar",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "zylo-cinenanar-rakuten.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Zylo Ciné Western",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Mytime Movies",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "mytimefrance-rakuten-samsung.amagi.tv",
+            "state": "segment_ok"
+          }
+        ]
       }
     ]
   },
-  "checked_at": "2026-12-18T10:16:40.901494+00:00"
+  "checked_at": "2026-12-18T10:22:00.682070+00:00"
 }
