@@ -235,6 +235,84 @@
       "urls": [
         "https://live.azenagroup.com/zenith/index.ll.m3u8"
       ]
+    },
+    {
+      "name": "BFM TV",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Alsace",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Business",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Côte d'Azur",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM DICI Alpes du Sud",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM DICI Haute-Provence",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Grand Lille",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Grand Littoral",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Lyon",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Marseille",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Normandie",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Tech & Co",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8"
+      ]
+    },
+    {
+      "name": "BFM Var",
+      "urls": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8"
+      ]
     }
   ],
   "italie": [
@@ -1228,6 +1306,30 @@
       "name": "Ciné Western",
       "urls": [
         "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Sony One Blacklist",
+      "urls": [
+        "https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Sony One Favoris",
+      "urls": [
+        "https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Sony One Hits Action",
+      "urls": [
+        "https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "Sony One Hits Comédie",
+      "urls": [
+        "https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8"
       ]
     }
   ]
