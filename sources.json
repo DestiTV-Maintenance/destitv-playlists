@@ -1530,12 +1530,14 @@
     {
       "name": "Rai 1",
       "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8",
         "https://raiuno3-live.akamaized.net/hls/live/2017910/raiuno3/raiuno3/playlist.m3u8"
       ]
     },
     {
       "name": "Rai 2",
       "urls": [
+        "https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8",
         "https://raidue3-live.akamaized.net/hls/live/2017983/raidue3/raidue3/playlist.m3u8"
       ]
     },
@@ -1548,18 +1550,21 @@
     {
       "name": "Rete 4",
       "urls": [
+        "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8",
         "https://live02-col.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8"
       ]
     },
     {
       "name": "Canale 5",
       "urls": [
+        "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8",
         "https://live02-col.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8"
       ]
     },
     {
       "name": "Italia 1",
       "urls": [
+        "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8",
         "https://live02-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8"
       ]
     },
@@ -1603,6 +1608,18 @@
       "name": "ACI Sport TV",
       "urls": [
         "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8"
+      ]
+    },
+    {
+      "name": "La7d",
+      "urls": [
+        "https://d15umi5iaezxgx.cloudfront.net/LA7D/CLN/HLS-B/Live.m3u8"
+      ]
+    },
+    {
+      "name": "Nove",
+      "urls": [
+        "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8"
       ]
     }
   ],
