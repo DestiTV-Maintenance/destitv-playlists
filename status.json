@@ -1,18 +1,18 @@
 {
   "france": {
-    "configured": 12,
-    "manifest_ok": 8,
-    "published": 8
+    "configured": 15,
+    "manifest_ok": 9,
+    "published": 10
   },
   "italie": {
-    "configured": 21,
-    "manifest_ok": 17,
-    "published": 17
+    "configured": 25,
+    "manifest_ok": 21,
+    "published": 21
   },
   "cinema": {
     "configured": 0,
     "manifest_ok": 0,
     "published": 0
   },
-  "checked_at": "2026-12-18T09:30:02.439818+00:00"
+  "checked_at": "2026-12-18T09:31:18.148509+00:00"
 }
