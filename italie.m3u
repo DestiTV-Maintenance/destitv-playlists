@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1,Camera dei Deputati
+https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
+#EXTINF:-1,Rai Südtirol
+https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
