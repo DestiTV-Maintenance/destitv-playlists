@@ -1,4 +1,4 @@
-import json, pathlib, urllib.request, urllib.parse, concurrent.futures, datetime, re, unicodedata, hashlib
+import json, pathlib, urllib.request, urllib.parse, urllib.error, concurrent.futures, datetime, re, unicodedata, hashlib
 ROOT = pathlib.Path(__file__).parent
 GROUPS = {'france':'France','italie':'Italie','cinema':'Cinéma'}
 UA = 'DestiTV-Maintenance/1.0'
@@ -68,13 +68,23 @@ def manifest(url,depth=0):
             pass
     return False
 def check(entry):
-    for url in entry['urls'][:4]:
+    selected=None
+    checks=[]
+    for url in dict.fromkeys(entry['urls']):
+        state='unavailable'
         try:
             if manifest(url):
-                return entry['name'],url
-        except Exception:
-            pass
-    return entry['name'],None
+                state='segment_ok'
+                if selected is None:
+                    selected=url
+            else:
+                state='invalid_manifest_or_segment'
+        except urllib.error.HTTPError as exc:
+            state='http_'+str(exc.code)
+        except Exception as exc:
+            state=type(exc).__name__
+        checks.append({'host':urllib.parse.urlsplit(url).hostname,'state':state})
+    return entry['name'],selected,checks
 def refresh_candidates(entries,country):
     code={'france':'fr','italie':'it'}[country]
     try:
@@ -140,7 +150,7 @@ def main():
         retained=0
         details=[]
         seen=set()
-        for title,url in results:
+        for title,url,checks in results:
             k=key(title)
             if k in seen:
                 continue
@@ -157,13 +167,13 @@ def main():
                 state='unavailable'
             if selected:
                 output.extend(row(title,selected,group))
-            details.append({'name':title,'state':state})
+            details.append({'name':title,'state':state,'tests':checks})
         # Never overwrite a non-empty playlist with an empty result.
         if len(output)>1 or not path.exists():
             path.write_text('\n'.join(output)+'\n')
         if len(output)>1:
             combined.extend(output[1:])
-        report[name]={'configured':len(seen),'segment_ok':passed,'retained':retained,'published':(len(output)-1)//2,'index_ok':index_ok,'channels':details}
+        report[name]={'configured':len(seen),'segment_ok':passed,'retained':retained,'published':(len(output)-1)//2,'index_ok':index_ok,'urls_tested':sum(len(x[2]) for x in results),'urls_ok':sum(sum(t['state']=='segment_ok' for t in x[2]) for x in results),'channels':details}
     if len(combined)>1:
         (ROOT/'destitv.m3u').write_text('\n'.join(combined)+'\n')
     report['checked_at']=datetime.datetime.now(datetime.timezone.utc).isoformat()
