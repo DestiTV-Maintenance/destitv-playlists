@@ -215,3 +215,5 @@ https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="destitv-bac3bf91ae1ce5" group-title="France",CNA (Algeria)
 https://live.creacast.com/cna/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Equidia.fr@SD" group-title="France",Equidia
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
