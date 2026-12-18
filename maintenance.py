@@ -1,4 +1,4 @@
-import json, pathlib, urllib.request, urllib.parse, urllib.error, concurrent.futures, datetime, re, unicodedata, hashlib
+import json, pathlib, urllib.request, urllib.parse, urllib.error, concurrent.futures, datetime, re, unicodedata, hashlib, time
 ROOT = pathlib.Path(__file__).parent
 GROUPS = {'france':'France','italie':'Italie','cinema':'Cinéma'}
 TNT = ["TF1","France 2","France 3","France 4","France 5","M6","ARTE","LCP / Public Sénat","W9","TMC","TFX","Gulli","BFM TV","CNEWS","LCI","Franceinfo","CSTAR","T18","NOVO19","TF1 Séries Films","L'Équipe","6ter","RMC Story","RMC Découverte","RMC Life"]
@@ -48,7 +48,8 @@ def manifest(url,depth=0):
             else:
                 media.append(urllib.parse.urljoin(base,line))
     if variants:
-        for v in variants[-2:]:
+        # Try more qualities, including lower bitrates; a single failed rendition is inconclusive.
+        for v in list(dict.fromkeys(variants[-2:]+variants[:4])):
             try:
                 if manifest(v,depth+1):
                     return True
@@ -63,6 +64,11 @@ def manifest(url,depth=0):
                 chunk,_,mime=read(segment,4096,True)
             except Exception:
                 chunk,_,mime=read(segment,4096)
+            # CDNs sometimes serve valid MPEG-TS or fMP4 as text/plain or octet-stream.
+            ts=any(chunk[i:i+1]==b'\x47' and chunk[i+188:i+189]==b'\x47' and chunk[i+376:i+377]==b'\x47' for i in range(min(188,max(0,len(chunk)-376))))
+            mp4=len(chunk)>=16 and chunk[4:8] in (b'ftyp',b'styp',b'moof',b'mdat',b'sidx')
+            if ts or mp4:
+                return True
             if len(chunk)>=188 and mime not in ('text/html','application/json','text/plain') and not chunk.lstrip().startswith((b'<',b'{',b'#EXTM3U')):
                 return True
         except Exception:
@@ -84,6 +90,17 @@ def check(entry):
             state='http_'+str(exc.code)
         except Exception as exc:
             state=type(exc).__name__
+        if state in ('URLError','TimeoutError','ConnectionResetError','http_408','http_429','http_500','http_502','http_503','http_504'):
+            time.sleep(0.5)
+            try:
+                if manifest(url):
+                    state='segment_ok'
+                    if selected is None:
+                        selected=url
+                else:
+                    state='invalid_manifest_or_segment'
+            except Exception:
+                pass
         checks.append({'host':urllib.parse.urlsplit(url).hostname,'state':state})
     return entry['name'],selected,checks
 def refresh_candidates(entries,country):
@@ -233,7 +250,8 @@ def main():
                 retained+=1
                 state='last_known'
             else:
-                state='unavailable'
+                # A cloud probe is not a definitive test of home playback.
+                state='needs_local_validation'
             if selected:
                 output.extend(row(title,selected,'TNT française' if name=='france' and any(key(n)==k for n in TNT) else group))
             details.append({'name':title,'state':state,'tests':checks})
@@ -242,6 +260,9 @@ def main():
             path.write_text('\n'.join(output)+'\n')
         if len(output)>1:
             combined.extend(output[1:])
+        elif previous:
+            for title,old_url in previous.values():
+                combined.extend(row(title,old_url,'TNT française' if name=='france' and any(key(n)==key(title) for n in TNT) else group))
         report[name]={'configured':len(seen),'segment_ok':passed,'retained':retained,'published':(len(output)-1)//2,'index_ok':index_ok,'urls_tested':sum(len(x[2]) for x in results),'urls_ok':sum(sum(t['state']=='segment_ok' for t in x[2]) for x in results),'channels':details}
     if len(combined)>1:
         (ROOT/'destitv.m3u').write_text('\n'.join(combined)+'\n')
