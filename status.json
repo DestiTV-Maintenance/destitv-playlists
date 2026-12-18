@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 132,
-    "segment_ok": 104,
+    "configured": 133,
+    "segment_ok": 105,
     "retained": 4,
-    "published": 108,
+    "published": 109,
     "index_ok": true,
-    "urls_tested": 154,
-    "urls_ok": 107,
+    "urls_tested": 155,
+    "urls_ok": 108,
     "channels": [
       {
         "name": "TF1",
@@ -963,6 +963,16 @@
         "tests": [
           {
             "host": "edge20.vedge.infomaniak.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Equidia",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "raw.githubusercontent.com",
             "state": "segment_ok"
           }
         ]
@@ -3785,5 +3795,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T16:09:28.774978+00:00"
+  "checked_at": "2026-12-18T16:14:25.534613+00:00"
 }
