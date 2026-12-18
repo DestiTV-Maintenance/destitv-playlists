@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 115,
+    "configured": 118,
     "segment_ok": 97,
-    "retained": 2,
-    "published": 99,
+    "retained": 4,
+    "published": 101,
     "index_ok": true,
-    "urls_tested": 133,
-    "urls_ok": 98,
+    "urls_tested": 138,
+    "urls_ok": 99,
     "channels": [
       {
         "name": "TF1",
@@ -321,11 +321,11 @@
       },
       {
         "name": "ILTV",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -345,7 +345,7 @@
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_404"
+            "state": "http_403"
           }
         ]
       },
@@ -860,6 +860,36 @@
         ]
       },
       {
+        "name": "Africanews Français",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "cdn-euronews.akamaized.net",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "Francophonie24",
+        "state": "unavailable",
+        "tests": [
+          {
+            "host": "5421175365ea3.streamlock.net",
+            "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "Antenne Réunion",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live-antenne-reunion.zeop.tv",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
         "name": "Le Figaro TV Ile-de-France",
         "state": "segment_ok",
         "tests": [
@@ -1211,11 +1241,11 @@
       },
       {
         "name": "CNA (Algeria)",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -1233,12 +1263,12 @@
   },
   "italie": {
     "configured": 194,
-    "segment_ok": 151,
-    "retained": 1,
+    "segment_ok": 150,
+    "retained": 2,
     "published": 152,
     "index_ok": true,
     "urls_tested": 199,
-    "urls_ok": 152,
+    "urls_ok": 151,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1940,11 +1970,11 @@
       },
       {
         "name": "DellaTV",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "183.giatvcdn.com",
-            "state": "segment_ok"
+            "state": "TimeoutError"
           }
         ]
       },
@@ -2610,11 +2640,11 @@
       },
       {
         "name": "Telecity Lombardia",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2694,7 +2724,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "URLError"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2704,7 +2734,7 @@
       },
       {
         "name": "Telenova",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
@@ -2712,7 +2742,7 @@
           },
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           }
         ]
       },
@@ -3343,5 +3373,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T10:31:36.760449+00:00"
+  "checked_at": "2026-12-18T10:34:45.761576+00:00"
 }
