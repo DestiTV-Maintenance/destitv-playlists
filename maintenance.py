@@ -149,7 +149,7 @@ def refresh_fast(entries,country):
 def refresh_extra(entries,country):
     if country=='cinema':
         return
-    indexes={'france':['https://raw.githubusercontent.com/ZeroxarZ/iptv-fr/main/playlist_fr.m3u8','https://iptv-org.github.io/iptv/languages/fra.m3u','https://iptv-org.github.io/iptv/countries/be.m3u','https://iptv-org.github.io/iptv/countries/ch.m3u','https://iptv-org.github.io/iptv/countries/ca.m3u','https://iptv-org.github.io/iptv/countries/mc.m3u'],'italie':['https://raw.githubusercontent.com/sfiorini/IPTV-Italy/main/iptvitaly.m3u','https://iptv-org.github.io/iptv/languages/ita.m3u']}[country]
+    indexes={'france':['https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_france.m3u8','https://raw.githubusercontent.com/ZeroxarZ/iptv-fr/main/playlist_fr.m3u8','https://iptv-org.github.io/iptv/languages/fra.m3u','https://iptv-org.github.io/iptv/countries/be.m3u','https://iptv-org.github.io/iptv/countries/ch.m3u','https://iptv-org.github.io/iptv/countries/ca.m3u','https://iptv-org.github.io/iptv/countries/mc.m3u'],'italie':['https://raw.githubusercontent.com/sfiorini/IPTV-Italy/main/iptvitaly.m3u','https://iptv-org.github.io/iptv/languages/ita.m3u']}[country]
     known={key(e['name']):e for e in entries}
     for index in indexes:
         try:
