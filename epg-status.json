@@ -1,0 +1,2018 @@
+{
+  "updated_at": "2026-12-18T16:24:06.439409+00:00",
+  "matched": 70,
+  "total": 296,
+  "sources": {
+    "FR": {
+      "channels": 411,
+      "programmes": 29688
+    },
+    "IT": {
+      "channels": 152,
+      "programmes": 12464
+    },
+    "FR2": {
+      "channels": 411,
+      "programmes": 21269
+    },
+    "IT2": {
+      "error": "HTTPError"
+    },
+    "FRFAST": {
+      "channels": 146,
+      "programmes": 3091
+    },
+    "ITFAST": {
+      "channels": 131,
+      "programmes": 2549
+    }
+  },
+  "channels": [
+    {
+      "name": "TF1",
+      "id": "destitv-4c18b7a6e5a96b",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "TF1.fr",
+      "programmes": 60
+    },
+    {
+      "name": "France 2",
+      "id": "destitv-10f73d2e6601b7",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "France.2..fr",
+      "programmes": 132
+    },
+    {
+      "name": "France 3",
+      "id": "destitv-39a50b16da2b52",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "France.3.fr",
+      "programmes": 317
+    },
+    {
+      "name": "France 4",
+      "id": "destitv-e9cbe32c5cbbf5",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "France.4..fr",
+      "programmes": 266
+    },
+    {
+      "name": "France 5",
+      "id": "destitv-6340cc0368d278",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "France.5..fr",
+      "programmes": 217
+    },
+    {
+      "name": "M6",
+      "id": "destitv-e341fcc488934e",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "M6.fr",
+      "programmes": 81
+    },
+    {
+      "name": "ARTE",
+      "id": "destitv-85d25948c1d67e",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Arte...fr",
+      "programmes": 97
+    },
+    {
+      "name": "LCP / Public Sénat",
+      "id": "destitv-dd7a4454c17540",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "LCP-AN-PS.fr",
+      "programmes": 90
+    },
+    {
+      "name": "W9",
+      "id": "destitv-f06dc74f4de7d3",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "W9.fr",
+      "programmes": 60
+    },
+    {
+      "name": "TMC",
+      "id": "destitv-0cf6c2d4d5bab1",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "TMC.fr",
+      "programmes": 44
+    },
+    {
+      "name": "TFX",
+      "id": "destitv-243c8c6c6454c4",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "TFX.fr",
+      "programmes": 65
+    },
+    {
+      "name": "BFM TV",
+      "id": "destitv-bb7d5c78079686",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.TV.fr",
+      "programmes": 21
+    },
+    {
+      "name": "CNEWS",
+      "id": "destitv-45e7792b2fca0a",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "CNews.fr",
+      "programmes": 144
+    },
+    {
+      "name": "LCI",
+      "id": "destitv-d5ec8dbc750cc7",
+      "group": "TNT française",
+      "state": "unmatched"
+    },
+    {
+      "name": "Franceinfo",
+      "id": "destitv-e2e21c885351e5",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "France.info.fr",
+      "programmes": 67
+    },
+    {
+      "name": "CSTAR",
+      "id": "destitv-a7f28d6494895a",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "CStar.fr",
+      "programmes": 73
+    },
+    {
+      "name": "T18",
+      "id": "destitv-c999f738ae4e61",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "T18...fr",
+      "programmes": 62
+    },
+    {
+      "name": "NOVO19",
+      "id": "destitv-0f5638144ba7cd",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "NOVO19..fr",
+      "programmes": 55
+    },
+    {
+      "name": "TF1 Séries Films",
+      "id": "destitv-8052b32ce8923c",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "TF1.Séries-Films.fr",
+      "programmes": 69
+    },
+    {
+      "name": "L'Équipe",
+      "id": "destitv-c34c445e9a07cd",
+      "group": "TNT française",
+      "state": "unmatched"
+    },
+    {
+      "name": "6ter",
+      "id": "destitv-472cef4a31d033",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "6ter.fr",
+      "programmes": 114
+    },
+    {
+      "name": "RMC Story",
+      "id": "destitv-2ce3011f3b9b35",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "RMC.STORY.fr",
+      "programmes": 79
+    },
+    {
+      "name": "RMC Découverte",
+      "id": "destitv-dfc278ab0bd8f0",
+      "group": "TNT française",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "RMC.Découverte.fr",
+      "programmes": 45
+    },
+    {
+      "name": "RMC Life",
+      "id": "destitv-91a9a11c5669aa",
+      "group": "TNT française",
+      "state": "unmatched"
+    },
+    {
+      "name": "KTO",
+      "id": "destitv-10c3752bc5b7e6",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "KTO.fr",
+      "programmes": 92
+    },
+    {
+      "name": "Air Connect TV",
+      "id": "destitv-8cb3c538fb0848",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Le Figaro TV",
+      "id": "destitv-2c94d888b5faac",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Le.Figaro.TV.fr",
+      "programmes": 89
+    },
+    {
+      "name": "Evandis Gospel TV",
+      "id": "destitv-c3164ade227be1",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "ILTV",
+      "id": "destitv-e5f51427dbfe7e",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "IL.TV.fr",
+      "programmes": 17
+    },
+    {
+      "name": "Tébéo",
+      "id": "destitv-b00270aa640c48",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "TEBEO.fr",
+      "programmes": 20
+    },
+    {
+      "name": "TV3V",
+      "id": "destitv-23a6c6050752eb",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "TV7 Colmar",
+      "id": "destitv-0cd384e0c9fdd4",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Vosges TV",
+      "id": "destitv-26c604b71e5ab0",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Vosges.tv.fr",
+      "programmes": 82
+    },
+    {
+      "name": "TV Monaco",
+      "id": "destitv-e2a5dfd99bd843",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "TV.MONACO.fr",
+      "programmes": 86
+    },
+    {
+      "name": "Kozoom TV",
+      "id": "destitv-a9b44735a2516b",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "NatureTime France",
+      "id": "destitv-bfbff5288d1059",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Mr Bean Animated FR",
+      "id": "destitv-ca6360cd0c4e2d",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "France 24 Français",
+      "id": "destitv-9bb5450206b34a",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "France.24.fr",
+      "programmes": 206
+    },
+    {
+      "name": "Africa 24",
+      "id": "destitv-a3bd869cf02653",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Africa.24.fr",
+      "programmes": 17
+    },
+    {
+      "name": "Africa 24 Sport",
+      "id": "destitv-baa8f1501a42e1",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Alpe d'Huez TV",
+      "id": "destitv-51397254508d8b",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Brionnais TV",
+      "id": "destitv-808c17a9834c77",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "DBM TV",
+      "id": "destitv-98899dc1eca7f6",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Générations TV",
+      "id": "destitv-a0c467d8d8c96a",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Puissance TV",
+      "id": "destitv-8c4a66bde9082f",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Puissance.TV.fr",
+      "programmes": 49
+    },
+    {
+      "name": "ViaTelePaese",
+      "id": "destitv-4b4602bc60c0db",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Euronews Français",
+      "id": "destitv-94fd94e5b06d38",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Euronews.fr",
+      "programmes": 249
+    },
+    {
+      "name": "Cannes Lerins TV",
+      "id": "destitv-fdb5783ecc9332",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Cannes.Lérins.TV.fr",
+      "programmes": 15
+    },
+    {
+      "name": "HANDICAP TV",
+      "id": "destitv-88e2fc5f9cebc4",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "P2M TV",
+      "id": "destitv-c452234d78f2b6",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Sud1ere",
+      "id": "destitv-8dafa067b72976",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "ViaMatele",
+      "id": "destitv-ac44449836c234",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Vià.MATÉLÉ.fr",
+      "programmes": 118
+    },
+    {
+      "name": "zenith",
+      "id": "destitv-0d517047196cd1",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "BFM Alsace",
+      "id": "destitv-a6e38ec731d640",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.ALSACE.fr",
+      "programmes": 36
+    },
+    {
+      "name": "BFM Business",
+      "id": "destitv-5570e9a7dc26c7",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.Business.fr",
+      "programmes": 60
+    },
+    {
+      "name": "BFM Côte d'Azur",
+      "id": "destitv-14a99a627a5a30",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.NICE.COTE.D'AZUR.fr",
+      "programmes": 36
+    },
+    {
+      "name": "BFM DICI Alpes du Sud",
+      "id": "destitv-bf8a22bf8c8905",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.DICI.ALPES.DU.SUD.fr",
+      "programmes": 15
+    },
+    {
+      "name": "BFM DICI Haute-Provence",
+      "id": "destitv-c941aad351ac5c",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.DICI.HAUTE-PROVENCE.fr",
+      "programmes": 15
+    },
+    {
+      "name": "BFM Grand Lille",
+      "id": "destitv-f7dc78029da445",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.Grand.Lille.fr",
+      "programmes": 40
+    },
+    {
+      "name": "BFM Grand Littoral",
+      "id": "destitv-52e88f288ad29b",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.Grand.Littoral.fr",
+      "programmes": 17
+    },
+    {
+      "name": "BFM Lyon",
+      "id": "destitv-e8bb0f5e7a3d96",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.Lyon.fr",
+      "programmes": 6
+    },
+    {
+      "name": "BFM Marseille",
+      "id": "destitv-5993947d593368",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "BFM Normandie",
+      "id": "destitv-6435cdc3c6af36",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.NORMANDIE.fr",
+      "programmes": 15
+    },
+    {
+      "name": "BFM Tech & Co",
+      "id": "destitv-59e000d3f46ea3",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "BFM Var",
+      "id": "destitv-0f5737c1b40550",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM.TOULON.VAR.fr",
+      "programmes": 17
+    },
+    {
+      "name": "Africanews Français",
+      "id": "destitv-3f38415e9d3bac",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Antenne Réunion",
+      "id": "destitv-00248f2864fa7b",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Gong",
+      "id": "destitv-cb37790a858666",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "TV5MONDE Style",
+      "id": "destitv-cfc5c058c9dcbc",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "BFM2",
+      "id": "destitv-bc42eed7430835",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "BFM2.fr",
+      "programmes": 30
+    },
+    {
+      "name": "Africa 24 English",
+      "id": "destitv-db0a631f0ca4ca",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Equidia",
+      "id": "destitv-b4fd171a257e96",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Equidia.fr",
+      "programmes": 34
+    },
+    {
+      "name": "Le Figaro TV Ile-de-France",
+      "id": "destitv-d1d88598b90768",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Tebeo TV",
+      "id": "destitv-695ba9c0329da7",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Banijay Mr Bean Animé",
+      "id": "destitv-5d9535f39f7e5a",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "BBC Top Gear France",
+      "id": "destitv-42fbd0ab339088",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Beyblade",
+      "id": "destitv-50619eb5fb3848",
+      "group": "France",
+      "state": "matched",
+      "source": "FRFAST",
+      "source_id": "664c8ba33d173b00080ef0c8",
+      "programmes": 31
+    },
+    {
+      "name": "CGTN Français",
+      "id": "destitv-8763921e40ff00",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "CGTN-Français.fr",
+      "programmes": 17
+    },
+    {
+      "name": "Drive TV",
+      "id": "destitv-86ab20e9ae5ff4",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Enquetes de Choc",
+      "id": "destitv-c91cec24558860",
+      "group": "France",
+      "state": "matched",
+      "source": "FRFAST",
+      "source_id": "63921a1bf76e7d0007c998a6",
+      "programmes": 10
+    },
+    {
+      "name": "France 24 FAST English",
+      "id": "destitv-8dd753c193a3ac",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Homicide la chaîne du fait divers",
+      "id": "destitv-99e26468ca8c78",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "ITV Un Village Français",
+      "id": "destitv-363ce73a6e75bc",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Le Meilleur d'Arthur",
+      "id": "destitv-286341a940a1f3",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Le Meilleur de la TV Realite",
+      "id": "destitv-5b15536a8a81cc",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Les Anges",
+      "id": "destitv-cd292e1a4a32c0",
+      "group": "France",
+      "state": "matched",
+      "source": "FRFAST",
+      "source_id": "66b228d4cd0d3100085d27b7",
+      "programmes": 19
+    },
+    {
+      "name": "Les Secrets de Nos Régions",
+      "id": "destitv-4be5eaf5f4db33",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Motus La Chaîne",
+      "id": "destitv-8079ac026aac26",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "NewsWorld",
+      "id": "destitv-e2ddc2cd2e8ae6",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Qui Veut Gagner Des Millions La Chaîne",
+      "id": "destitv-78f95599dbd812",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Qwest TV",
+      "id": "destitv-0127a4ab11223f",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rakuten TV Viki Europe",
+      "id": "destitv-09cb3ccde2c6cc",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Reuters",
+      "id": "destitv-234330834c4110",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Televisa Telenovela Channel",
+      "id": "destitv-c3df8dfe397f7b",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Trace Urban",
+      "id": "destitv-d7ef2a3f296d06",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "Trace.Urban.fr",
+      "programmes": 51
+    },
+    {
+      "name": "Travelxp France",
+      "id": "destitv-13382e6b3e8667",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Vevo Hip-Hop et RnB",
+      "id": "destitv-87896353123ca7",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Vevo Pop",
+      "id": "destitv-65356c77e5bdde",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Wasabi la chaîne anime",
+      "id": "destitv-67a32bc1a807af",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Y'a Que La Vérité Qui Compte La Chaîne",
+      "id": "destitv-147d7139e3fd93",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Zylo Emotion' L",
+      "id": "destitv-4066c5e14950d6",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Zylo Fréquence Novelas",
+      "id": "destitv-a2d279176b5d6f",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Zylo Into Crime",
+      "id": "destitv-d928f100ab3dcf",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Zylo ScreamIN",
+      "id": "destitv-4c1aa755c09933",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Zee One Français",
+      "id": "destitv-9d437c6120767f",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "France 24 Arabic",
+      "id": "destitv-eeec6580236a41",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "France.24.Arabe.fr",
+      "programmes": 217
+    },
+    {
+      "name": "France 24 English",
+      "id": "destitv-0b0c6fe7f0bc31",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "France.24.Anglais.fr",
+      "programmes": 226
+    },
+    {
+      "name": "France 24 Español",
+      "id": "destitv-3190615878aa66",
+      "group": "France",
+      "state": "matched",
+      "source": "FR",
+      "source_id": "France.24.Espanol.fr",
+      "programmes": 263
+    },
+    {
+      "name": "CNA (Algeria)",
+      "id": "destitv-bac3bf91ae1ce5",
+      "group": "France",
+      "state": "unmatched"
+    },
+    {
+      "name": "Camera dei Deputati",
+      "id": "destitv-cbbbd046ddb0fb",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai Südtirol",
+      "id": "destitv-9df08e6d95920c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Italia TV",
+      "id": "destitv-5e4df862ee4e17",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Radio.Italia.TV.HD.it",
+      "programmes": 26
+    },
+    {
+      "name": "Rai News 24",
+      "id": "destitv-28ae3e8933948e",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "RaiNews24.it",
+      "programmes": 157
+    },
+    {
+      "name": "Rai 3 Friuli Venezia Giulia",
+      "id": "destitv-f9c905e2e1e564",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 Bolzano",
+      "id": "destitv-a47eb4531cbec6",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 Trento",
+      "id": "destitv-d99c0a7a10a8d4",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RDS Social TV",
+      "id": "destitv-47cde83751e9ca",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TV2000",
+      "id": "destitv-a40da31b11a60e",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Antenna Sicilia",
+      "id": "destitv-7c10bb0bd4031c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "BeJoy Kids",
+      "id": "destitv-f8c78f631b7f98",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Parole di Vita",
+      "id": "destitv-2dcea4c9bf59dd",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 BIS FJK",
+      "id": "destitv-7c72f60c05f080",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telejato",
+      "id": "destitv-cc766af8c8effc",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TeleMia",
+      "id": "destitv-1de050a9a6af33",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TeleMia Extra",
+      "id": "destitv-f5b6fa575190f6",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Teleromagna",
+      "id": "destitv-d87faf0558f604",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TR Sport",
+      "id": "destitv-2c2d25e9d9fc87",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Umbria TV",
+      "id": "destitv-a23e27f88e5f05",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Quarto Canale Flegreo",
+      "id": "destitv-42665319453609",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TeleMistretta",
+      "id": "destitv-cbbc848604bfc0",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telepace 1",
+      "id": "destitv-12624b5f39b4c3",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telepace 2",
+      "id": "destitv-71f01192cee181",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telepace 3",
+      "id": "destitv-247ff828720c59",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telepace 4",
+      "id": "destitv-112188d98a00de",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TeleSanDomenico",
+      "id": "destitv-f6ea21ae4a88e2",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TV Prato",
+      "id": "destitv-761f2d6acab485",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Mr Bean Animated IT",
+      "id": "destitv-a6f8e6c971e12f",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "50 Canale",
+      "id": "destitv-423c9b70ee3493",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Azzurra TV",
+      "id": "destitv-a30f3b8b9c0377",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "CafeTV24",
+      "id": "destitv-0b69fdbe7789d4",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "eTV Marche",
+      "id": "destitv-2de3e30c14b009",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Italian Fishing TV",
+      "id": "destitv-ed9f9e021a3a35",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "MadeinBO TV",
+      "id": "destitv-2b293045410c38",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Orler TV",
+      "id": "destitv-f2e042538913fa",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Peer TV Alto Adige",
+      "id": "destitv-65fa0adcca6067",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Peer TV Südtirol",
+      "id": "destitv-6e8542917dfa85",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "QVC Italia",
+      "id": "destitv-45cfc799c7d3bd",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "ReggioTV",
+      "id": "destitv-2b47673a159e3c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rete Biella TV",
+      "id": "destitv-a1908f4aab560b",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Senato TV",
+      "id": "destitv-eb35695eaefc69",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Sophia TV Italia",
+      "id": "destitv-93d57e67c014d1",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "UniNettuno University TV",
+      "id": "destitv-f33eb50ef33e11",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "7 RadioVisione",
+      "id": "destitv-f2adf7996ad875",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "12 TV Parma",
+      "id": "destitv-74b5430294d2ae",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "70-80 TV",
+      "id": "destitv-ec723162a94b85",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "AltoAdige TV",
+      "id": "destitv-c7fd716449b336",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Antenna 2 TV",
+      "id": "destitv-ee5119eb936ae8",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Bergamo TV",
+      "id": "destitv-62089f796c2def",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Calabria TV",
+      "id": "destitv-71820f70b61e92",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Canale 2 Altamura",
+      "id": "destitv-7d541ef139f033",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Company TV",
+      "id": "destitv-5fc452cf97cc32",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Cusano Italia TV",
+      "id": "destitv-90e42d868cb75c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Deejay TV",
+      "id": "destitv-f8b669b343a122",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Deejay.TV.it",
+      "programmes": 21
+    },
+    {
+      "name": "DellaTV",
+      "id": "destitv-b5bbb4be2f7419",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "DI.TV 80",
+      "id": "destitv-2032285d6ef9ba",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Elive TV Brescia",
+      "id": "destitv-c0ad36c196ef8f",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Espansione TV",
+      "id": "destitv-05f5513d9867ae",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "FM ITALIA",
+      "id": "destitv-b22f7108dac9af",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Giornale Radio TV",
+      "id": "destitv-a7eac18514fac2",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "GRP VERATV",
+      "id": "destitv-e244aaf5106856",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Icaro TV",
+      "id": "destitv-1513239b68e0af",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Kiss Kiss Napoli TV",
+      "id": "destitv-4074c4b1b4338c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Kiss Kiss TV",
+      "id": "destitv-c8947f63cecdef",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "L'altro Corriere TV",
+      "id": "destitv-32ec74621c2ae0",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "La C TV",
+      "id": "destitv-8af7980a1539d5",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "La Nuova TV",
+      "id": "destitv-23e4eea3bde8dc",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "La TR3 Marsala",
+      "id": "destitv-3fd1f141cce867",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "LaC News 24",
+      "id": "destitv-e22116f28b9e5f",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Lira TV",
+      "id": "destitv-767ddb83251c87",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Lombardia TV",
+      "id": "destitv-0e5d7385a6b651",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "m2o TV",
+      "id": "destitv-61ba23f9a73940",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Maria Vision Italia",
+      "id": "destitv-5e2980771bf3ea",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Medjugorje Italia TV",
+      "id": "destitv-4d857dacdb6403",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Onda Novara TV",
+      "id": "destitv-e1b3385cce039d",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Padre Pio TV",
+      "id": "destitv-f7625c9a769d3e",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Primocanale",
+      "id": "destitv-d217873cff0ea9",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Birikina TV",
+      "id": "destitv-9135c4329be26d",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Capital TiVu",
+      "id": "destitv-db503458088432",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Ibiza TV",
+      "id": "destitv-d5ef32cf073818",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Norba TV",
+      "id": "destitv-f2cddf91f9afa4",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "RADIONORBA.TV.it",
+      "programmes": 47
+    },
+    {
+      "name": "Radio Number One",
+      "id": "destitv-ba3064ff919e40",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Piter Pan TV",
+      "id": "destitv-7558cf3b3c7625",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Radio TV",
+      "id": "destitv-17948ab8416282",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Studio Delta TV",
+      "id": "destitv-fe3ff0a229d167",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Taormina Sicilia",
+      "id": "destitv-c09b2f61f44156",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Zeta",
+      "id": "destitv-c4990520ee7bf3",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radiofreccia",
+      "id": "destitv-dffe71f7b35409",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "RADIOFRECCIA.HD.it",
+      "programmes": 17
+    },
+    {
+      "name": "Rei TV",
+      "id": "destitv-13059ea68e023f",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rete 8",
+      "id": "destitv-1cfa9f4c5f7c84",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rete Oro",
+      "id": "destitv-14a7b50fdaa3a4",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rete TV Italia",
+      "id": "destitv-6384fa8a3789f2",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTL 102.5 Best",
+      "id": "destitv-b787fbb7b68375",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTL 102.5 Bro&Sis",
+      "id": "destitv-d3842ba137a0fd",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTL 102.5 Caliente",
+      "id": "destitv-d7e49c262b3f6f",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTL 102.5 Disco",
+      "id": "destitv-4325442627b889",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTL 102.5 Napule",
+      "id": "destitv-53f1a3067cf7ab",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTL 102.5 Traffic",
+      "id": "destitv-82db7474c2cd53",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTL 102.5 TV",
+      "id": "destitv-0aa05ef31c1d1e",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTM TV",
+      "id": "destitv-c6732be867ac9c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTP (Italy)",
+      "id": "destitv-08bfcfd9c4b6ff",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTTR Trento",
+      "id": "destitv-cf31cdeab91fbd",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "RTV38",
+      "id": "destitv-6fe87df495c7e6",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Stereo 5 TV",
+      "id": "destitv-e7a1765cdf5f4b",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Taurianova TV",
+      "id": "destitv-8797f1ab21b25c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Tele Liguria Sud",
+      "id": "destitv-8c2dc32c5e03e9",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Tele One 16",
+      "id": "destitv-ba4645826a23ab",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TeleArena",
+      "id": "destitv-0643ea978b7982",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telecity Lombardia",
+      "id": "destitv-b1f7c6895b7d46",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telecolor Lombardia",
+      "id": "destitv-d76c76be223d2d",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telecyan",
+      "id": "destitv-856db3f7bee89f",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telefriuli",
+      "id": "destitv-90b1c8e7add12e",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TeleMajg",
+      "id": "destitv-0a8cf7475971b0",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telemantova",
+      "id": "destitv-f20ac0fcaedc1c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telenova",
+      "id": "destitv-18be3739dea236",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telepace Trento",
+      "id": "destitv-a046ef10fc1511",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TeleRama",
+      "id": "destitv-070d1cf7a21fef",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Teletricolore",
+      "id": "destitv-833a73fb063346",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TLT Molise",
+      "id": "destitv-48f05a39f7bbc3",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TV Campane 1",
+      "id": "destitv-ba7e172d9c9077",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TV Qui Modena",
+      "id": "destitv-3764632fbe68ef",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TV Yes Italia",
+      "id": "destitv-430bf66a938941",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Video Mediterraneo",
+      "id": "destitv-636236bfd6591b",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 1",
+      "id": "destitv-1b574e17bbc546",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Rai.1.HD..101.it",
+      "programmes": 69
+    },
+    {
+      "name": "Rai 2",
+      "id": "destitv-7d959cba811539",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Rai.2.HD..102.it",
+      "programmes": 90
+    },
+    {
+      "name": "Rai 3",
+      "id": "destitv-c89db769d4ffc5",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Rai.3.HD..103.it",
+      "programmes": 77
+    },
+    {
+      "name": "Rete 4",
+      "id": "destitv-c5de18940e298a",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Rete.4.it",
+      "programmes": 55
+    },
+    {
+      "name": "Canale 5",
+      "id": "destitv-d80ae2d2a179aa",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Canale.5.it",
+      "programmes": 67
+    },
+    {
+      "name": "Italia 1",
+      "id": "destitv-1041d105a1a5ea",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Italia.1.it",
+      "programmes": 78
+    },
+    {
+      "name": "La7",
+      "id": "destitv-83657698b8bf31",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "LA7.HD.it",
+      "programmes": 77
+    },
+    {
+      "name": "TGcom24",
+      "id": "destitv-51a7e54c31c1ba",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "ACI Sport TV",
+      "id": "destitv-f6f42d32051e8f",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "ACI.Sport.Tv.it",
+      "programmes": 45
+    },
+    {
+      "name": "La7d",
+      "id": "destitv-0a640bb5ec52be",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "LA7D.it",
+      "programmes": 42
+    },
+    {
+      "name": "Nove",
+      "id": "destitv-bc12b84bc41cd1",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Nove.it",
+      "programmes": 43
+    },
+    {
+      "name": "Peer TV South Tyrol",
+      "id": "destitv-d3ed87d11fb0ed",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 Trentino-Alto Adige Bolzano",
+      "id": "destitv-420105f4570ea1",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 Trentino-Alto Adige Trento",
+      "id": "destitv-f10de7deb9ad73",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36' group-title='Undefined',Rai Sudtirol",
+      "id": "destitv-7524d68e1bfeb5",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "BBC Drama Italy",
+      "id": "destitv-dcc92100ea3409",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "BBC Top Gear Italy",
+      "id": "destitv-80cf654570dd4c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Brividy Cinema",
+      "id": "destitv-b530ede5cf9f6b",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "CG Grandi Film",
+      "id": "destitv-c7a3316c745c41",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Grjngo Italy",
+      "id": "destitv-c4e9ae7897d9c1",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Hell's Kitchen Italy",
+      "id": "destitv-d7c7353edb25b5",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Inazuma Eleven Go Italy",
+      "id": "destitv-41affb82c30c7c",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Mr. Bean Anime Italy",
+      "id": "destitv-eb60074043b1da",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio Italia Trend",
+      "id": "destitv-aafa16f3db52fb",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Risate Dal Sud",
+      "id": "destitv-29dd8872f37ae3",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Serially Crime",
+      "id": "destitv-5260d578209419",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Soap Latino",
+      "id": "destitv-ebe76f0ec92a60",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Soap Turco",
+      "id": "destitv-f672e6d64bff29",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Sport Italia",
+      "id": "destitv-c872c00df4572d",
+      "group": "Italie",
+      "state": "matched",
+      "source": "IT",
+      "source_id": "Sportitalia.HD.it",
+      "programmes": 59
+    },
+    {
+      "name": "Vevo '90s & '00s Italy",
+      "id": "destitv-8665127fb07217",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Vevo Pop Italy",
+      "id": "destitv-6a90876e0e0436",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Yu-Gi-Oh! Italy",
+      "id": "destitv-811087fc183dd3",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "CG Entertainment",
+      "id": "destitv-caf8a84c173585",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Failarmy",
+      "id": "destitv-752e90567bf2f9",
+      "group": "Italie",
+      "state": "matched",
+      "source": "ITFAST",
+      "source_id": "608014d19a26320007c92ab6",
+      "programmes": 26
+    },
+    {
+      "name": "People are Awesome",
+      "id": "destitv-f6d4e1d986878b",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Sportoutdoor.tv",
+      "id": "destitv-8a894ee71a53e4",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Sports Italia",
+      "id": "destitv-1615c5ad78a193",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Televisa Telenovelas",
+      "id": "destitv-9e92dfacbae6dd",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "The Pet Collective",
+      "id": "destitv-0e16b686e0d7ab",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Trace Latina",
+      "id": "destitv-89b1f1779faf43",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 TGR Bolzano",
+      "id": "destitv-c57dc53d093c3e",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 TGR Trento",
+      "id": "destitv-10f3c676c7df44",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 TGR Südtirol HD",
+      "id": "destitv-2d611f4c1bab7f",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 TGR Friuli Venezia Giulia",
+      "id": "destitv-cb32d24038b5d2",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Rai 3 TGR Furlanija Krajina",
+      "id": "destitv-8f433ef5c68a71",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Radio 3M InBlu",
+      "id": "destitv-01b5ac197b8839",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Azzurra Tv Vco",
+      "id": "destitv-332d8b460df3d4",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Tele Bruzzano",
+      "id": "destitv-ce450b34badb96",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Telecolor Sicilia",
+      "id": "destitv-dece5cd163552f",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Teleromagna 24",
+      "id": "destitv-c6dd1265b98fcd",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "TSD Tv Arezzo",
+      "id": "destitv-c2ec01b87850da",
+      "group": "Italie",
+      "state": "unmatched"
+    },
+    {
+      "name": "Ciné Nanar",
+      "id": "destitv-f5a9a88cdfc721",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Emotion L",
+      "id": "destitv-c174f2544a4a5b",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "ScreamIN",
+      "id": "destitv-cc5a92ba2195fb",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Into Crime",
+      "id": "destitv-eed28da25bf348",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Ciné Western",
+      "id": "destitv-d5958b2135b2e0",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Sony One Blacklist",
+      "id": "destitv-fe37b649cdbd63",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Sony One Favoris",
+      "id": "destitv-3610be1da59387",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Sony One Hits Action",
+      "id": "destitv-f64b668bc2da00",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Sony One Hits Comédie",
+      "id": "destitv-97db4c3077f866",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "MyTime Movie Network France",
+      "id": "destitv-da85e8663f35f0",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Zylo Ciné Nanar",
+      "id": "destitv-37a955739f5b94",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Zylo Ciné Western",
+      "id": "destitv-ac86e526aebfaa",
+      "group": "Cinéma",
+      "state": "unmatched"
+    },
+    {
+      "name": "Mytime Movies",
+      "id": "destitv-19271341c75d3d",
+      "group": "Cinéma",
+      "state": "unmatched"
+    }
+  ]
+}
