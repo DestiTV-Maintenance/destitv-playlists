@@ -551,7 +551,7 @@
         "tests": [
           {
             "host": "streamtv.cdn.dvmr.fr",
-            "state": "http_404"
+            "state": "URLError"
           }
         ]
       },
@@ -561,7 +561,7 @@
         "tests": [
           {
             "host": "streamtv.cdn.dvmr.fr",
-            "state": "http_404"
+            "state": "URLError"
           }
         ]
       },
@@ -1013,7 +1013,7 @@
         "tests": [
           {
             "host": "streamtv.cdn.dvmr.fr",
-            "state": "http_404"
+            "state": "URLError"
           }
         ]
       },
@@ -3835,5 +3835,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18T16:20:06.135561+00:00"
+  "checked_at": "2026-12-19T05:45:46.600509+00:00"
 }
