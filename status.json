@@ -1421,12 +1421,12 @@
   },
   "italie": {
     "configured": 220,
-    "segment_ok": 170,
-    "retained": 5,
+    "segment_ok": 169,
+    "retained": 6,
     "published": 175,
     "index_ok": true,
     "urls_tested": 236,
-    "urls_ok": 174,
+    "urls_ok": 173,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1664,11 +1664,11 @@
       },
       {
         "name": "Quarto Canale Flegreo",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.mariatvcdn.com",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2172,11 +2172,11 @@
       },
       {
         "name": "Elive TV Brescia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "59d7d6f47d7fc.streamlock.net",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -3050,11 +3050,11 @@
       },
       {
         "name": "TV Yes Italia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "stream1.aswifi.it",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -3835,5 +3835,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-19T05:45:46.600509+00:00"
+  "checked_at": "2026-12-20T05:45:17.451312+00:00"
 }
