@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 133,
-    "segment_ok": 105,
-    "retained": 4,
+    "configured": 132,
+    "segment_ok": 107,
+    "retained": 2,
     "published": 109,
     "index_ok": true,
-    "urls_tested": 155,
-    "urls_ok": 108,
+    "urls_tested": 154,
+    "urls_ok": 110,
     "channels": [
       {
         "name": "TF1",
@@ -321,11 +321,11 @@
       },
       {
         "name": "ILTV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -345,7 +345,7 @@
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "http_404"
           }
         ]
       },
@@ -1368,16 +1368,6 @@
         ]
       },
       {
-        "name": "TV5 Monde",
-        "state": "needs_local_validation",
-        "tests": [
-          {
-            "host": "ott.tv5monde.com",
-            "state": "http_403"
-          }
-        ]
-      },
-      {
         "name": "Arte Ⓖ",
         "state": "needs_local_validation",
         "tests": [
@@ -1399,11 +1389,11 @@
       },
       {
         "name": "CNA (Algeria)",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -1421,12 +1411,12 @@
   },
   "italie": {
     "configured": 220,
-    "segment_ok": 169,
-    "retained": 6,
+    "segment_ok": 168,
+    "retained": 7,
     "published": 175,
     "index_ok": true,
     "urls_tested": 236,
-    "urls_ok": 173,
+    "urls_ok": 172,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1818,11 +1808,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           },
           {
             "host": "live.ipstream.it",
@@ -2172,11 +2162,11 @@
       },
       {
         "name": "Elive TV Brescia",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "59d7d6f47d7fc.streamlock.net",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2432,11 +2422,11 @@
       },
       {
         "name": "Primocanale",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "msh0203.stream.seeweb.it",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -3835,5 +3825,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-20T05:45:17.451312+00:00"
+  "checked_at": "2026-12-21T06:06:48.048887+00:00"
 }
