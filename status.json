@@ -291,11 +291,11 @@
       },
       {
         "name": "Air Connect TV",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "tv.airconnectradio.com",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -969,11 +969,11 @@
       },
       {
         "name": "Equidia",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "raw.githubusercontent.com",
-            "state": "invalid_manifest_or_segment"
+            "state": "segment_ok"
           }
         ]
       },
@@ -1410,13 +1410,13 @@
     ]
   },
   "italie": {
-    "configured": 220,
-    "segment_ok": 171,
-    "retained": 4,
+    "configured": 218,
+    "segment_ok": 169,
+    "retained": 6,
     "published": 175,
     "index_ok": true,
-    "urls_tested": 236,
-    "urls_ok": 176,
+    "urls_tested": 234,
+    "urls_ok": 173,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1808,11 +1808,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           },
           {
             "host": "live.ipstream.it",
@@ -1932,11 +1932,11 @@
       },
       {
         "name": "QVC Italia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "qrg.akamaized.net",
-            "state": "segment_ok"
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -2222,11 +2222,11 @@
       },
       {
         "name": "Giornale Radio TV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5f204aff97bee.streamlock.net",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -2812,11 +2812,11 @@
       },
       {
         "name": "Telecity Lombardia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -2896,7 +2896,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "URLError"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -2906,15 +2906,15 @@
       },
       {
         "name": "Telenova",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           },
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           }
         ]
       },
@@ -3040,11 +3040,11 @@
       },
       {
         "name": "TV Yes Italia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "stream1.aswifi.it",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -3463,26 +3463,6 @@
         ]
       },
       {
-        "name": "Museum TV",
-        "state": "needs_local_validation",
-        "tests": [
-          {
-            "host": "cdn-ue1-prod.tsv2.amagi.tv",
-            "state": "URLError"
-          }
-        ]
-      },
-      {
-        "name": "Myzen TV",
-        "state": "needs_local_validation",
-        "tests": [
-          {
-            "host": "cdn-ue1-prod.tsv2.amagi.tv",
-            "state": "URLError"
-          }
-        ]
-      },
-      {
         "name": "People are Awesome",
         "state": "segment_ok",
         "tests": [
@@ -3825,5 +3805,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-22T05:58:12.983217+00:00"
+  "checked_at": "2026-12-23T05:57:11.303118+00:00"
 }
