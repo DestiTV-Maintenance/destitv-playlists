@@ -1,12 +1,12 @@
 {
   "france": {
     "configured": 132,
-    "segment_ok": 104,
-    "retained": 5,
+    "segment_ok": 105,
+    "retained": 4,
     "published": 109,
     "index_ok": true,
     "urls_tested": 154,
-    "urls_ok": 107,
+    "urls_ok": 108,
     "channels": [
       {
         "name": "TF1",
@@ -291,11 +291,11 @@
       },
       {
         "name": "Air Connect TV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "tv.airconnectradio.com",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -1654,11 +1654,11 @@
       },
       {
         "name": "Quarto Canale Flegreo",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "live.mariatvcdn.com",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -2856,7 +2856,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "http_404"
           }
         ]
       },
@@ -3040,11 +3040,11 @@
       },
       {
         "name": "TV Yes Italia",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "stream1.aswifi.it",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -3805,5 +3805,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-23T05:57:11.303118+00:00"
+  "checked_at": "2026-12-24T05:58:39.663739+00:00"
 }
