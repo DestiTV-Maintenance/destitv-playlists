@@ -1411,12 +1411,12 @@
   },
   "italie": {
     "configured": 218,
-    "segment_ok": 169,
-    "retained": 6,
+    "segment_ok": 167,
+    "retained": 8,
     "published": 175,
     "index_ok": true,
     "urls_tested": 234,
-    "urls_ok": 173,
+    "urls_ok": 171,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1654,11 +1654,11 @@
       },
       {
         "name": "Quarto Canale Flegreo",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.mariatvcdn.com",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -1808,11 +1808,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           },
           {
             "host": "live.ipstream.it",
@@ -2856,7 +2856,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "http_404"
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -2896,7 +2896,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "URLError"
+            "state": "invalid_manifest_or_segment"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -3040,11 +3040,11 @@
       },
       {
         "name": "TV Yes Italia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "stream1.aswifi.it",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -3594,11 +3594,11 @@
       },
       {
         "name": "Radio 3M InBlu",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "stream.mariatvcdn.com",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -3805,5 +3805,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-24T05:58:39.663739+00:00"
+  "checked_at": "2026-12-25T06:00:49.601600+00:00"
 }
