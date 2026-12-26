@@ -1,12 +1,12 @@
 {
   "france": {
     "configured": 132,
-    "segment_ok": 105,
-    "retained": 4,
+    "segment_ok": 104,
+    "retained": 5,
     "published": 109,
     "index_ok": true,
     "urls_tested": 154,
-    "urls_ok": 108,
+    "urls_ok": 107,
     "channels": [
       {
         "name": "TF1",
@@ -969,11 +969,11 @@
       },
       {
         "name": "Equidia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "raw.githubusercontent.com",
-            "state": "segment_ok"
+            "state": "invalid_manifest_or_segment"
           }
         ]
       },
@@ -1411,12 +1411,12 @@
   },
   "italie": {
     "configured": 218,
-    "segment_ok": 167,
-    "retained": 8,
+    "segment_ok": 166,
+    "retained": 9,
     "published": 175,
     "index_ok": true,
     "urls_tested": 234,
-    "urls_ok": 171,
+    "urls_ok": 170,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -2222,11 +2222,11 @@
       },
       {
         "name": "Giornale Radio TV",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "5f204aff97bee.streamlock.net",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -2896,7 +2896,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "URLError"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -3805,5 +3805,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-25T06:00:49.601600+00:00"
+  "checked_at": "2026-12-26T05:51:14.489070+00:00"
 }
