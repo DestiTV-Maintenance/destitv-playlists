@@ -1,12 +1,12 @@
 {
   "france": {
     "configured": 132,
-    "segment_ok": 104,
-    "retained": 5,
+    "segment_ok": 106,
+    "retained": 3,
     "published": 109,
     "index_ok": true,
     "urls_tested": 154,
-    "urls_ok": 107,
+    "urls_ok": 109,
     "channels": [
       {
         "name": "TF1",
@@ -321,11 +321,11 @@
       },
       {
         "name": "ILTV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -345,7 +345,7 @@
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "http_404"
           }
         ]
       },
@@ -637,11 +637,11 @@
       },
       {
         "name": "ViaMatele",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "5dd226f8f01e8.streamlock.net",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -969,11 +969,11 @@
       },
       {
         "name": "Equidia",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "raw.githubusercontent.com",
-            "state": "invalid_manifest_or_segment"
+            "state": "segment_ok"
           }
         ]
       },
@@ -1389,11 +1389,11 @@
       },
       {
         "name": "CNA (Algeria)",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -1411,12 +1411,12 @@
   },
   "italie": {
     "configured": 218,
-    "segment_ok": 166,
-    "retained": 9,
+    "segment_ok": 168,
+    "retained": 7,
     "published": 175,
     "index_ok": true,
     "urls_tested": 234,
-    "urls_ok": 170,
+    "urls_ok": 172,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1808,11 +1808,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           },
           {
             "host": "live.ipstream.it",
@@ -2222,11 +2222,11 @@
       },
       {
         "name": "Giornale Radio TV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5f204aff97bee.streamlock.net",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -3805,5 +3805,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-26T05:51:14.489070+00:00"
+  "checked_at": "2026-12-27T05:52:12.297823+00:00"
 }
