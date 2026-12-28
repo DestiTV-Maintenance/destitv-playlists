@@ -1,12 +1,12 @@
 {
   "france": {
     "configured": 132,
-    "segment_ok": 106,
-    "retained": 3,
+    "segment_ok": 104,
+    "retained": 5,
     "published": 109,
     "index_ok": true,
     "urls_tested": 154,
-    "urls_ok": 109,
+    "urls_ok": 107,
     "channels": [
       {
         "name": "TF1",
@@ -321,11 +321,11 @@
       },
       {
         "name": "ILTV",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -345,7 +345,7 @@
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_404"
+            "state": "http_403"
           }
         ]
       },
@@ -1389,11 +1389,11 @@
       },
       {
         "name": "CNA (Algeria)",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "segment_ok"
+            "state": "http_403"
           }
         ]
       },
@@ -1411,12 +1411,12 @@
   },
   "italie": {
     "configured": 218,
-    "segment_ok": 168,
-    "retained": 7,
+    "segment_ok": 167,
+    "retained": 8,
     "published": 175,
     "index_ok": true,
     "urls_tested": 234,
-    "urls_ok": 172,
+    "urls_ok": 171,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1644,11 +1644,11 @@
       },
       {
         "name": "Umbria TV",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "umbriatv.stream.rubidia.it",
-            "state": "segment_ok"
+            "state": "URLError"
           }
         ]
       },
@@ -2222,11 +2222,11 @@
       },
       {
         "name": "Giornale Radio TV",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "5f204aff97bee.streamlock.net",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -3040,11 +3040,11 @@
       },
       {
         "name": "TV Yes Italia",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "stream1.aswifi.it",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -3805,5 +3805,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-27T05:52:12.297823+00:00"
+  "checked_at": "2026-12-28T06:08:48.801814+00:00"
 }
