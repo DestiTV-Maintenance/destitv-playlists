@@ -1411,12 +1411,12 @@
   },
   "italie": {
     "configured": 218,
-    "segment_ok": 167,
-    "retained": 8,
+    "segment_ok": 168,
+    "retained": 7,
     "published": 175,
     "index_ok": true,
     "urls_tested": 234,
-    "urls_ok": 171,
+    "urls_ok": 172,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1644,11 +1644,11 @@
       },
       {
         "name": "Umbria TV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "umbriatv.stream.rubidia.it",
-            "state": "URLError"
+            "state": "segment_ok"
           }
         ]
       },
@@ -1808,11 +1808,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "segment_ok"
+            "state": "URLError"
           },
           {
             "host": "live.ipstream.it",
@@ -2222,11 +2222,11 @@
       },
       {
         "name": "Giornale Radio TV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5f204aff97bee.streamlock.net",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -3593,16 +3593,6 @@
         ]
       },
       {
-        "name": "Radio 3M InBlu",
-        "state": "last_known",
-        "tests": [
-          {
-            "host": "stream.mariatvcdn.com",
-            "state": "http_404"
-          }
-        ]
-      },
-      {
         "name": "Azzurra Tv Vco",
         "state": "segment_ok",
         "tests": [
@@ -3659,6 +3649,16 @@
           {
             "host": "streaming.softwarecreation.it",
             "state": "URLError"
+          }
+        ]
+      },
+      {
+        "name": "Radio 3M InBlu",
+        "state": "last_known",
+        "tests": [
+          {
+            "host": "stream.mariatvcdn.com",
+            "state": "http_404"
           }
         ]
       }
@@ -3805,5 +3805,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-28T06:08:48.801814+00:00"
+  "checked_at": "2026-12-29T06:36:13.197560+00:00"
 }
