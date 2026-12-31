@@ -1411,12 +1411,12 @@
   },
   "italie": {
     "configured": 218,
-    "segment_ok": 168,
-    "retained": 7,
+    "segment_ok": 167,
+    "retained": 8,
     "published": 175,
     "index_ok": true,
     "urls_tested": 234,
-    "urls_ok": 172,
+    "urls_ok": 171,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -3040,11 +3040,11 @@
       },
       {
         "name": "TV Yes Italia",
-        "state": "segment_ok",
+        "state": "last_known",
         "tests": [
           {
             "host": "stream1.aswifi.it",
-            "state": "segment_ok"
+            "state": "http_404"
           }
         ]
       },
@@ -3805,5 +3805,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-30T06:00:17.889867+00:00"
+  "checked_at": "2026-12-31T06:00:47.618780+00:00"
 }
