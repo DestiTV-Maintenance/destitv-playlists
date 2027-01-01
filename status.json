@@ -1,12 +1,12 @@
 {
   "france": {
-    "configured": 132,
-    "segment_ok": 104,
-    "retained": 5,
-    "published": 109,
+    "configured": 133,
+    "segment_ok": 106,
+    "retained": 4,
+    "published": 110,
     "index_ok": true,
-    "urls_tested": 154,
-    "urls_ok": 107,
+    "urls_tested": 155,
+    "urls_ok": 109,
     "channels": [
       {
         "name": "TF1",
@@ -637,11 +637,11 @@
       },
       {
         "name": "ViaMatele",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5dd226f8f01e8.streamlock.net",
-            "state": "http_404"
+            "state": "segment_ok"
           }
         ]
       },
@@ -973,6 +973,16 @@
         "tests": [
           {
             "host": "raw.githubusercontent.com",
+            "state": "segment_ok"
+          }
+        ]
+      },
+      {
+        "name": "France 24",
+        "state": "segment_ok",
+        "tests": [
+          {
+            "host": "live.france24.com",
             "state": "segment_ok"
           }
         ]
@@ -1458,7 +1468,7 @@
           },
           {
             "host": "8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "http_403"
           },
           {
             "host": "d3k8wzt41aflvx.cloudfront.net",
@@ -2896,7 +2906,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "URLError"
+            "state": "invalid_manifest_or_segment"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -3805,5 +3815,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-31T06:00:47.618780+00:00"
+  "checked_at": "2027-01-01T06:03:49.368239+00:00"
 }
