@@ -1,43 +1,43 @@
 {
-  "updated_at": "2027-01-01T06:32:15.649620+00:00",
+  "updated_at": "2027-01-02T06:17:20.913168+00:00",
   "matched": 117,
   "total": 297,
   "sources": {
     "FR": {
-      "channels": 403,
-      "programmes": 9941
+      "channels": 498,
+      "programmes": 19597
     },
     "IT": {
       "channels": 154,
-      "programmes": 14810
+      "programmes": 14887
     },
     "FR2": {
-      "channels": 410,
-      "programmes": 13559
+      "channels": 403,
+      "programmes": 1689
     },
     "RAKUTEN": {
       "channels": 1577,
-      "programmes": 150855
+      "programmes": 144129
     },
     "PLEX": {
       "channels": 703,
-      "programmes": 72523
+      "programmes": 72887
     },
     "FRSAMSUNG": {
-      "channels": 189,
-      "programmes": 10561
+      "channels": 188,
+      "programmes": 10390
     },
     "ITSAMSUNG": {
       "channels": 192,
-      "programmes": 11713
+      "programmes": 11669
     },
     "FRFAST": {
       "channels": 139,
-      "programmes": 3183
+      "programmes": 3007
     },
     "ITFAST": {
       "channels": 126,
-      "programmes": 2591
+      "programmes": 2537
     }
   },
   "channels": [
@@ -48,7 +48,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "TF1.fr",
-      "programmes": 25
+      "programmes": 23
     },
     {
       "name": "France 2",
@@ -57,7 +57,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "France.2..fr",
-      "programmes": 59
+      "programmes": 108
     },
     {
       "name": "France 3",
@@ -65,8 +65,8 @@
       "group": "TNT française",
       "state": "matched",
       "source": "FR",
-      "source_id": "France.3.fr",
-      "programmes": 133
+      "source_id": "France.3..fr",
+      "programmes": 152
     },
     {
       "name": "France 4",
@@ -75,7 +75,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "France.4..fr",
-      "programmes": 159
+      "programmes": 245
     },
     {
       "name": "France 5",
@@ -84,7 +84,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "France.5..fr",
-      "programmes": 106
+      "programmes": 163
     },
     {
       "name": "M6",
@@ -93,7 +93,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "M6.fr",
-      "programmes": 38
+      "programmes": 19
     },
     {
       "name": "ARTE",
@@ -102,7 +102,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "Arte...fr",
-      "programmes": 47
+      "programmes": 75
     },
     {
       "name": "LCP / Public Sénat",
@@ -111,7 +111,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "LCP-AN-PS.fr",
-      "programmes": 22
+      "programmes": 25
     },
     {
       "name": "W9",
@@ -120,7 +120,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "W9.fr",
-      "programmes": 28
+      "programmes": 14
     },
     {
       "name": "TMC",
@@ -129,7 +129,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "TMC.fr",
-      "programmes": 14
+      "programmes": 18
     },
     {
       "name": "TFX",
@@ -138,7 +138,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "TFX.fr",
-      "programmes": 18
+      "programmes": 22
     },
     {
       "name": "BFM TV",
@@ -147,7 +147,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.TV.fr",
-      "programmes": 10
+      "programmes": 12
     },
     {
       "name": "CNEWS",
@@ -156,13 +156,16 @@
       "state": "matched",
       "source": "FR",
       "source_id": "CNews.fr",
-      "programmes": 29
+      "programmes": 54
     },
     {
       "name": "LCI",
       "id": "destitv-d5ec8dbc750cc7",
       "group": "TNT française",
-      "state": "unmatched"
+      "state": "matched",
+      "source": "FR",
+      "source_id": "LCI.fr",
+      "programmes": 7
     },
     {
       "name": "Franceinfo",
@@ -171,7 +174,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "France.info.fr",
-      "programmes": 27
+      "programmes": 45
     },
     {
       "name": "CSTAR",
@@ -180,7 +183,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "CStar.fr",
-      "programmes": 28
+      "programmes": 22
     },
     {
       "name": "T18",
@@ -189,7 +192,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "T18...fr",
-      "programmes": 13
+      "programmes": 74
     },
     {
       "name": "NOVO19",
@@ -198,7 +201,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "NOVO19..fr",
-      "programmes": 18
+      "programmes": 63
     },
     {
       "name": "TF1 Séries Films",
@@ -206,17 +209,17 @@
       "group": "TNT française",
       "state": "matched",
       "source": "FR",
-      "source_id": "TF1.Séries-Films.fr",
-      "programmes": 23
+      "source_id": "TF1.Séries.Films.fr",
+      "programmes": 41
     },
     {
       "name": "L'Équipe",
       "id": "destitv-c34c445e9a07cd",
       "group": "TNT française",
       "state": "matched",
-      "source": "FRSAMSUNG",
-      "source_id": "FR200016Y5",
-      "programmes": 27
+      "source": "FR",
+      "source_id": "L'Equipe.fr",
+      "programmes": 12
     },
     {
       "name": "6ter",
@@ -225,7 +228,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "6ter.fr",
-      "programmes": 61
+      "programmes": 46
     },
     {
       "name": "RMC Story",
@@ -234,7 +237,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "RMC.STORY.fr",
-      "programmes": 12
+      "programmes": 35
     },
     {
       "name": "RMC Découverte",
@@ -243,7 +246,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "RMC.Découverte.fr",
-      "programmes": 20
+      "programmes": 21
     },
     {
       "name": "RMC Life",
@@ -252,7 +255,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FR4000003O1",
-      "programmes": 52
+      "programmes": 73
     },
     {
       "name": "KTO",
@@ -261,7 +264,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "KTO.fr",
-      "programmes": 30
+      "programmes": 111
     },
     {
       "name": "Air Connect TV",
@@ -276,7 +279,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "Le.Figaro.TV.fr",
-      "programmes": 27
+      "programmes": 30
     },
     {
       "name": "Evandis Gospel TV",
@@ -321,7 +324,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "Vosges.tv.fr",
-      "programmes": 24
+      "programmes": 28
     },
     {
       "name": "TV Monaco",
@@ -330,7 +333,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "TV.MONACO.fr",
-      "programmes": 28
+      "programmes": 30
     },
     {
       "name": "Kozoom TV",
@@ -357,7 +360,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "France.24.fr",
-      "programmes": 66
+      "programmes": 208
     },
     {
       "name": "Africa 24",
@@ -419,8 +422,8 @@
       "group": "France",
       "state": "matched",
       "source": "FR",
-      "source_id": "Euronews.fr",
-      "programmes": 67
+      "source_id": "EuroNews.fr",
+      "programmes": 180
     },
     {
       "name": "Cannes Lerins TV",
@@ -456,7 +459,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "Vià.MATÉLÉ.fr",
-      "programmes": 20
+      "programmes": 18
     },
     {
       "name": "zenith",
@@ -470,8 +473,8 @@
       "group": "France",
       "state": "matched",
       "source": "FR",
-      "source_id": "BFM.ALSACE.fr",
-      "programmes": 5
+      "source_id": "BFM.Alsace.fr",
+      "programmes": 41
     },
     {
       "name": "BFM Business",
@@ -480,7 +483,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.Business.fr",
-      "programmes": 22
+      "programmes": 23
     },
     {
       "name": "BFM Côte d'Azur",
@@ -489,7 +492,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.NICE.COTE.D'AZUR.fr",
-      "programmes": 5
+      "programmes": 18
     },
     {
       "name": "BFM DICI Alpes du Sud",
@@ -498,7 +501,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.DICI.ALPES.DU.SUD.fr",
-      "programmes": 6
+      "programmes": 7
     },
     {
       "name": "BFM DICI Haute-Provence",
@@ -507,7 +510,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.DICI.HAUTE-PROVENCE.fr",
-      "programmes": 6
+      "programmes": 7
     },
     {
       "name": "BFM Grand Lille",
@@ -516,7 +519,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.Grand.Lille.fr",
-      "programmes": 6
+      "programmes": 18
     },
     {
       "name": "BFM Grand Littoral",
@@ -525,7 +528,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.Grand.Littoral.fr",
-      "programmes": 6
+      "programmes": 9
     },
     {
       "name": "BFM Lyon",
@@ -534,7 +537,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.Lyon.fr",
-      "programmes": 5
+      "programmes": 14
     },
     {
       "name": "BFM Marseille",
@@ -543,7 +546,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.MARSEILLE.PROVENCE.fr",
-      "programmes": 5
+      "programmes": 7
     },
     {
       "name": "BFM Normandie",
@@ -552,7 +555,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.NORMANDIE.fr",
-      "programmes": 6
+      "programmes": 7
     },
     {
       "name": "BFM Tech & Co",
@@ -561,7 +564,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "TECH.and.CO.fr",
-      "programmes": 23
+      "programmes": 27
     },
     {
       "name": "BFM Var",
@@ -570,7 +573,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM.TOULON.VAR.fr",
-      "programmes": 5
+      "programmes": 8
     },
     {
       "name": "Africanews Français",
@@ -603,7 +606,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "BFM2.fr",
-      "programmes": 14
+      "programmes": 12
     },
     {
       "name": "Africa 24 English",
@@ -618,7 +621,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "Equidia.fr",
-      "programmes": 14
+      "programmes": 10
     },
     {
       "name": "France 24",
@@ -627,7 +630,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "France.24.fr",
-      "programmes": 66
+      "programmes": 208
     },
     {
       "name": "Le Figaro TV Ile-de-France",
@@ -654,7 +657,7 @@
       "state": "matched",
       "source": "FRFAST",
       "source_id": "64c1093824ade50008bd117f",
-      "programmes": 28
+      "programmes": 27
     },
     {
       "name": "Beyblade",
@@ -663,7 +666,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FR1400001VU",
-      "programmes": 101
+      "programmes": 102
     },
     {
       "name": "CGTN Français",
@@ -671,8 +674,8 @@
       "group": "France",
       "state": "matched",
       "source": "FR",
-      "source_id": "CGTN-Français.fr",
-      "programmes": 6
+      "source_id": "CGTN.Français.fr",
+      "programmes": 63
     },
     {
       "name": "Drive TV",
@@ -681,7 +684,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FRBD3600001BQ",
-      "programmes": 64
+      "programmes": 66
     },
     {
       "name": "Enquetes de Choc",
@@ -690,7 +693,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FRBC90000220",
-      "programmes": 26
+      "programmes": 28
     },
     {
       "name": "France 24 FAST English",
@@ -699,7 +702,7 @@
       "state": "matched",
       "source": "RAKUTEN",
       "source_id": "FR:.France.24.FAST.English.be",
-      "programmes": 279
+      "programmes": 193
     },
     {
       "name": "Homicide la chaîne du fait divers",
@@ -708,7 +711,7 @@
       "state": "matched",
       "source": "RAKUTEN",
       "source_id": "FR:.Homicide,.La.chaine.du.fait.divers.be",
-      "programmes": 80
+      "programmes": 79
     },
     {
       "name": "ITV Un Village Français",
@@ -741,7 +744,7 @@
       "state": "matched",
       "source": "FRFAST",
       "source_id": "66b228d4cd0d3100085d27b7",
-      "programmes": 21
+      "programmes": 19
     },
     {
       "name": "Les Secrets de Nos Régions",
@@ -750,7 +753,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FRBD410000436",
-      "programmes": 87
+      "programmes": 89
     },
     {
       "name": "Motus La Chaîne",
@@ -768,7 +771,7 @@
       "state": "matched",
       "source": "RAKUTEN",
       "source_id": "FR:.NewsWorld.be",
-      "programmes": 139
+      "programmes": 140
     },
     {
       "name": "Qui Veut Gagner Des Millions La Chaîne",
@@ -813,7 +816,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "Trace.Urban.fr",
-      "programmes": 17
+      "programmes": 18
     },
     {
       "name": "Travelxp France",
@@ -834,7 +837,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FRBC2100001YY",
-      "programmes": 40
+      "programmes": 41
     },
     {
       "name": "Wasabi la chaîne anime",
@@ -849,7 +852,7 @@
       "state": "matched",
       "source": "RAKUTEN",
       "source_id": "FR:.Y.A.Que.La.Vérité.Qui.Compte.La.Chaîne.be",
-      "programmes": 37
+      "programmes": 38
     },
     {
       "name": "Zylo Emotion' L",
@@ -873,7 +876,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FR300032ZK",
-      "programmes": 44
+      "programmes": 42
     },
     {
       "name": "Zylo ScreamIN",
@@ -882,7 +885,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FRBB4600002K5",
-      "programmes": 23
+      "programmes": 24
     },
     {
       "name": "Zee One Français",
@@ -897,7 +900,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "France.24.Arabe.fr",
-      "programmes": 56
+      "programmes": 63
     },
     {
       "name": "France 24 English",
@@ -906,7 +909,7 @@
       "state": "matched",
       "source": "FR",
       "source_id": "France.24.Anglais.fr",
-      "programmes": 68
+      "programmes": 69
     },
     {
       "name": "France 24 Español",
@@ -951,7 +954,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "RaiNews24.it",
-      "programmes": 183
+      "programmes": 186
     },
     {
       "name": "Rai 3 Friuli Venezia Giulia",
@@ -996,7 +999,7 @@
       "state": "matched",
       "source": "ITSAMSUNG",
       "source_id": "IT2600014Z6",
-      "programmes": 213
+      "programmes": 214
     },
     {
       "name": "Parole di Vita",
@@ -1131,7 +1134,7 @@
       "state": "matched",
       "source": "ITSAMSUNG",
       "source_id": "IT600001L6",
-      "programmes": 125
+      "programmes": 126
     },
     {
       "name": "MadeinBO TV",
@@ -1428,7 +1431,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "RADIONORBA.TV.it",
-      "programmes": 57
+      "programmes": 59
     },
     {
       "name": "Radio Number One",
@@ -1701,7 +1704,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "Rai.1.HD..101.it",
-      "programmes": 91
+      "programmes": 92
     },
     {
       "name": "Rai 2",
@@ -1719,7 +1722,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "Rai.3.HD..103.it",
-      "programmes": 104
+      "programmes": 105
     },
     {
       "name": "Rete 4",
@@ -1728,7 +1731,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "Rete.4.it",
-      "programmes": 55
+      "programmes": 60
     },
     {
       "name": "Canale 5",
@@ -1737,7 +1740,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "Canale.5.it",
-      "programmes": 88
+      "programmes": 92
     },
     {
       "name": "Italia 1",
@@ -1746,7 +1749,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "Italia.1.it",
-      "programmes": 84
+      "programmes": 92
     },
     {
       "name": "La7",
@@ -1755,7 +1758,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "LA7.HD.it",
-      "programmes": 87
+      "programmes": 88
     },
     {
       "name": "TGcom24",
@@ -1764,7 +1767,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "TGCom.it",
-      "programmes": 93
+      "programmes": 100
     },
     {
       "name": "ACI Sport TV",
@@ -1773,7 +1776,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "ACI.Sport.Tv.it",
-      "programmes": 50
+      "programmes": 46
     },
     {
       "name": "La7d",
@@ -1782,7 +1785,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "LA7D.it",
-      "programmes": 42
+      "programmes": 45
     },
     {
       "name": "Nove",
@@ -1791,7 +1794,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "Nove.it",
-      "programmes": 48
+      "programmes": 44
     },
     {
       "name": "Peer TV South Tyrol",
@@ -1830,7 +1833,7 @@
       "state": "matched",
       "source": "ITFAST",
       "source_id": "64c109a4798def0008a6e03e",
-      "programmes": 28
+      "programmes": 27
     },
     {
       "name": "Brividy Cinema",
@@ -1848,7 +1851,7 @@
       "state": "matched",
       "source": "ITSAMSUNG",
       "source_id": "ITBA14000093A",
-      "programmes": 22
+      "programmes": 23
     },
     {
       "name": "Grjngo Italy",
@@ -1914,7 +1917,7 @@
       "state": "matched",
       "source": "IT",
       "source_id": "Sportitalia.HD.it",
-      "programmes": 62
+      "programmes": 59
     },
     {
       "name": "Vevo '90s & '00s Italy",
@@ -1947,7 +1950,7 @@
       "state": "matched",
       "source": "ITFAST",
       "source_id": "608014d19a26320007c92ab6",
-      "programmes": 27
+      "programmes": 25
     },
     {
       "name": "People are Awesome",
@@ -1956,7 +1959,7 @@
       "state": "matched",
       "source": "ITSAMSUNG",
       "source_id": "ITAJ4500022GD",
-      "programmes": 83
+      "programmes": 84
     },
     {
       "name": "Sportoutdoor.tv",
@@ -1965,7 +1968,7 @@
       "state": "matched",
       "source": "ITSAMSUNG",
       "source_id": "ITBA3300022EA",
-      "programmes": 87
+      "programmes": 83
     },
     {
       "name": "Sports Italia",
@@ -1986,16 +1989,13 @@
       "state": "matched",
       "source": "ITSAMSUNG",
       "source_id": "ITAJ4500016FM",
-      "programmes": 83
+      "programmes": 85
     },
     {
       "name": "Trace Latina",
       "id": "destitv-89b1f1779faf43",
       "group": "Italie",
-      "state": "matched",
-      "source": "ITSAMSUNG",
-      "source_id": "ITBA3300042HE",
-      "programmes": 16
+      "state": "unmatched"
     },
     {
       "name": "Rai 3 TGR Bolzano",
@@ -2079,7 +2079,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FRBB340000115",
-      "programmes": 27
+      "programmes": 28
     },
     {
       "name": "ScreamIN",
@@ -2088,7 +2088,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FRBB4600002K5",
-      "programmes": 23
+      "programmes": 24
     },
     {
       "name": "Into Crime",
@@ -2097,7 +2097,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FR300032ZK",
-      "programmes": 44
+      "programmes": 42
     },
     {
       "name": "Ciné Western",
@@ -2106,7 +2106,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FRBD19000095S",
-      "programmes": 25
+      "programmes": 24
     },
     {
       "name": "Sony One Blacklist",
@@ -2148,7 +2148,7 @@
       "state": "matched",
       "source": "RAKUTEN",
       "source_id": "FR:.MyTime.Movie.Network.be",
-      "programmes": 42
+      "programmes": 41
     },
     {
       "name": "Zylo Ciné Nanar",
@@ -2166,7 +2166,7 @@
       "state": "matched",
       "source": "FRSAMSUNG",
       "source_id": "FRBD19000095S",
-      "programmes": 25
+      "programmes": 24
     },
     {
       "name": "Mytime Movies",
