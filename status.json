@@ -1,12 +1,12 @@
 {
   "france": {
     "configured": 133,
-    "segment_ok": 106,
-    "retained": 4,
+    "segment_ok": 108,
+    "retained": 2,
     "published": 110,
     "index_ok": true,
-    "urls_tested": 155,
-    "urls_ok": 109,
+    "urls_tested": 156,
+    "urls_ok": 112,
     "channels": [
       {
         "name": "TF1",
@@ -321,11 +321,11 @@
       },
       {
         "name": "ILTV",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "segment_ok"
           }
         ]
       },
@@ -345,7 +345,7 @@
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "http_404"
           }
         ]
       },
@@ -1399,11 +1399,15 @@
       },
       {
         "name": "CNA (Algeria)",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "live.creacast.com",
-            "state": "http_403"
+            "state": "segment_ok"
+          },
+          {
+            "host": "live.creacast.com",
+            "state": "segment_ok"
           }
         ]
       },
@@ -1421,12 +1425,12 @@
   },
   "italie": {
     "configured": 218,
-    "segment_ok": 167,
-    "retained": 8,
+    "segment_ok": 168,
+    "retained": 7,
     "published": 175,
     "index_ok": true,
     "urls_tested": 234,
-    "urls_ok": 171,
+    "urls_ok": 172,
     "channels": [
       {
         "name": "Camera dei Deputati",
@@ -1818,11 +1822,11 @@
       },
       {
         "name": "eTV Marche",
-        "state": "last_known",
+        "state": "segment_ok",
         "tests": [
           {
             "host": "5f11919dca3bd.streamlock.net",
-            "state": "URLError"
+            "state": "segment_ok"
           },
           {
             "host": "live.ipstream.it",
@@ -2906,7 +2910,7 @@
         "tests": [
           {
             "host": "64b16f23efbee.streamlock.net",
-            "state": "invalid_manifest_or_segment"
+            "state": "URLError"
           },
           {
             "host": "5db313b643fd8.streamlock.net",
@@ -3815,5 +3819,5 @@
       }
     ]
   },
-  "checked_at": "2027-01-01T06:03:49.368239+00:00"
+  "checked_at": "2027-01-02T05:51:31.097365+00:00"
 }
